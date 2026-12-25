@@ -10,13 +10,19 @@
       5
     ],
     "keys": [
-      "S_ROOT_002"
-    ]
+      "S_ROOT_002",
+      "S_BRICK_017"
+    ],
+    "path": "scans/ky-41-9-0005.jpg",
+    "pages": [
+      "scans/ky-41-9-0005.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-12-0028.jpg",
     "title": "William and Anna Colson",
-    "caption": "Grant County, Kentucky · ED 41-12 · image 28. Jesse’s family appears higher on the page. Farther down, the enumerator lists William and Anna with three children.",
+    "caption": "Grant County, Kentucky · ED 41-12 · image 28. Jesse’s household (smudged surname reading 'Colston[?]') appears higher on the page; farther down, William P. Colson and wife (handwriting reads 'Anne[?] B.', corresponding to Annabell) appear with three children.",
     "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154408/43290879-Kentucky-154408-0028.jpg",
     "branch": "colson",
     "ids": [
@@ -25,12 +31,17 @@
     ],
     "keys": [
       "S_COLSON_004"
-    ]
+    ],
+    "path": "scans/ky-41-12-0028.jpg",
+    "pages": [
+      "scans/ky-41-12-0028.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-12-0030.jpg",
     "title": "The Colson and Epperson households",
-    "caption": "Grant County, Kentucky · ED 41-12 · image 30. Jack and Dora Colson appear near the top. John and Loyal Epperson appear toward the bottom with their children.",
+    "caption": "Grant County, Kentucky · ED 41-12 · image 30. Jack and Dora Colson appear near the top; toward the bottom, John and Loyal Epperson appear with their children (the enumerator’s handwriting looks like 'Efferson').",
     "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154408/43290879-Kentucky-154408-0030.jpg",
     "branch": "colson",
     "ids": [
@@ -39,7 +50,12 @@
     ],
     "keys": [
       "S_COLSON_005"
-    ]
+    ],
+    "path": "scans/ky-41-12-0030.jpg",
+    "pages": [
+      "scans/ky-41-12-0030.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-5-0016.jpg",
@@ -54,7 +70,12 @@
     ],
     "keys": [
       "S_COLSON_006"
-    ]
+    ],
+    "path": "scans/ky-41-5-0016.jpg",
+    "pages": [
+      "scans/ky-41-5-0016.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-5-0017.jpg",
@@ -67,7 +88,12 @@
     ],
     "keys": [
       "S_COLSON_006"
-    ]
+    ],
+    "path": "scans/ky-41-5-0017.jpg",
+    "pages": [
+      "scans/ky-41-5-0017.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-4-0008.jpg",
@@ -82,7 +108,12 @@
     ],
     "keys": [
       "S_KNIGHT_042"
-    ]
+    ],
+    "path": "scans/ky-41-4-0008.jpg",
+    "pages": [
+      "scans/ky-41-4-0008.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-5-0018.jpg",
@@ -97,7 +128,12 @@
     ],
     "keys": [
       "S_KNIGHT_043"
-    ]
+    ],
+    "path": "scans/ky-41-5-0018.jpg",
+    "pages": [
+      "scans/ky-41-5-0018.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-5-0019.jpg",
@@ -112,7 +148,12 @@
     ],
     "keys": [
       "S_KNIGHT_043"
-    ]
+    ],
+    "path": "scans/ky-41-5-0019.jpg",
+    "pages": [
+      "scans/ky-41-5-0019.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-11-0013.jpg",
@@ -127,7 +168,12 @@
     ],
     "keys": [
       "S_KNIGHT_044"
-    ]
+    ],
+    "path": "scans/ky-41-11-0013.jpg",
+    "pages": [
+      "scans/ky-41-11-0013.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-12-0024.jpg",
@@ -140,7 +186,12 @@
     ],
     "keys": [
       "S_KNIGHT_045"
-    ]
+    ],
+    "path": "scans/ky-41-12-0024.jpg",
+    "pages": [
+      "scans/ky-41-12-0024.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-2-0009.jpg",
@@ -155,7 +206,12 @@
     ],
     "keys": [
       "S_DILLS_004"
-    ]
+    ],
+    "path": "scans/ky-41-2-0009.jpg",
+    "pages": [
+      "scans/ky-41-2-0009.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-2-0010.jpg",
@@ -170,12 +226,17 @@
     ],
     "keys": [
       "S_DILLS_027"
-    ]
+    ],
+    "path": "scans/ky-41-2-0010.jpg",
+    "pages": [
+      "scans/ky-41-2-0010.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-77-3-0035.jpg",
     "title": "Georgia Patrick in Magoffin County",
-    "caption": "Magoffin County, Kentucky · ED 77-3 · image 35. Georgia Patrick’s name appears in a faint entry on line 22 of sheet 33, outside Salyersville.",
+    "caption": "Magoffin County, Kentucky · ED 77-3 · image 35. Georgia Patrick (widowed, age 69) appears on line 22 of sheet 33; the road/place column reads 'Salyersville[?]' (Magisterial District 1 / Burning Fork area).",
     "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-162351/43290879-Kentucky-162351-0035.jpg",
     "branch": "dills",
     "ids": [
@@ -183,12 +244,17 @@
     ],
     "keys": [
       "S_DILLS_007"
-    ]
+    ],
+    "path": "scans/ky-77-3-0035.jpg",
+    "pages": [
+      "scans/ky-77-3-0035.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-1-0006.jpg",
     "title": "Three generations in Dry Ridge",
-    "caption": "Grant County, Kentucky · ED 41-1 · image 6. Lines 2–7 bring together Eugene and Naomi Marksberry, their children Gwen and Charles, and Naomi’s parents, Joe and Anna Miller.",
+    "caption": "Grant County, Kentucky · ED 41-1 · image 6. Lines 2–7 record ONE shared multigenerational household at house number 55: Eugene and Naomi Marksberry, their children Gwen (7) and Charles (3), and Naomi’s parents Joe C. and Anna M. Miller enumerated explicitly as father-in-law and mother-in-law.",
     "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154397/43290879-Kentucky-154397-0006.jpg",
     "branch": "marksberry",
     "ids": [
@@ -200,7 +266,12 @@
     ],
     "keys": [
       "S_MARKSBERRY_004"
-    ]
+    ],
+    "path": "scans/ky-41-1-0006.jpg",
+    "pages": [
+      "scans/ky-41-1-0006.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-1-0001.jpg",
@@ -217,19 +288,633 @@
     ],
     "keys": [
       "S_MARKSBERRY_047"
-    ]
+    ],
+    "path": "scans/ky-41-1-0001.jpg",
+    "pages": [
+      "scans/ky-41-1-0001.jpg"
+    ],
+    "kind": "Census page"
   },
   {
     "file": "scans/ky-41-4-0028.jpg",
     "title": "Charles and Cordie Clark",
-    "caption": "Grant County, Kentucky · ED 41-4 · image 28. Sheet 72, lines 11–13 list Charles, Cordie and a son. Cordie’s name, age and husband fit Cordelia Hancock’s later marriage to Charles Clarke. The census alone cannot establish her maiden name.",
+    "caption": "Grant County, Kentucky · ED 41-4 · image 28. Sheet 72, lines 11–13 list Charles Clark (spelled Clark, not Clarke), wife Cordie (67), and Carl (37, explicitly listed as 'Step Son', not son).",
     "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154400/43290879-Kentucky-154400-0028.jpg",
     "branch": "marksberry",
     "ids": [
       29
     ],
     "keys": [
-      "S_ROOT_003"
+      "S_ROOT_003",
+      "S_BRICK_018"
+    ],
+    "path": "scans/ky-41-4-0028.jpg",
+    "pages": [
+      "scans/ky-41-4-0028.jpg"
+    ],
+    "kind": "Census page"
+  },
+  {
+    "file": "scans/obituary-john-wesley-patrick-1919.jpg",
+    "title": "John Wesley Patrick’s obituary",
+    "caption": "The Big Sandy News, February 7, 1919, page 8.",
+    "url": "https://archive.org/details/xt7m3775vv1m/page/n7/mode/1up",
+    "branch": "Dills",
+    "ids": [
+      52,
+      53,
+      26
+    ],
+    "keys": [
+      "S_DILLS_016",
+      "S_R2_ARCH_001"
+    ],
+    "kind": "Newspaper",
+    "path": "scans/obituary-john-wesley-patrick-1919.jpg",
+    "pages": [
+      "scans/obituary-john-wesley-patrick-1919.jpg"
+    ]
+  },
+  {
+    "file": "scans/obituary-abigail-patrick-1919.jpg",
+    "title": "Abigail Patrick’s obituary",
+    "caption": "The Big Sandy News, April 25, 1919, page 8.",
+    "url": "https://archive.org/details/xt7sf7665k45/page/n7/mode/1up",
+    "branch": "Dills",
+    "ids": [
+      53,
+      52,
+      26,
+      212
+    ],
+    "keys": [
+      "S_R2_ARCH_002"
+    ],
+    "kind": "Newspaper",
+    "path": "scans/obituary-abigail-patrick-1919.jpg",
+    "pages": [
+      "scans/obituary-abigail-patrick-1919.jpg"
+    ]
+  },
+  {
+    "file": "scans/survey-john-marksbury-1816.jpg",
+    "title": "The survey of John Marksbury’s land",
+    "caption": "Garrard County, Kentucky, December 3, 1816. A small map of the ten and a half acres is in the corner.",
+    "url": "https://web.sos.ky.gov/land/klw.aspx?series=KL&recordkey=717.0",
+    "branch": "Marksberry",
+    "ids": [
+      224
+    ],
+    "keys": [
+      "S_R2_ARCH_004"
+    ],
+    "kind": "Land grant",
+    "path": "scans/survey-john-marksbury-1816.jpg",
+    "pages": [
+      "scans/survey-john-marksbury-1816.jpg"
+    ]
+  },
+  {
+    "file": "scans/grant-john-marksbury-1817.jpg",
+    "title": "John Marksbury’s land grant",
+    "caption": "Kentucky Land Warrant Patent #717.0 (Grant Book B, p. 238, Garrard County, Sugar Creek, 10½ acres, surveyed 3 Dec 1816, granted 16 Jul 1817). All 6 intact frames of the original multipage TIFF (frames 4 & 6 are naturally wide landscape folded jacket endorsements).",
+    "url": "https://web.sos.ky.gov/land/klw.aspx?series=KL&recordkey=717.0",
+    "branch": "Marksberry",
+    "ids": [
+      224
+    ],
+    "keys": [
+      "S_R2_ARCH_004"
+    ],
+    "kind": "Land grant",
+    "pages": [
+      "scans/grant-john-marksbury-1817-p1.jpg",
+      "scans/grant-john-marksbury-1817-p2.jpg",
+      "scans/grant-john-marksbury-1817-p3.jpg",
+      "scans/grant-john-marksbury-1817-p4.jpg",
+      "scans/grant-john-marksbury-1817-p5.jpg",
+      "scans/grant-john-marksbury-1817-p6.jpg"
+    ],
+    "path": "scans/grant-john-marksbury-1817.jpg"
+  },
+  {
+    "file": "scans/survey-william-patrick-1824.jpg",
+    "title": "The survey of William Patrick’s land",
+    "caption": "Fifty acres on Burning Fork, November 5, 1824. The shape of the land is drawn in the corner.",
+    "url": "https://web.sos.ky.gov/land/klw.aspx?series=KL&recordkey=10968.0",
+    "branch": "Dills",
+    "ids": [
+      208
+    ],
+    "keys": [
+      "S_R2_ARCH_006"
+    ],
+    "kind": "Land grant",
+    "path": "scans/survey-william-patrick-1824.jpg",
+    "pages": [
+      "scans/survey-william-patrick-1824.jpg"
+    ]
+  },
+  {
+    "file": "scans/deed-theobald-1771-page-143.jpg",
+    "title": "Samuel and Mary Theobald’s deed, page 143",
+    "caption": "St. Mary’s County, Maryland, 1771. Daniel of St. Thomas Jenifer was a witness.",
+    "url": "https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000726/html/am726--144.html",
+    "branch": "Marksberry",
+    "ids": [
+      492,
+      493,
+      986
+    ],
+    "keys": [
+      "S_R2_MD_002",
+      "S_R2_MD_004"
+    ],
+    "kind": "Deed",
+    "path": "scans/deed-theobald-1771-page-143.jpg",
+    "pages": [
+      "scans/deed-theobald-1771-page-143.jpg"
+    ]
+  },
+  {
+    "file": "scans/deed-theobald-1771-page-144.jpg",
+    "title": "Samuel and Mary Theobald’s deed, page 144",
+    "caption": "The second part of the deed begins here, on March 20, 1771. Thomas Stone is named in the fourth line.",
+    "url": "https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000726/html/am726--144.html",
+    "branch": "Marksberry",
+    "ids": [
+      492,
+      493,
+      986
+    ],
+    "keys": [
+      "S_R2_MD_002",
+      "S_R2_MD_004"
+    ],
+    "kind": "Deed",
+    "path": "scans/deed-theobald-1771-page-144.jpg",
+    "pages": [
+      "scans/deed-theobald-1771-page-144.jpg"
+    ]
+  },
+  {
+    "file": "scans/perrin-1882-page-711.jpg",
+    "title": "The Kinmans in an 1882 county history",
+    "caption": "William Kinman is in the piece about his grandson Greenberry, in the right-hand column.",
+    "url": "https://archive.org/details/cu31924081311676/page/711/mode/1up",
+    "branch": "Knight",
+    "ids": [
+      364
+    ],
+    "keys": [
+      "S_KNIGHT_017",
+      "S_R2_KNIGHT_021"
+    ],
+    "kind": "Book page",
+    "path": "scans/perrin-1882-page-711.jpg",
+    "pages": [
+      "scans/perrin-1882-page-711.jpg"
+    ]
+  },
+  {
+    "file": "scans/westmoreland-wills-page-75.jpg",
+    "title": "Jacques Rémy’s will",
+    "caption": "A short version printed in 1925, under the name Jacob Ramey. He wrote it in July 1702, and it was proved on December 5, 1721.",
+    "url": "https://archive.org/details/willsofwestmorel0000augu_g6f2/page/75/mode/1up",
+    "branch": "Knight",
+    "ids": [
+      1320,
+      1321
+    ],
+    "keys": [
+      "S_R2_KNIGHT_009",
+      "S_R3_012"
+    ],
+    "kind": "Probate record",
+    "path": "scans/westmoreland-wills-page-75.jpg",
+    "pages": [
+      "scans/westmoreland-wills-page-75.jpg"
+    ]
+  },
+  {
+    "file": "scans/dearborn-county-1885-page-557.jpg",
+    "title": "William Trabor Turner’s land in Sparta Township (Dearborn County History, 1885, pp. 557–560)",
+    "caption": "Section 27 of Sparta Township, Dearborn County, 1819. The book is from 1885.",
+    "url": "https://archive.org/details/historyofdearbor00chic/page/856/mode/2up",
+    "branch": "Colson",
+    "ids": [
+      76
+    ],
+    "keys": [
+      "S_R2_CD_004",
+      "S_R2_CD_006"
+    ],
+    "kind": "Book page",
+    "path": "scans/dearborn-county-1885-page-557.jpg",
+    "pages": [
+      "scans/dearborn-county-1885-page-557.jpg",
+      "scans/dearborn-county-1885-page-558.jpg",
+      "scans/dearborn-county-1885-page-560.jpg"
+    ]
+  },
+  {
+    "file": "scans/dearborn-county-1885-page-856.jpg",
+    "title": "John H. Noble biography naming sister Amelia A. Noble (Dearborn County History, 1885, pp. 856–857)",
+    "caption": "She’s the second child in the list, as Amelia A. The piece is about her brother John.",
+    "url": "https://archive.org/details/historyofdearbor00chic/page/856/mode/2up",
+    "branch": "Colson",
+    "ids": [
+      39,
+      78
+    ],
+    "keys": [
+      "S_R2_CD_005",
+      "S_R2_CD_006"
+    ],
+    "kind": "Book page",
+    "path": "scans/dearborn-county-1885-page-856.jpg",
+    "pages": [
+      "scans/dearborn-county-1885-page-856.jpg",
+      "scans/dearborn-county-1885-page-857.jpg"
+    ]
+  },
+  {
+    "file": "scans/census-1860-grant-dills.jpg",
+    "title": "Quintilla Dills and her children in 1860",
+    "caption": "Dry Ridge, Grant County, August 3, 1860. Lines 2 to 5.",
+    "url": "https://archive.org/details/populationschedu368unit/page/n326/mode/1up",
+    "branch": "Family",
+    "ids": [
+      97,
+      48
+    ],
+    "keys": [
+      "S_DILLS_012",
+      "S_R2_ARCH_015",
+      "S_R2_DJ_001"
+    ],
+    "kind": "Census page",
+    "path": "scans/census-1860-grant-dills.jpg",
+    "pages": [
+      "scans/census-1860-grant-dills.jpg"
+    ]
+  },
+  {
+    "file": "scans/census-1860-grant-gaugh.jpg",
+    "title": "Mary Gaugh and two of her children in 1860",
+    "caption": "1860 U.S. Federal Census, Grant County, KY (p. 156 / stamped 962, Dwellings 1064–1065). Widowed Mary Gaugh (ink age 55/57 vs. 1801 gravestone—a routine 19th-century age understatement) lives immediately beside newlywed daughter Mary E. (Gaugh) Chipman and Jesse Chipman.",
+    "url": "https://archive.org/details/populationschedu368unit/page/n326/mode/1up",
+    "branch": "Family",
+    "ids": [
+      199,
+      198
+    ],
+    "keys": [
+      "S_R2_ARCH_015",
+      "S_R2_DJ_001"
+    ],
+    "kind": "Census page",
+    "path": "scans/census-1860-grant-gaugh.jpg",
+    "pages": [
+      "scans/census-1860-grant-gaugh.jpg"
+    ]
+  },
+  {
+    "file": "scans/kentucky_colton_map_1855.jpg",
+    "path": "scans/kentucky_colton_map_1855.jpg",
+    "pages": [
+      "scans/kentucky_colton_map_1855.jpg"
+    ],
+    "title": "J. H. Colton’s 1855 Map of Kentucky and Tennessee",
+    "caption": "J. H. Colton & Co., 'Kentucky and Tennessee' (New York, 1855). Public Domain (David Rumsey Map Collection / Library of Congress). Shows pre-Civil War Kentucky county boundaries including Grant, Owen, Harrison, Bourbon, Floyd, and Johnson Counties prior to Magoffin County’s 1860 creation and the 1876 Keefer/Corinth transfer.",
+    "kind": "Map",
+    "rights": "Public Domain",
+    "year": "1855",
+    "people": [
+      32,
+      86,
+      112,
+      104,
+      106
+    ],
+    "keys": []
+  },
+  {
+    "file": "scans/visitation-essex-1634-page-423.jpg",
+    "path": "scans/visitation-essex-1634-page-423.jpg",
+    "pages": [
+      "scans/visitation-essex-1634-page-423.jpg"
+    ],
+    "title": "Hone–Aylmer Pedigree (Visitation of Essex, 1634, Harleian Soc. Vol. 13, p. 423)",
+    "caption": "Verified printed page 423 (Archive.org leaf 433) recording Thomas Hone of Farnham, wife Judith daughter of Theophilus Aylmer Archdeacon of London, and son Theophilus Hone (later Maj. Theophilus Hone of James City County, VA). Public Domain.",
+    "kind": "Book page",
+    "rights": "Public Domain",
+    "year": "1634",
+    "people": [
+      2086,
+      4172,
+      4173,
+      8346,
+      16692
+    ],
+    "keys": [
+      "S_R2_CD_013"
+    ]
+  },
+  {
+    "file": "scans/wmq-vol18-page-192.jpg",
+    "path": "scans/wmq-vol18-page-192.jpg",
+    "pages": [
+      "scans/wmq-vol18-page-192.jpg",
+      "scans/wmq-vol18-page-193.jpg"
+    ],
+    "title": "Bertram Obert & Hewick Plantation Deed (William & Mary Quarterly, Vol. 18, pp. 192–193)",
+    "caption": "Verified printed pages 192–193 (Archive.org leaves 252–253) documenting Middlesex County Deed Book 2:107–116 (31 Mar 1683/4) linking Agatha (Obert) Robinson to father Bertram Obert. Public Domain.",
+    "kind": "Book page",
+    "rights": "Public Domain",
+    "year": "1910",
+    "people": [
+      1040,
+      1041,
+      2082
+    ],
+    "keys": [
+      "S_R2_CD_010"
+    ]
+  },
+  {
+    "file": "scans/census-1850-floyd-jackson.jpg",
+    "path": "scans/census-1850-floyd-jackson.jpg",
+    "pages": [
+      "scans/census-1850-floyd-jackson.jpg"
+    ],
+    "title": "1850 U.S. Census, Floyd County, KY — Vina Montgomery & John Jackson",
+    "caption": "NARA M432 Roll 200, Floyd County, KY, p. 452a (leaf 93), enumerating the early Eastern Kentucky Jackson household prior to Magoffin County’s 1860 formation. Public Domain.",
+    "kind": "Census page",
+    "rights": "Public Domain (NARA)",
+    "year": "1850",
+    "people": [
+      108,
+      216,
+      217
+    ],
+    "keys": [
+      "S_R2_DJ_005"
+    ]
+  },
+  {
+    "file": "scans/photo-magoffin-courthouse.jpg",
+    "path": "scans/photo-magoffin-courthouse.jpg",
+    "pages": [
+      "scans/photo-magoffin-courthouse.jpg"
+    ],
+    "title": "Magoffin County Courthouse, Salyersville, Kentucky",
+    "caption": "Salyersville, county seat of Magoffin County (named for collateral kinsman Samuel Salyer in 1861), where #26 Dona Calahan Patrick served as Acting Sheriff in 1919 and #13 Martha Mae Patrick was born in 1906. Credit: Wikimedia Commons (File:Magoffin County Courthouse.jpg, Public Domain).",
+    "kind": "Photograph",
+    "rights": "Public Domain (Wikimedia Commons)",
+    "year": "Historic",
+    "people": [
+      13,
+      26,
+      27,
+      52,
+      53
+    ],
+    "keys": [
+      "S_R4_007"
+    ]
+  },
+  {
+    "file": "scans/photo-st-marys-city.jpg",
+    "path": "scans/photo-st-marys-city.jpg",
+    "pages": [
+      "scans/photo-st-marys-city.jpg"
+    ],
+    "title": "Historic St. Mary’s City, Maryland (Colonial Seat of Theobald, Mason & Fendall)",
+    "caption": "Reconstructed 17th-century colonial capital of Maryland in St. Mary’s County, home jurisdiction of #492 Samuel & #493 Mary Smith Theobald, #1970 Robert Mason (High Sheriff & Provincial Justice), and #3938 Governor Josias Fendall. Credit: Wikimedia Commons (File:Farthing's Ordinary St. Mary's City MD1.jpg, CC BY-SA 4.0).",
+    "kind": "Photograph",
+    "rights": "CC BY-SA 4.0 (Wikimedia Commons)",
+    "year": "Place",
+    "people": [
+      246,
+      492,
+      493,
+      1970,
+      3938
+    ],
+    "keys": [
+      "S_R4_003"
+    ]
+  },
+  {
+    "file": "scans/photo-cumberland-gap.jpg",
+    "path": "scans/photo-cumberland-gap.jpg",
+    "pages": [
+      "scans/photo-cumberland-gap.jpg"
+    ],
+    "title": "Cumberland Gap from Pinnacle Overlook (Appalachian Migration Gateway)",
+    "caption": "The Appalachian mountain pass near Powell’s Valley, Lee County, Virginia (#214 John Litteral Sr., #428 Daniel Littrell) through which Virginia and North Carolina pioneer ancestors entered frontier Kentucky in the late 18th and early 19th centuries. Credit: Wikimedia Commons (CC BY-SA 4.0).",
+    "kind": "Photograph",
+    "rights": "CC BY-SA 4.0 (Wikimedia Commons)",
+    "year": "Place",
+    "people": [
+      208,
+      214,
+      416,
+      428,
+      448
+    ],
+    "keys": []
+  },
+  {
+    "file": "scans/photo-urbanna-va.jpg",
+    "path": "scans/photo-urbanna-va.jpg",
+    "pages": [
+      "scans/photo-urbanna-va.jpg"
+    ],
+    "title": "Historic Urbanna, Middlesex County, Virginia (Beside Hewick Plantation)",
+    "caption": "Historic river port of Urbanna along the Rappahannock River in Middlesex County, Virginia, immediately beside Hewick Plantation (established 1678 by #1040 Col. Christopher Robinson and still standing today on the National Register of Historic Places). Credit: Wikimedia Commons (CC BY 2.0).",
+    "kind": "Photograph",
+    "rights": "CC BY 2.0 (Wikimedia Commons)",
+    "year": "Place",
+    "people": [
+      520,
+      521,
+      1040,
+      1041,
+      2082
+    ],
+    "keys": [
+      "S_R4_006"
+    ]
+  },
+  {
+    "file": "scans/guinn-1905-page-813.jpg",
+    "path": "scans/guinn-1905-page-813.jpg",
+    "pages": [
+      "scans/guinn-1905-page-813.jpg",
+      "scans/guinn-1905-page-814.jpg"
+    ],
+    "title": "Albert H. Dean & Harmon R. Dean Biography (Guinn, San Joaquin Valley, 1905, pp. 813–814)",
+    "caption": "J. M. Guinn, History of the State of California and Biographical Record of the San Joaquin Valley (Chicago: Chapman Publishing Co., 1905), printed pages 813–814 (Archive.org leaves 831–832). Verifies Albert H. Dean’s statement that his father Harmon R. Dean was born in Virginia, son of John Dean, moved to Indiana at age four, married Catherine Evans, and died in Dearborn County, Indiana.",
+    "url": "https://archive.org/details/historyofstateofca00guin/page/813/mode/2up",
+    "branch": "Colson",
+    "ids": [
+      18,
+      36,
+      37,
+      72,
+      74
+    ],
+    "keys": [
+      "S_R2_CD_003"
+    ],
+    "kind": "Book page"
+  },
+  {
+    "file": "scans/photo-dry-ridge-ky.jpg",
+    "path": "scans/photo-dry-ridge-ky.jpg",
+    "pages": [
+      "scans/photo-dry-ridge-ky.jpg"
+    ],
+    "title": "Carlsbad Mineral Well and Hotel, Dry Ridge, Kentucky (Historic Postcard)",
+    "caption": "Public-domain Tichnor Brothers postcard (Boston Public Library Collection via Wikimedia Commons) depicting Dry Ridge’s famous Carlsbad Mineral Well and Hotel—the same town where George W. Miller opened his Dry Ridge drug store in 1883 and where Eugene and Naomi Marksberry and Wilma Louise Knight lived.",
+    "url": "https://commons.wikimedia.org/wiki/File:Carlsbad_Mineral_Well_and_Hotel,_Dry_Ridge,_Kentucky_(81586).jpg",
+    "branch": "Marksberry",
+    "ids": [
+      5,
+      14,
+      15,
+      30,
+      31,
+      60,
+      61
+    ],
+    "keys": [
+      "S_R4_008"
+    ],
+    "kind": "Photograph"
+  },
+  {
+    "file": "scans/photo-williamstown-ky.jpg",
+    "path": "scans/photo-williamstown-ky.jpg",
+    "pages": [
+      "scans/photo-williamstown-ky.jpg"
+    ],
+    "title": "Main Street, Williamstown, Grant County, Kentucky",
+    "caption": "Historic Main Street in Williamstown, county seat of Grant County, Kentucky, where Walter Carl Dills, Martha Mae Patrick Dills, and Charles Edward Dills lived and worked. Photo by w_lemay, CC BY-SA 2.0, Wikimedia Commons.",
+    "url": "https://commons.wikimedia.org/wiki/File:Williamstown_Post_Office,_Main_Street,_Williamstown,_KY_-_53035256884.jpg",
+    "branch": "Dills",
+    "ids": [
+      6,
+      12,
+      13,
+      24,
+      25
+    ],
+    "keys": [],
+    "kind": "Photograph"
+  },
+  {
+    "file": "scans/photo-schwaigern-germany.jpg",
+    "path": "scans/photo-schwaigern-germany.jpg",
+    "pages": [
+      "scans/photo-schwaigern-germany.jpg"
+    ],
+    "title": "Schwaigern, Württemberg, Germany (Ancestral Town of the 1717 Willheit Family)",
+    "caption": "View of Schwaigern in the Kraichgau region of Baden-Württemberg, Germany, where Johann Michael Willheit (baptized 25 January 1671) and Anna Maria Hengsteler lived before emigrating with the 1717 Second Germanna Colony to Virginia. Photo by Raphael Lutz, CC BY-SA 3.0, Wikimedia Commons.",
+    "url": "https://commons.wikimedia.org/wiki/File:Schwaigern.jpg",
+    "branch": "Marksberry",
+    "ids": [
+      1872,
+      1873,
+      3744,
+      3745
+    ],
+    "keys": [
+      "S_R4_004"
+    ],
+    "kind": "Photograph"
+  },
+  {
+    "file": "scans/spencer-1885-vol2-page-297.jpg",
+    "path": "scans/spencer-1885-vol2-page-297.jpg",
+    "pages": [
+      "scans/spencer-1885-vol2-page-297.jpg",
+      "scans/spencer-1885-vol2-page-461.jpg"
+    ],
+    "title": "Elder Tobias Wilhoit — Franklin Association & First Pastor of Poplar Grove Church (Spencer, 1885, Vol. 2, pp. 297 & 461)",
+    "caption": "J. H. Spencer, A History of Kentucky Baptists (Cincinnati, 1885), Vol. 2, printed pages 297 and 461 (Internet Archive historyofkentuck02spen_0). Lists #234 Tobias Wilhoit among the pioneer preachers of the Franklin Baptist Association and as the first pastor of Poplar Grove Baptist Church in Owen County (1827–1830).",
+    "url": "https://archive.org/details/historyofkentuck02spen_0/page/297/mode/2up",
+    "branch": "Marksberry",
+    "ids": [
+      234,
+      468
+    ],
+    "keys": [
+      "S_R3_006"
+    ],
+    "kind": "Book page"
+  },
+  {
+    "file": "scans/perrin-1882-scott-page-182.jpg",
+    "path": "scans/perrin-1882-scott-page-182.jpg",
+    "pages": [
+      "scans/perrin-1882-scott-page-182.jpg",
+      "scans/perrin-1882-scott-page-183.jpg"
+    ],
+    "title": "Capt. William Theobalds’s Georgetown Hotel (Perrin, 1882, pp. 182–183)",
+    "caption": "W. H. Perrin, History of Bourbon, Scott, Harrison and Nicholas Counties, Kentucky (1882), printed pages 182–183 (leaves 211–212, Internet Archive cu31924081311676). Contemporary sketch of #246 Clement Theobald’s elder brother Capt. William Theobalds settling in Georgetown ca. 1790 and operating its celebrated Main Street hotel.",
+    "url": "https://archive.org/details/cu31924081311676/page/183/mode/2up",
+    "branch": "Marksberry",
+    "ids": [
+      246,
+      492,
+      493
+    ],
+    "keys": [
+      "S_R3_010"
+    ],
+    "kind": "Book page"
+  },
+  {
+    "file": "scans/pa-archives-vol22-page-448.jpg",
+    "path": "scans/pa-archives-vol22-page-448.jpg",
+    "pages": [
+      "scans/pa-archives-vol22-page-448.jpg",
+      "scans/pa-archives-vol22-page-449.jpg"
+    ],
+    "title": "1783 Menallen Township, Pennsylvania Supply Tax List — Uriah Colson, John Colson & Joseph Case (PA Archives, 3rd Ser., Vol. XXII, pp. 448–449)",
+    "caption": "Pennsylvania Archives, Third Series, Vol. XXII (1897), printed pages 448–449 (leaves 468–469, Internet Archive pennsylvaniaarch0022will). Documents the Southwestern Pennsylvania Colson/Coulson–Case(y) neighborhood in 1783—Uriah Colson, single man John Colson, and Joseph Case—years before #128 John Coulson Sr. (b. 1769 PA) married in Bourbon County, Kentucky in 1790.",
+    "url": "https://archive.org/details/pennsylvaniaarch0022will/page/448/mode/2up",
+    "branch": "Colson",
+    "ids": [
+      128,
+      64
+    ],
+    "keys": [
+      "S_R3_003"
+    ],
+    "kind": "Tax list"
+  },
+  {
+    "file": "scans/portrait-bishop-john-aylmer.jpg",
+    "path": "scans/portrait-bishop-john-aylmer.jpg",
+    "pages": [
+      "scans/portrait-bishop-john-aylmer.jpg"
+    ],
+    "kind": "Portrait",
+    "title": "Portrait of Rt. Rev. John Aylmer (1521–1594), Bishop of London & Tutor to Lady Jane Grey",
+    "caption": "Public-domain historical portrait (British School / unidentified painter, via Wikimedia Commons) of #16692 John Aylmer (1521–1594), tutor to Lady Jane Grey at Bradgate House and Bishop of London under Queen Elizabeth I—the earliest direct ancestor in this archive with a surviving likeness.",
+    "url": "https://commons.wikimedia.org/wiki/File:John_Aylmer_portrait.jpg",
+    "branch": "colson",
+    "ids": [
+      16692,
+      8346,
+      4173
+    ],
+    "keys": [
+      "S_R4_002"
     ]
   }
 ]

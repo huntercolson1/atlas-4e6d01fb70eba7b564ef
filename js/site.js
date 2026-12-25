@@ -1,6 +1,6 @@
 // Everything that is particular to Hunter's family: names, wording, and how this data file becomes the shared model.
 // The rest of js/ is identical in both family sites.
-import { dateText, lifeText, otherFields, sentence, shorten, words } from "./names.js";
+import { dateText, lifeText, otherFields, sentence, shorten, was, words } from "./names.js";
 
 export const SITE = {
   name: "Hunter",
@@ -29,11 +29,11 @@ export const SITE = {
 };
 
 const PERSON_FIELDS =
-  "key ahn ahn_all full_name birth_name maiden_name alt_names sex generation living birth_date birth_year birth_qualifier birth_place birth_place_modern death_date death_year death_qualifier death_place death_place_modern burial_place occupations military_service immigration_info religion residences historical_notes story conflicts outstanding_questions sources events branch status supported path_fully_confirmed".split(" ");
+  "key ahn ahn_all full_name birth_name maiden_name alt_names sex generation living birth_date birth_year birth_qualifier birth_place birth_place_modern death_date death_year death_qualifier death_place death_place_modern burial_place occupations military_service immigration_info religion residences historical_notes story conflicts outstanding_questions earlier_notes sources events branch status supported path_fully_confirmed".split(" ");
 
 const SOURCE_FIELDS =
   "id title repository collection source_type information_type evidence_type record_identifier url page_or_image event_year category summary transcription evidentiary_significance rights archive_file citation_ee branch".split(" ");
-const IMAGE_FIELDS = "file title caption url branch ids keys kind".split(" ");
+const IMAGE_FIELDS = "file title caption url year branch ids keys kind".split(" ");
 
 const list = (x) => (Array.isArray(x) ? x : x ? [x] : []);
 
@@ -53,7 +53,7 @@ export function readFamily(raw) {
       ids: p.ahn_all,
       key: p.key,
       name: p.full_name,
-      short: shorten(p.full_name),
+      short: shorten(p.full_name, p.maiden_name || ""),
       sex: p.sex,
       branch: p.branch,
       living: p.living,
@@ -75,7 +75,9 @@ export function readFamily(raw) {
       ],
       story: p.story,
       notes: p.historical_notes,
-      conflicts: p.conflicts,
+      earlier: p.earlier_notes || "", // what the notes said before the last rounds of research
+      // "Proposed in research notes. This relationship has not been verified." is no disagreement, and the page says it already.
+      conflicts: /^Proposed in research notes\b[^.]*\.(?: This relationship has not been verified\.)?$/.test(p.conflicts || "") ? "" : p.conflicts,
       questions: p.outstanding_questions,
       events: p.events.map((e) => ({
         year: e.year || 0,
@@ -121,28 +123,38 @@ export function readFamily(raw) {
     relation: c.relation,
     life: c.birth_death,
     notes: c.notes,
+    living: c.living,
     branch: c.branch,
     sources: list(c.sources),
     people: [...String(c.relation).matchAll(/#(\d+)/g)].map((m) => +m[1]),
   }));
   const stories = raw.stories.map((s, i) => ({
     n: i + 1,
-    title: s.title,
+    title: raw.display.titles?.[was(s.title)] || s.title,
     when: s.date_span,
     branch: s.branch,
     text: [s.paragraph1, s.paragraph2],
     people: s.people.map((k) => ahn[k]).filter(Boolean),
     sources: list(s.sources),
     caution:
-      s.people.some((k) => !raw.people.find((p) => p.key === k)?.supported) || raw.display.cautiousStories.includes(s.title)
+      s.people.some((k) => !raw.people.find((p) => p.key === k)?.supported) || raw.display.cautiousStories.includes(was(s.title))
         ? "Parts of this story come from family accounts or from links we’re not sure about."
         : "",
-    images: [raw.display.storyImages[s.title]].filter(Boolean),
+    images: [raw.display.storyImages[was(s.title)]].filter(Boolean),
     background: [],
   }));
-  const lead = stories.findIndex((s) => s.title === raw.display.firstStory);
+  const lead = raw.stories.findIndex((s) => was(s.title) === raw.display.firstStory);
   if (lead > 0) stories.unshift(...stories.splice(lead, 1));
   return { people, positions, links, unions, relatives, stories, stops: raw.stops, display: raw.display };
+}
+
+// How a search ended. The log has forty ways to say it: "MAJOR HIT", "NEGATIVE_OPEN", "PARTIAL / NEGATIVE FOR WHALEY".
+function outcome(status) {
+  if (/BLOCKED|TECHNICAL|ACCESS/.test(status)) return "Couldn’t be searched";
+  const [yes, no] = [/POSITIVE|HIT|CONFIRMED|RESULT|located|PROBABLE/.test(status), /NEGATIVE|negative/.test(status)];
+  if (/PARTIAL|MIXED|CONFLICT/.test(status) || (yes && no)) return "Partly found";
+  if (/INCONCLUSIVE/.test(status)) return "Not clear yet";
+  return no ? "Nothing found" : /lead/i.test(status) ? "A lead" : /summary/i.test(status) ? "Summary" : yes ? "Found" : sentence(status);
 }
 
 // Sources, scans and working notes: loaded after the first page is on screen.
@@ -178,6 +190,7 @@ export function readResearch(raw, family) {
     file: a.file,
     title: a.title,
     caption: a.caption,
+    year: a.year || "", // when the paper itself is from, if that isn't the year of its source
     url: a.url,
     group: sentence(a.branch),
     kind: a.kind || "Census page",
@@ -215,7 +228,7 @@ export function readResearch(raw, family) {
       where: l.repository,
       query: l.query,
       text: l.findings,
-      result: sentence(String(l.result_status).replaceAll("_", ", ")),
+      result: outcome(String(l.result_status)),
       sources: String(l.source_id || "").split(/[,;\s]+/).filter(Boolean),
     })),
     files: [
