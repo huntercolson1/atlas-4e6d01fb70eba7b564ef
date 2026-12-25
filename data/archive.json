@@ -1,0 +1,235 @@
+[
+  {
+    "file": "scans/ky-41-9-0005.jpg",
+    "title": "John, Wilma and Judith Ann Colston",
+    "caption": "Grant County, Kentucky · ED 41-9 · image 5. Possible match only. Sheet 4, lines 15–17 give John and Wilma’s ages as 26 and 24. Johnny Colson and Wilma Knight would have been 23 and 20. Their daughter’s name and the county fit, but the ages and spelling leave the identification open.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154405/43290879-Kentucky-154405-0005.jpg",
+    "branch": "colson",
+    "ids": [
+      4,
+      5
+    ],
+    "keys": [
+      "S_ROOT_002"
+    ]
+  },
+  {
+    "file": "scans/ky-41-12-0028.jpg",
+    "title": "William and Anna Colson",
+    "caption": "Grant County, Kentucky · ED 41-12 · image 28. Jesse’s family appears higher on the page. Farther down, the enumerator lists William and Anna with three children.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154408/43290879-Kentucky-154408-0028.jpg",
+    "branch": "colson",
+    "ids": [
+      8,
+      9
+    ],
+    "keys": [
+      "S_COLSON_004"
+    ]
+  },
+  {
+    "file": "scans/ky-41-12-0030.jpg",
+    "title": "The Colson and Epperson households",
+    "caption": "Grant County, Kentucky · ED 41-12 · image 30. Jack and Dora Colson appear near the top. John and Loyal Epperson appear toward the bottom with their children.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154408/43290879-Kentucky-154408-0030.jpg",
+    "branch": "colson",
+    "ids": [
+      8,
+      9
+    ],
+    "keys": [
+      "S_COLSON_005"
+    ]
+  },
+  {
+    "file": "scans/ky-41-5-0016.jpg",
+    "title": "Robert and Wilma Arthur",
+    "caption": "Grant County, Kentucky · ED 41-5 · image 16. The Arthur household appears near the foot of this page. Wilma was Johnny Colson’s sister.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154401/43290879-Kentucky-154401-0016.jpg",
+    "branch": "colson",
+    "ids": [
+      4,
+      8,
+      9
+    ],
+    "keys": [
+      "S_COLSON_006"
+    ]
+  },
+  {
+    "file": "scans/ky-41-5-0017.jpg",
+    "title": "Luther and Leona Penick",
+    "caption": "Grant County, Kentucky · ED 41-5 · image 17. The Penick household appears below the middle of the page. The Colson family records identify Leona as William Perry Colson’s sister.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154401/43290879-Kentucky-154401-0017.jpg",
+    "branch": "colson",
+    "ids": [
+      8
+    ],
+    "keys": [
+      "S_COLSON_006"
+    ]
+  },
+  {
+    "file": "scans/ky-41-4-0008.jpg",
+    "title": "Ivan and Bradford Knight",
+    "caption": "Grant County, Kentucky · ED 41-4 · image 8. Two of Wilma Knight’s brothers appear in consecutive households with their families. The Wilma listed higher on this page belongs to the O’Neil household.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154400/43290879-Kentucky-154400-0008.jpg",
+    "branch": "knight",
+    "ids": [
+      5,
+      10,
+      11
+    ],
+    "keys": [
+      "S_KNIGHT_042"
+    ]
+  },
+  {
+    "file": "scans/ky-41-5-0018.jpg",
+    "title": "John E. Knight’s household",
+    "caption": "Grant County, Kentucky · ED 41-5 · image 18. John and his family appear in the last lines of this page. The household continues on the next image.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154401/43290879-Kentucky-154401-0018.jpg",
+    "branch": "knight",
+    "ids": [
+      5,
+      10,
+      11
+    ],
+    "keys": [
+      "S_KNIGHT_043"
+    ]
+  },
+  {
+    "file": "scans/ky-41-5-0019.jpg",
+    "title": "The Knight household continues",
+    "caption": "Grant County, Kentucky · ED 41-5 · image 19. A son appears on the first line before the next household begins. Read this entry with image 18.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154401/43290879-Kentucky-154401-0019.jpg",
+    "branch": "knight",
+    "ids": [
+      5,
+      10,
+      11
+    ],
+    "keys": [
+      "S_KNIGHT_043"
+    ]
+  },
+  {
+    "file": "scans/ky-41-11-0013.jpg",
+    "title": "Woodrow and Amy Knight",
+    "caption": "Grant County, Kentucky · ED 41-11 · image 13. The enumerator lists Woodrow, Amy, a daughter and a niece together. Woodrow was Wilma’s brother.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154407/43290879-Kentucky-154407-0013.jpg",
+    "branch": "knight",
+    "ids": [
+      5,
+      10,
+      11
+    ],
+    "keys": [
+      "S_KNIGHT_044"
+    ]
+  },
+  {
+    "file": "scans/ky-41-12-0024.jpg",
+    "title": "Clarence and Georgia Knight",
+    "caption": "Grant County, Kentucky · ED 41-12 · image 24. The couple appears together in the lower half of the schedule. Clarence was an older brother of Jesse James Knight.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154408/43290879-Kentucky-154408-0024.jpg",
+    "branch": "knight",
+    "ids": [
+      10
+    ],
+    "keys": [
+      "S_KNIGHT_045"
+    ]
+  },
+  {
+    "file": "scans/ky-41-2-0009.jpg",
+    "title": "Walter and Mae Dills in Williamstown",
+    "caption": "Grant County, Kentucky · ED 41-2 · image 9. Sheet 8, lines 25–28 list Walter, Mae and their sons Charles and Donald. The occupation columns record school teaching for both parents.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154398/43290879-Kentucky-154398-0009.jpg",
+    "branch": "dills",
+    "ids": [
+      6,
+      12,
+      13
+    ],
+    "keys": [
+      "S_DILLS_004"
+    ]
+  },
+  {
+    "file": "scans/ky-41-2-0010.jpg",
+    "title": "After the Dills household",
+    "caption": "Grant County, Kentucky · ED 41-2 · image 10. Sheet 9 starts with household 95. The Dills entries end on the preceding image, a useful check when counting the children at home.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154398/43290879-Kentucky-154398-0010.jpg",
+    "branch": "dills",
+    "ids": [
+      6,
+      12,
+      13
+    ],
+    "keys": [
+      "S_DILLS_027"
+    ]
+  },
+  {
+    "file": "scans/ky-77-3-0035.jpg",
+    "title": "Georgia Patrick in Magoffin County",
+    "caption": "Magoffin County, Kentucky · ED 77-3 · image 35. Georgia Patrick’s name appears in a faint entry on line 22 of sheet 33, outside Salyersville.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-162351/43290879-Kentucky-162351-0035.jpg",
+    "branch": "dills",
+    "ids": [
+      27
+    ],
+    "keys": [
+      "S_DILLS_007"
+    ]
+  },
+  {
+    "file": "scans/ky-41-1-0006.jpg",
+    "title": "Three generations in Dry Ridge",
+    "caption": "Grant County, Kentucky · ED 41-1 · image 6. Lines 2–7 bring together Eugene and Naomi Marksberry, their children Gwen and Charles, and Naomi’s parents, Joe and Anna Miller.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154397/43290879-Kentucky-154397-0006.jpg",
+    "branch": "marksberry",
+    "ids": [
+      7,
+      14,
+      15,
+      30,
+      31
+    ],
+    "keys": [
+      "S_MARKSBERRY_004"
+    ]
+  },
+  {
+    "file": "scans/ky-41-1-0001.jpg",
+    "title": "Dry Ridge enumeration district",
+    "caption": "Grant County, Kentucky · ED 41-1 · image 1. The opening image identifies the district for the Marksberry and Miller households on image 6.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154397/43290879-Kentucky-154397-0001.jpg",
+    "branch": "marksberry",
+    "ids": [
+      7,
+      14,
+      15,
+      30,
+      31
+    ],
+    "keys": [
+      "S_MARKSBERRY_047"
+    ]
+  },
+  {
+    "file": "scans/ky-41-4-0028.jpg",
+    "title": "Charles and Cordie Clark",
+    "caption": "Grant County, Kentucky · ED 41-4 · image 28. Sheet 72, lines 11–13 list Charles, Cordie and a son. Cordie’s name, age and husband fit Cordelia Hancock’s later marriage to Charles Clarke. The census alone cannot establish her maiden name.",
+    "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154400/43290879-Kentucky-154400-0028.jpg",
+    "branch": "marksberry",
+    "ids": [
+      29
+    ],
+    "keys": [
+      "S_ROOT_003"
+    ]
+  }
+]

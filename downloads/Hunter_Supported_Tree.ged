@@ -1,0 +1,3355 @@
+0 HEAD
+1 SOUR FamilyArchive
+2 VERS 1.0
+2 NAME Family archive
+1 DEST ANY
+1 DATE 24 DEC 2026
+1 SUBM @U1@
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @U1@ SUBM
+1 NAME Family archive
+0 @I1@ INDI
+1 NAME Hunter Perry /Colson/
+1 SEX M
+1 NOTE Chart #1. Path to Hunter: Starting person.
+1 FAMC @F38@
+1 SOUR @S166@
+1 SOUR @S114@
+1 SOUR @S169@
+0 @I2@ INDI
+1 NAME John Perry /Colson/
+1 SEX M
+1 NOTE Chart #2. Path to Hunter: Confirmed.
+1 NOTE Link to Hunter Perry Colson • Confirmed
+1 FAMS @F38@
+1 FAMC @F39@
+1 SOUR @S166@
+1 SOUR @S1@
+1 SOUR @S22@
+1 SOUR @S4@
+1 SOUR @S169@
+0 @I3@ INDI
+1 NAME Melissa Lynn Dills /Colson/
+1 SEX F
+1 NOTE Chart #3. Path to Hunter: Confirmed.
+1 NOTE Link to Hunter Perry Colson • Confirmed
+1 FAMS @F38@
+1 FAMC @F40@
+1 SOUR @S166@
+1 SOUR @S114@
+1 SOUR @S169@
+1 SOUR @S22@
+0 @I4@ INDI
+1 NAME John /Colson/
+1 SEX M
+1 NAME John "Johnny" Colson
+2 TYPE aka
+1 NAME Johnny Colson
+2 TYPE aka
+1 BIRT
+2 DATE 23 FEB 1927
+2 PLAC Grant County, Kentucky, USA
+1 DEAT
+2 DATE 25 AUG 2007
+2 PLAC Corinth, Grant County, Kentucky, USA
+1 BURI
+2 PLAC Antioch Church of Christ Cemetery (Keefer Cemetery), Keefer, Grant County, Kentucky, USA
+1 OCCU Operating Engineer (50-year member, Ohio Operating Engineers)
+1 NOTE Biography • Born in rural Grant County in February 1927 as the sixth of ten children in William Perry and Annabell Dean Colson's Keefer Road farmhouse, Johnny C
+2 CONC olson grew up rooted in the close-knit farming community along Three Forks Creek. He married Wilma Louise Knight of Dry Ridge, and together they endured the hea
+2 CONC rtbreaking early losses of two young children, Steve Edwin in 1954 and Judith Ann in 1955, while raising four children in Corinth. For half a century, Johnny wo
+2 CONC rked as a proud member of the Ohio Operating Engineers while remaining a pillar of his home congregation as a lifetime member and elder of the Antioch Church o
+2 CONC f Christ. He passed away in Corinth in August 2007 at age eighty and was laid to rest beside generations of his Colson forebears in the Antioch/Keefer Cemetery.
+1 NOTE Open questions • Exact marriage date to Wilma Louise Knight (ca. 1947-1948) and 1950 U.S. Census enumeration page (not yet surfaced under OCR variants in Grant/
+2 CONC Owen/Kenton/Boone/Hamilton).
+1 NOTE Chart #4. Path to Hunter: Confirmed.
+1 NOTE Link to John Perry Colson • Confirmed
+1 FAMC @F1@
+1 FAMS @F39@
+1 SOUR @S1@
+1 SOUR @S2@
+1 SOUR @S3@
+1 SOUR @S7@
+1 SOUR @S166@
+1 SOUR @S22@
+0 @I5@ INDI
+1 NAME Wilma Louise /Knight/
+1 SEX F
+1 NAME Wilma Louise Colson
+2 TYPE aka
+1 NAME Mrs. John Colson
+2 TYPE aka
+1 BIRT
+2 DATE 15 MAR 1930
+2 PLAC Dry Ridge, Grant County, Kentucky
+1 DEAT
+2 DATE 11 DEC 2015
+2 PLAC Grant Center Nursing Home, Williamstown, Grant County, Kentucky
+1 BURI
+2 PLAC Antioch Church of Christ Cemetery, Corinth, Grant County, Kentucky
+1 OCCU Homemaker
+1 NOTE Biography • Born in Dry Ridge in the spring of 1930 as one of the youngest children in Jesse James Knight and Estelle Scroggin's large farm family, Wilma Louis
+2 CONC e Knight lost her mother before her third birthday in January 1933. She spent her adult life in Corinth, Grant County, Kentucky, married to John Colson, raisin
+2 CONC g their family and anchoring community life through the Antioch Church of Christ choir, the Order of the Eastern Star, and the Grant County Homemakers. Known fo
+2 CONC r her cooking and quiet care for neighbors, she outlived all of her siblings before passing away in Williamstown at age eighty-five.
+1 NOTE Open questions • Locate exact marriage record of John Colson and Wilma Louise Knight (~1946-1950) and confirm their 1950 U.S. Census enumeration.
+1 NOTE Chart #5. Path to Hunter: Confirmed.
+1 NOTE Link to John Perry Colson • Confirmed
+1 FAMC @F23@
+1 FAMS @F39@
+1 SOUR @S22@
+1 SOUR @S23@
+1 SOUR @S24@
+1 SOUR @S166@
+1 SOUR @S1@
+0 @I6@ INDI
+1 NAME Charles Edward /Dills/
+1 SEX M
+1 NAME Charlie Dills
+2 TYPE aka
+1 BIRT
+2 DATE 2 MAY 1934
+2 PLAC Williamstown, Grant County, Kentucky
+1 DEAT
+2 DATE 17 JAN 2014
+2 PLAC Cincinnati, Hamilton County, Ohio
+1 BURI
+2 PLAC Hill Crest Cemetery, Dry Ridge, Grant County, Kentucky
+1 OCCU Insurance agency owner (Dills Insurance Co. 50 years)
+1 OCCU School teacher
+1 OCCU Basketball coach
+1 OCCU Real estate and auctioneer (Grant County Real Estate & Auction Co.)
+1 OCCU Bank board member (Grant County Deposit Bank)
+1 OCCU Grant County Board of Education member
+1 NOTE Biography • Born in Williamstown during the height of the Great Depression to two lifelong Grant County educators, Charles Edward 'Charlie' Dills grew up in a d
+2 CONC eeply civic-minded household alongside his brothers Bill, Carl, and Don and sister Helen Ruth. After beginning his career as a school teacher and basketball coa
+2 CONC ch, he founded and operated Dills Insurance Company in Dry Ridge for half a century while also running Grant County Real Estate and Auction Company. He served h
+2 CONC is community as an Elder at Dry Ridge Christian Church, a Grant County Board of Education member, a Grant County Deposit Bank director, a Kiwanian, and an honor
+2 CONC ary Deputy Sheriff. Together with his wife Gwendolyn Marksberry, he raised four children, Chuck, Missy, Karen, and Carla, leaving a lasting legacy across Gran
+2 CONC t County.
+1 NOTE Chart #6. Path to Hunter: Confirmed.
+1 NOTE Link to Melissa Lynn Dills Colson • Confirmed
+1 FAMC @F36@
+1 FAMS @F40@
+1 SOUR @S114@
+1 SOUR @S115@
+1 SOUR @S116@
+1 SOUR @S117@
+1 SOUR @S118@
+1 SOUR @S141@
+1 SOUR @S166@
+1 SOUR @S169@
+0 @I7@ INDI
+1 NAME Gwendolyn /Marksberry/
+1 SEX F
+1 NAME Gwendolyn "Gwen" Marksberry Dills
+2 TYPE aka
+1 NAME Gwen Marksberry
+2 TYPE aka
+1 NAME Gwen Dills
+2 TYPE aka
+1 BIRT
+2 DATE 23 DEC 1942
+2 PLAC Dry Ridge, Grant County, Kentucky
+1 DEAT
+2 DATE 12 AUG 2023
+2 PLAC Dry Ridge, Grant County, Kentucky
+1 BURI
+2 PLAC Hill Crest Cemetery, Dry Ridge, Grant County, Kentucky
+1 OCCU Elementary schoolteacher (2nd grade, Dry Ridge Elementary School)
+1 OCCU Insurance agent and co-owner (Dills Insurance Co. Dry Ridge)
+1 NOTE Biography • Born in Dry Ridge, Grant County, Kentucky, on December 23, 1942, Gwendolyn "Gwen" Marksberry grew up at the heart of a tightly knit family, in the 1
+2 CONC 950 federal census, her parents Eugene and Naomi lived right beside her Miller grandparents in Dry Ridge. She began her career teaching second grade at Dry Ridg
+2 CONC e Elementary School before joining her husband, Charles Edward "Charlie" Dills, whom she married in 1963, as an insurance agent and co-owner of Dills Insuranc
+2 CONC e in Dry Ridge. Baptized early in life, she remained a lifelong pillar of the Dry Ridge Christian Church as well as local civic organizations including Kiwanis
+2 CONC , the Williamstown Woman's Club, and the Grant County Chamber of Commerce. Known for her love of the outdoors, flower gardens, and tending her yard on her zero-
+2 CONC turn mower, she died at her Dry Ridge residence on August 12, 2023, at age 80 and was laid to rest in Hill Crest Cemetery.
+1 NOTE Conflicting accounts • Initial project brief noted her living status needed verification; Stanley Funeral Homes obituary and Hill Crest Cemetery records confir
+2 CONC m she passed away on 12 Aug 2023 at age 80.
+1 NOTE Open questions • Exact marriage date in 1963 (marriage license on file in Grant County Clerk's office).
+1 NOTE Chart #7. Path to Hunter: Confirmed.
+1 NOTE Link to Melissa Lynn Dills Colson • Confirmed
+1 FAMC @F24@
+1 FAMS @F40@
+1 SOUR @S67@
+1 SOUR @S68@
+1 SOUR @S69@
+1 SOUR @S70@
+1 SOUR @S71@
+1 SOUR @S166@
+1 SOUR @S169@
+1 SOUR @S114@
+0 @I8@ INDI
+1 NAME William Perry /Colson/
+1 SEX M
+1 NAME William Perry "Bill" Colson
+2 TYPE aka
+1 NAME Bill Colson
+2 TYPE aka
+1 NAME William P. Colson
+2 TYPE aka
+1 BIRT
+2 DATE 5 APR 1890
+2 PLAC Owen County, Kentucky, USA
+1 DEAT
+2 DATE 26 MAY 1961
+2 PLAC Grant County, Kentucky, USA
+1 BURI
+2 PLAC Keefer Cemetery (Antioch Church of Christ Cemetery), Keefer, Grant County, Kentucky, USA
+1 OCCU Farmer
+1 NOTE Biography • Born on April 5, 1890, in the borderlands of Owen and Grant Counties, William Perry 'Bill' Colson inherited both his given and middle names directl
+2 CONC y from his grandfather, William Perry Colson of Owen County. By 1915 he had married Annabell Catherine Dean, and together they raised ten children, four sons an
+2 CONC d six daughters, on their farm along Keefer Road in southwestern Grant County. In May 1950, census enumerator John McClain recorded fifty-nine-year-old Willia
+2 CONC m and his wife Anna B. living right next door to their farming son Jesse D. Colson and down the road from William's brother Jasper 'Jack' Lee Colson and marrie
+2 CONC d daughter Loyal Epperson. Bill died in Grant County on May 26, 1961, at age seventy-one, and shares a granite headstone with Annabell in the Keefer Cemetery be
+2 CONC side the Antioch Church of Christ.
+1 NOTE Conflicting accounts • Secondary Skirvin/Colson compilations list Leona C. Colson as his twin born 5 Apr 1890, whereas Find a Grave (#23697936) gives Leona's bi
+2 CONC rth year as 1889. Needs 1900 U.S. Census check to confirm exact birth months of William and Leona.
+1 NOTE Open questions • Obtain 1961 KY Death Certificate (KDLA/OVS), WWI Draft Registration Card (1917), and 1900-1940 Federal Census schedules to upgrade link to #16/
+2 CONC #17 from HIGHLY PROBABLE to CONFIRMED and find exact marriage date/county to Annabell Dean.
+1 NOTE Chart #8. Path to Hunter: Confirmed.
+1 NOTE Link to John "Johnny" Colson • Confirmed. Multiple independent sibling obituaries (Jesse 2014, Libby 2019, Patsy 2026, Loyal 2005) align with Johnny's 2007 obit
+2 CONC uary and Keefer Cemetery family records naming William Perry Colson and Anna Bell Dean as their parents.
+1 FAMS @F1@
+1 FAMC @F2@
+1 SOUR @S2@
+1 SOUR @S3@
+1 SOUR @S4@
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+1 SOUR @S1@
+0 @I9@ INDI
+1 NAME Annabell Catherine /Dean/
+1 SEX F
+1 NAME Annabell Catherine "Anna Bell" Dean
+2 TYPE aka
+1 NAME Anna Bell Dean
+2 TYPE aka
+1 NAME Anna Belle Dean
+2 TYPE aka
+1 NAME Anna B. Colson
+2 TYPE aka
+1 NAME Annabell Colson
+2 TYPE aka
+1 BIRT
+2 DATE 7 MAY 1896
+2 PLAC Kentucky or Indiana (disputed)
+1 DEAT
+2 DATE 31 JAN 1962
+2 PLAC Kentucky, USA
+1 BURI
+2 PLAC Keefer Cemetery (Antioch Church of Christ Cemetery), Keefer, Grant County, Kentucky, USA
+1 OCCU Homemaker
+1 NOTE Biography • Born on May 7, 1896, to American-born parents, Annabell Catherine Dean completed the seventh grade before marrying Grant County farmer William Perr
+2 CONC y Colson around 1915. Over the next two decades in the rural Keefer community, she gave birth to and raised ten children, from Wilma in 1916 to Patricia in 1936
+2 CONC , honoring her own family name in her eldest son, Jesse Dean Colson. When the 1950 census taker visited their Keefer Road farm on May 2, just five days shy of h
+2 CONC er fifty-fourth birthday, Annabell was keeping house for Bill and their three youngest teenagers, Harry, Mary Elizabeth, and Patricia. She survived her husban
+2 CONC d by only eight months, dying on January 31, 1962, at age sixty-five, and rests beside him beneath their shared granite stone in Keefer Cemetery.
+1 NOTE Conflicting accounts • The census gives Kentucky. A later Indiana marriage index points to Moores Hill, Indiana. Her birthplace and the proposed Dean parents re
+2 CONC main open. Earlier assessment: Enumerated as age 54 on May 2, 1950 (5 days before turning 54 based on Find a Grave birth date 7 May 1896; technically 53 on Apri
+2 CONC l 1 Census Day, a common rounding).
+1 NOTE Open questions • PRIMARY BRICK WALL: Identify parents (#18/#19) and county of birth. Next steps: obtain her 31 Jan 1962 Kentucky Death Certificate (KDLA/OVS), h
+2 CONC er ~1914-1915 marriage record to William Perry Colson, Grant County News obituary (Feb 1962 via Grant Co. Public Library), and 1900/1910 Kentucky Federal Censu
+2 CONC s schedules for Dean households with a daughter born May 1896.
+1 NOTE Chart #9. Path to Hunter: Confirmed.
+1 NOTE Link to John "Johnny" Colson • Confirmed. Continuous birth span of all 10 children (1916-1936), consistent sibling obituaries naming Anna Bell Dean Colson, 195
+2 CONC 0 Census (Keefer Road), and resolution of Loyal Epperson and Wilma Arthur as married Colson sisters confirm Anna Bell Dean as Johnny's biological mother.
+1 FAMS @F1@
+1 SOUR @S2@
+1 SOUR @S3@
+1 SOUR @S4@
+1 SOUR @S7@
+1 SOUR @S21@
+1 SOUR @S1@
+0 @I10@ INDI
+1 NAME Jesse James /Knight/
+1 SEX M
+1 NAME Jesse J. Knight
+2 TYPE aka
+1 NAME Jessie J. Knight
+2 TYPE aka
+1 BIRT
+2 DATE 15 MAR 1886
+2 PLAC Grant County, Kentucky
+1 DEAT
+2 DATE 30 APR 1967
+2 PLAC Grant County Hospital, Williamstown, Grant County, Kentucky
+1 BURI
+2 PLAC Grassy Run Baptist Church Cemetery, Heekin, Grant County, Kentucky
+1 OCCU Farmer
+1 NOTE Service • Registered for World War I Draft (1917-1918), Grant County, Kentucky
+1 NOTE Biography • Jesse James Knight was born in Grant County, Kentucky, in March 1886 and spent his entire eighty-one years farming the ridges around Holbrook, Dry R
+2 CONC idge, and Williamstown. Around 1910 he married his second cousin, Estelle Scroggin, and together they brought fourteen children into the world before Estelle di
+2 CONC ed tragically at age thirty-seven in January 1933, leaving young children including two-year-old Wilma. Jesse later remarried Mary Elizabeth Haley, raised his f
+2 CONC amily through the Depression and World War II, and was laid to rest beside Estelle at Grassy Run Baptist Church Cemetery in Heekin in April 1967.
+1 NOTE Conflicting accounts • Early web tree summaries occasionally approximate his birth year as 1885; his shared gravestone (1886-1967), 1967 obituary (age 81), an
+2 CONC d WWI draft/FamilySearch vital index establish 15 Mar 1886.
+1 NOTE Open questions • Obtain copy of WWI draft registration card image, 1910-1940 census sheet images, Grant County marriage record to Estelle Scroggin, and locate h
+2 CONC is 1950 Census entry (likely mis-OCR'd in NARA index).
+1 NOTE Chart #10. Path to Hunter: Confirmed.
+1 NOTE Link to Wilma Louise Knight • Confirmed. Directly stated in Wilma Louise Colson's 2015 Stanley Funeral Homes obituary and corroborated by Find a Grave (#2093029
+2 CONC 2 / #145658910) and FamilySearch family group records.
+1 FAMS @F23@
+1 SOUR @S22@
+1 SOUR @S23@
+1 SOUR @S25@
+1 SOUR @S26@
+1 SOUR @S27@
+1 SOUR @S24@
+0 @I11@ INDI
+1 NAME Estelle /Scroggin/
+1 SEX F
+1 NAME Estella Scroggin
+2 TYPE aka
+1 NAME Estelle Scroggins
+2 TYPE aka
+1 NAME Estil S. Knight
+2 TYPE aka
+1 NAME Estel Knight
+2 TYPE aka
+1 BIRT
+2 DATE 8 OCT 1895
+2 PLAC Grant County, Kentucky
+1 DEAT
+2 DATE 3 JAN 1933
+2 PLAC Grant County, Kentucky
+1 BURI
+2 PLAC Grassy Run Baptist Church Cemetery, Heekin, Grant County, Kentucky
+1 OCCU Homemaker
+1 NOTE Biography • Estelle Scroggin was born in Grant County, Kentucky, in October 1895, descending from the pioneering Scroggin, Chipman, Kinman, and McCune familie
+2 CONC s of Eagle Creek and Holbrook. Marrying her second cousin Jesse James Knight in her mid-teens, she bore fourteen children in twenty-one years across Holbrook, S
+2 CONC tewartsville, and Dry Ridge. After the heartbreaking losses of her teenage daughter Aline and a stillborn infant daughter Jean in 1932, Estelle herself died o
+2 CONC n 3 January 1933 at just thirty-seven years old and was buried at Grassy Run Baptist Church Cemetery near her Scroggin grandparents and great-grandparents.
+1 NOTE Conflicting accounts • Birth day recorded as 8 Oct 1895 on Find a Grave (#20930288) and 9 Oct 1895 in FamilySearch index; gravestone reads 'ESTIL S 1895 - 1933'
+2 CONC . Surname appears interchangeably as Scroggin and Scroggins.
+1 NOTE Open questions • Inspect original 1933 Kentucky Death Certificate image for cause of death and exact birth day (8 vs 9 Oct 1895).
+1 NOTE Chart #11. Path to Hunter: Confirmed.
+1 NOTE Link to Wilma Louise Knight • Confirmed. Directly stated in Wilma Louise Colson's 2015 obituary ('Estelle Scroggins Knight') and corroborated by Find a Grave (#
+2 CONC 20930288) and FamilySearch records.
+1 FAMS @F23@
+1 SOUR @S22@
+1 SOUR @S26@
+1 SOUR @S27@
+1 SOUR @S28@
+0 @I12@ INDI
+1 NAME Walter Carl /Dills/
+1 SEX M
+1 NAME Walter Carl Dills, Sr.
+2 TYPE aka
+1 NAME Walter C. Dills
+2 TYPE aka
+1 NAME Walter Dills
+2 TYPE aka
+1 BIRT
+2 DATE 10 JUL 1905
+2 PLAC Williamstown, Grant County, Kentucky
+1 DEAT
+2 DATE 2 JAN 1998
+2 PLAC Williamstown, Grant County, Kentucky
+1 BURI
+2 PLAC Williamstown Cemetery, Williamstown, Grant County, Kentucky
+1 OCCU Public school teacher (Grant County, Williamstown, and Kenton County school systems)
+1 NOTE Biography • Born in Williamstown in 1905 to William Walter Dills and Nancy Bird Risen, Walter Carl Dills, Sr. devoted his working life to public education acros
+2 CONC s Grant County, Williamstown, and Kenton County schools. He married fellow educator Martha Mae Patrick of Salyersville, Magoffin County, uniting Northern Kentuc
+2 CONC ky Bluegrass roots with deep Eastern Kentucky Appalachian heritage. Active in Williamstown Baptist Church, the Masonic Grant Lodge No. 85, and the Retired Teach
+2 CONC ers Association, he and Mae raised five children in Williamstown, enduring the tragic loss of their youngest son Donald Ray in 1963 at age 26. Upon his death a
+2 CONC t age 92 in January 1998, his community established the Walter Dills Scholarship Fund in his memory.
+1 NOTE Conflicting accounts • One secondary web search snippet misstated his death date as 26 Dec 1995; resolved via his original 3 Jan 1998 Kentucky Post obituary ('d
+2 CONC ied Friday' = 2 Jan 1998, age 92) and Williamstown Cemetery stone (10 Jul 1905 - 2 Jan 1998). The FamilySearch profile gives 1904. The marker and obituary age b
+2 CONC oth favor 1905.
+1 NOTE Open questions • Locate exact marriage license date and county for Walter Carl Dills Sr. and Martha Mae Patrick (c. 1925-1926) and verify 1910-1940 Federal Cens
+2 CONC us household entries.
+1 NOTE Chart #12. Path to Hunter: Confirmed.
+1 NOTE Link to Charles Edward Dills • Confirmed. Directly proven by Charlie's 2014 obituary, brothers D.W. and Walter Jr.'s obituaries, father's 1998 Kentucky Post obi
+2 CONC tuary, and original NARA 1950 Census (Grant Co. ED 41-2, sheet 8, lines 25–28).
+1 FAMS @F36@
+1 SOUR @S114@
+1 SOUR @S115@
+1 SOUR @S116@
+1 SOUR @S117@
+1 SOUR @S118@
+1 SOUR @S119@
+1 SOUR @S142@
+0 @I13@ INDI
+1 NAME Martha Mae /Patrick/
+1 SEX F
+1 NAME Mae Patrick Dills
+2 TYPE aka
+1 NAME May Patrick
+2 TYPE aka
+1 BIRT
+2 DATE 19 FEB 1906
+2 PLAC Salyersville, Magoffin County, Kentucky
+1 DEAT
+2 DATE 25 MAR 2003
+2 PLAC Williamstown, Grant County, Kentucky
+1 BURI
+2 PLAC Williamstown Cemetery, Williamstown, Grant County, Kentucky
+1 OCCU Public school teacher (Grant County and Kenton County schools)
+1 NOTE Biography • Born in February 1906 in Salyersville, Magoffin County, Martha Mae Patrick grew up in a large ten-child household on Burning Fork headed by Dona Cal
+2 CONC ahan Patrick and Georgia Jackson. Like her older sister Dr. Lenore Patrick Chipman, who became a pioneering physician and eventually practiced in Williamstown
+2 CONC , Mae pursued education and carried Eastern Kentucky grit to Northern Kentucky. She married Walter Carl Dills, Sr. taught for years in both Grant and Kenton Cou
+2 CONC nty public schools, and remained a lifelong member of Salyersville Methodist Church alongside Williamstown's Order of the Eastern Star. Living to age 97, she br
+2 CONC idged nearly a full century from Appalachian frontier traditions to modern Grant County life.
+1 NOTE Conflicting accounts • OCR of 'The Name and Family of Patrick' on Archive.org misread 'Mae' as 'Hay Patrick who married Walter Dills'; resolved tentatively vi
+2 CONC a her 2003 Kentucky Post obituary, Williamstown gravestone, and brother Henry Clay Patrick's 2014 obituary. The memorial notice was published 26 March 2003. Th
+2 CONC e text reports death the previous day.
+1 NOTE Open questions • Confirm exact marriage date/place to Walter Carl Dills, Sr. (c. 1925-1926) and locate her 1910 and 1920 Magoffin County census entries.
+1 NOTE Chart #13. Path to Hunter: Confirmed.
+1 NOTE Link to Charles Edward Dills • Confirmed. Directly proven by Charlie's 2014 obituary, mother's 2003 Kentucky Post obituary, siblings' obituaries, and NARA 195
+2 CONC 0 Census.
+1 FAMS @F36@
+1 FAMC @F37@
+1 SOUR @S114@
+1 SOUR @S115@
+1 SOUR @S116@
+1 SOUR @S117@
+1 SOUR @S118@
+1 SOUR @S121@
+1 SOUR @S130@
+1 SOUR @S143@
+0 @I14@ INDI
+1 NAME Othello Eugene /Marksberry/
+1 SEX M
+1 NAME Eugene Marksberry
+2 TYPE aka
+1 NAME O. Eugene Marksberry
+2 TYPE aka
+1 BIRT
+2 DATE 16 APR 1913
+2 PLAC Owenton, Owen County, Kentucky
+1 DEAT
+2 DATE 28 APR 1962
+2 PLAC Dry Ridge, Grant County, Kentucky
+1 BURI
+2 PLAC Hill Crest Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE Biography • Othello Eugene Marksberry, known throughout Dry Ridge simply as Eugene, was born on April 16, 1913, in Owenton, Owen County, Kentucky, the third o
+2 CONC f four sons of William Benjamin Marksberry and Cordelia "Cordie" Hancock. After marrying Naomi Alene Miller of neighboring Sherman, Kentucky, he settled with he
+2 CONC r in Dry Ridge, Grant County, where the couple endured the heartbreaking loss of their two-day-old son Harold Gene in October 1940 before raising four children
+2 CONC : Gwen, Mary Jo, Charles "Chuck," and Larry. In the 1950 federal census, Eugene and Naomi were enumerated in Dry Ridge immediately alongside Naomi's parents, Jo
+2 CONC e Clark Miller and Anna Mary Mitchell. Tragically, Eugene passed away on April 28, 1962, just twelve days past his forty-ninth birthday and barely six weeks aft
+2 CONC er his own mother's death; he rests in Hill Crest Cemetery in Dry Ridge.
+1 NOTE Conflicting accounts • Must not be confused with a distinct Eugene Marksberry (d. Feb 2001, Cincinnati, OH; Formica employee; husband of Juanita Fanning) or wit
+2 CONC h Kirby Smith Marksberry's collateral Dry Ridge branch.
+1 NOTE Open questions • Obtain 1920/1930/1940 US Census images, WWII draft registration card (1940), marriage record to Naomi Alene Miller (c. 1938–1939), and 1962 K
+2 CONC Y Death Certificate for occupation and exact cause of death.
+1 NOTE Chart #14. Path to Hunter: Confirmed.
+1 NOTE Link to Gwendolyn "Gwen" Marksberry Dills • Confirmed. Directly proven by 1950 US Federal Census (ED 41-1, Grant Co. KY) listing Gwendolyn in household of O. Eu
+2 CONC gene & Naomi A. Marksberry, corroborated by Gwen Dills's 2023 obituary, Naomi Marksberry's 2012 obituary, and brother Chuck Marksberry's 2023 obituary.
+1 FAMS @F24@
+1 SOUR @S68@
+1 SOUR @S69@
+1 SOUR @S70@
+1 SOUR @S72@
+1 SOUR @S73@
+1 SOUR @S67@
+0 @I15@ INDI
+1 NAME Naomi Alene /Miller/
+1 SEX F
+1 NAME Naomi Alene Miller Marksberry
+2 TYPE aka
+1 NAME Naomi A. Marksberry
+2 TYPE aka
+1 NAME Naomi Alene Marksberry
+2 TYPE aka
+1 BIRT
+2 DATE 29 SEP 1916
+2 PLAC Sherman, Grant County, Kentucky
+1 DEAT
+2 DATE 15 FEB 2012
+2 PLAC Williamstown, Grant County, Kentucky
+1 BURI
+2 PLAC Hill Crest Cemetery, Dry Ridge, Grant County, Kentucky
+1 OCCU Licensed beautician
+1 NOTE Biography • Naomi Alene Miller was born on September 29, 1916, in the historic stagecoach village of Sherman in Grant County, Kentucky, the daughter of Joe Clar
+2 CONC k Miller and Anna Mary Mitchell. After marrying Othello Eugene Marksberry, she made her lifelong home in Dry Ridge, where she worked as a licensed beautician an
+2 CONC d raised four surviving children, Gwen, Mary Jo, Charles, and Larry, showing remarkable resilience after Eugene's untimely death in 1962 left her a widow for ne
+2 CONC arly half a century. Deeply devoted to the Dry Ridge Christian Church, she sang in the choir, served in the Christian Women's Fellowship, and became beloved acr
+2 CONC oss town for cooking meals for any neighbor in need. She passed away at Grant Manor Nursing Home in Williamstown on February 15, 2012, at the age of 95, and wa
+2 CONC s buried beside her husband in Hill Crest Cemetery.
+1 NOTE Conflicting accounts • Initial brief listed approximate death date as 17 Feb 2012 (newspaper publication date); Stanley Funeral Homes obituary and Legacy.com no
+2 CONC tice confirm she died Wednesday, February 15, 2012.
+1 NOTE Open questions • Obtain marriage record to Othello Eugene Marksberry (c. 1938–1939).
+1 NOTE Chart #15. Path to Hunter: Confirmed.
+1 NOTE Link to Gwendolyn "Gwen" Marksberry Dills • Confirmed. Directly proven by 1950 US Federal Census (ED 41-1, Grant Co. KY) and obituaries of both Naomi (2012) an
+2 CONC d Gwen (2023).
+1 FAMS @F24@
+1 FAMC @F25@
+1 SOUR @S68@
+1 SOUR @S69@
+1 SOUR @S70@
+1 SOUR @S73@
+1 SOUR @S74@
+1 SOUR @S75@
+1 SOUR @S67@
+0 @I16@ INDI
+1 NAME Aaron /Colson/
+1 SEX M
+1 NAME Aaron C. Colson
+2 TYPE aka
+1 NAME Aaron Colston
+2 TYPE aka
+1 BIRT
+2 DATE 1 MAY 1854
+2 PLAC Owen County, Kentucky, USA
+1 DEAT
+2 DATE 25 OCT 1921
+2 PLAC Keefer, Grant County, Kentucky, USA
+1 BURI
+2 PLAC Keefer Cemetery (Antioch Church of Christ Cemetery), Keefer, Grant County, Kentucky, USA
+1 OCCU Farmer
+1 NOTE Biography • Born on May 1, 1854, in northern Owen County, Aaron Colson was named after his maternal grandfather, Eagle Creek pioneer Aaron Stephenson. Enumerate
+2 CONC d as a boy in his parents' Owen County household in 1860 and 1870, he came of age just as the ten-square-mile Keefer and Corinth district was transferred from O
+2 CONC wen County to Grant County in 1876. In late 1878 he married Martha Catherine Roland, uniting the Colson line with Owen County's Roland, Skirvin, and Doane famil
+2 CONC ies, and together they raised children including Thomas, Mary Ann, Leona, William Perry, Jasper 'Jack' Lee, and Elizabeth Ellen. Aaron died in Keefer on Octobe
+2 CONC r 25, 1921, at age sixty-seven and is buried with Martha beneath a shared granite marker in Keefer Cemetery.
+1 NOTE Conflicting accounts • Marriage date to Martha Catherine Roland cited as 10 Sep 1878 (Owen Co. KY, Find a Grave #23698017/#23698051) vs. 9 Dec 1878 (secondary S
+2 CONC kirvin/Colson compilations).
+1 NOTE Open questions • Retrieve Aaron Colson's 1921 KY Death Certificate (KDLA) and 1900/1910/1920 Grant County Census images to verify exact household listing and pa
+2 CONC rents' names on the death certificate.
+1 NOTE Chart #16. Path to Hunter: Highly probable.
+1 NOTE Link to William Perry "Bill" Colson • Highly probable. Named in Find a Grave #23698153 and multiple Grant County Colson/Skirvin/Blackburn compilations; 1950 Cen
+2 CONC sus age (59 on 1 Apr 1950) matches 5 Apr 1890 exactly; lived on Keefer Road next to brother Jack L. Colson and in same county as sister Leona Penick; named dire
+2 CONC ctly for paternal grandfather #32 William Perry Colson. Needs 1900/1910 census manuscript or 1961 KY Death Certificate to upgrade to CONFIRMED. Follow-up report
+2 CONC : Strengthened HIGHLY PROBABLE: now backed by indexed primary records on FS KV29-844 (20 attached sources) including 18 Oct 1915 Ripley Co. IN marriage ('Perr
+2 CONC y Colson' & 'Annabelle Catherine Dean', Indiana Marriages 1811–2019, requiring both parents' names), 1917–1918 WWI Draft Card ('William Perry Colston'), 1920 Gr
+2 CONC ant Co. Census ('William Colston' & 'Aaron Colston'), 1950 Grant Co. Census Keefer Rd proximity to siblings Jack Colson & Leona Penick, and Keefer Cemetery FG #
+2 CONC 23698153. Held at HIGHLY PROBABLE under strict GPS pending visual inspection of the 1900/1910 census, 1915 marriage application image, or 26 May 1961 KY Death C
+2 CONC ertificate.
+1 FAMS @F2@
+1 FAMC @F3@
+1 SOUR @S7@
+1 SOUR @S9@
+1 SOUR @S20@
+1 SOUR @S4@
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S170@
+1 SOUR @S183@
+0 @I17@ INDI
+1 NAME Martha Catherine /Roland/
+1 SEX F
+1 NAME Martha C. Roland
+2 TYPE aka
+1 NAME Martha Colson
+2 TYPE aka
+1 BIRT
+2 DATE 4 JUL 1858
+2 PLAC Owen County, Kentucky, USA
+1 DEAT
+2 DATE 11 JAN 1941
+2 PLAC Cincinnati / Norwood, Hamilton County, Ohio, USA
+1 BURI
+2 PLAC Keefer Cemetery (Antioch Church of Christ Cemetery), Keefer, Grant County, Kentucky, USA
+1 OCCU Homemaker
+1 NOTE Biography • Martha Catherine Roland was born in Owen County, Kentucky, around July 1858, the youngest daughter of Rowan C. Roland and Mary Ann Skirvin. She gre
+2 CONC w up in the Lusby's Mill neighborhood near the Grant County border and married Aaron Colson in late 1878, spending her married decades raising a large family i
+2 CONC n the Keefer community. After Aaron's death in 1921, Martha lived nearly twenty more years, eventually spending her final days across the Ohio River in Norwood/
+2 CONC Cincinnati, Ohio. She died in January 1941 at age eighty-two and was brought home to Kentucky to be laid beside Aaron in Keefer Cemetery.
+1 NOTE Conflicting accounts • Birth date recorded as 4 Jul 1858 (Find a Grave #23698051 & stone '1858, 1941') vs. 25 Apr 1858/1859 (secondary compilations) vs. 1860 (W
+2 CONC ikiTree bio text); 1870 census age 11 aligns with 1858-1859. Death date recorded as 11 Jan 1941 in Cincinnati, OH (Find a Grave) vs. 1 Jan 1941 in Norwood, OH (
+2 CONC WikiTree citing Ohio Death Certificates 1908-1953) vs. Grant Co. KY (secondary tree).
+1 NOTE Open questions • Inspect exact 1941 Ohio Death Certificate (State Archives Series 3094, Hamilton Co./Norwood) to resolve 1 Jan vs. 11 Jan 1941 and confirm exac
+2 CONC t birthdate and parental names.
+1 NOTE Chart #17. Path to Hunter: Highly probable.
+1 NOTE Link to William Perry "Bill" Colson • Highly probable. Aaron Colson's only documented wife (m. 1878, d. 1941); named as William Perry Colson's mother in Fin
+2 CONC d a Grave #23698153 and Grant Co. compilations. Needs 1900/1910 census image or 1961 KY Death Certificate for CONFIRMED. Follow-up report: Aaron Colson's sole w
+2 CONC ife (m. 10 Sep 1878 Owen Co. KY; d. 11 Jan 1941 Cincinnati, OH; bur. Keefer Cemetery); linked across FS KV29-844 / K236-QRB and FG #23698153. Pending visual ins
+2 CONC pection of 1900/1910 census, 1915 Ripley Co. IN marriage image, or 1961 KYDC.
+1 FAMS @F2@
+1 FAMC @F4@
+1 SOUR @S7@
+1 SOUR @S16@
+1 SOUR @S4@
+1 SOUR @S6@
+1 SOUR @S170@
+1 SOUR @S183@
+0 @I26@ INDI
+1 NAME Dona Calahan /Patrick/
+1 SEX M
+1 NAME Dona C. Patrick
+2 TYPE aka
+1 NAME Dona Patrick
+2 TYPE aka
+1 NAME Donah Patrick
+2 TYPE aka
+1 BIRT
+2 DATE 10 FEB 1875
+2 PLAC Burning Fork, Magoffin County, Kentucky
+1 DEAT
+2 DATE 14 JAN 1949
+2 PLAC Magoffin County, Kentucky
+1 BURI
+2 PLAC Blue Grass Cemetery, Salyersville, Magoffin County, Kentucky
+1 OCCU Farmer (Burning Fork, Magoffin County)
+1 NOTE Biography • Born in February 1875 on the historic Burning Fork homestead of his parents John Wesley Patrick and Abigail Salyer, Dona Calahan Patrick grew up i
+2 CONC n one of Magoffin County's most influential founding families, his older brother Ashland T. Patrick became a prominent circuit judge and his brother John H. ser
+2 CONC ved as sheriff. On September 13, 1899, Dona married Georgia Jackson in Magoffin County, and the couple remained on Burning Fork for the next half-century, raisi
+2 CONC ng ten children. Their household valued learning and community service, producing a pioneering female physician (Dr. Lenore Patrick Chipman) and dedicated publi
+2 CONC c school teacher Martha Mae Patrick Dills. Dona died on January 14, 1949, at age 73 and rests in Blue Grass Cemetery in Salyersville.
+1 NOTE Open questions • Verify 1880-1940 Magoffin County census schedules and obtain 1949 KY Death Certificate for exact cause of death and occupation details.
+1 NOTE Chart #26. Path to Hunter: Highly probable.
+1 NOTE Link to Martha Mae Patrick • Highly probable. Directly proven by brother Henry Clay Patrick's 2014 obituary (naming parents Dona Patrick & Georgia Jackson and s
+2 CONC ister Mae Dills), Mae's 2003 Kentucky Post obituary (naming brother Henry C. Patrick & birthplace Salyersville), Blue Grass Cemetery memorials, and 'The Name an
+2 CONC d Family of Patrick' reunion monograph.
+1 FAMS @F37@
+1 SOUR @S118@
+1 SOUR @S121@
+1 SOUR @S122@
+1 SOUR @S129@
+1 SOUR @S130@
+1 SOUR @S146@
+0 @I27@ INDI
+1 NAME Georgia /Jackson/
+1 SEX F
+1 NAME Georgia Patrick
+2 TYPE aka
+1 NAME Georgia Anna Jackson
+2 TYPE aka
+1 BIRT
+2 DATE 3 JAN 1881
+2 PLAC Magoffin County, Kentucky
+1 DEAT
+2 DATE 19 MAY 1981
+2 PLAC Magoffin County, Kentucky
+1 BURI
+2 PLAC Blue Grass Cemetery, Salyersville, Magoffin County, Kentucky
+1 OCCU Homemaker
+1 NOTE Biography • Born on January 3, 1881, in eastern Kentucky's rugged Appalachian hills, Georgia Jackson married Dona Calahan Patrick on September 13, 1899, in Mago
+2 CONC ffin County at the age of eighteen. Together they built a home along Burning Fork outside Salyersville and raised ten children, four sons and six daughters, thr
+2 CONC ough two world wars and the Great Depression. Following Dona's death in January 1949, Georgia remained in Magisterial District 1 of Magoffin County, where feder
+2 CONC al enumerators recorded her household in the 1950 Census. Demonstrating remarkable longevity, she lived past her one-hundredth birthday before passing away on M
+2 CONC ay 19, 1981, and was laid to rest beside Dona in Salyersville's Blue Grass Cemetery.
+1 NOTE Conflicting accounts • Her parentage (#54/#55) is UNRESOLVED due to major online tree conflations: (1) One genealogy.com post falsely claimed Jack Jackson & Nor
+2 CONC a Fairchild (impossible, as Nora Fairchild was born Aug 18, 1881, seven months AFTER Georgia); (2) Several FamilySearch trees merge her with 'Gertie' Jackson (b
+2 CONC . 1881, daughter of Gabriel Jackson & Josephine Litteral), but Gertie Jackson married Jeremiah L. Pennington and died in 1902. Nelson Jackson and Tempy Gullet
+2 CONC t are stronger candidates. Their memorials name a daughter Georgia but her married identity needs verification.
+1 NOTE Open questions • Obtain Georgia Patrick's May 1981 Kentucky Death Certificate (KDLA), 1899 Magoffin County marriage bond/consent (for father's signature), and S
+2 CONC alyersville Independent May 1981 obituary to prove #54/#55.
+1 NOTE Chart #27. Path to Hunter: Highly probable.
+1 NOTE Link to Martha Mae Patrick • Highly probable. Directly proven by brother Henry Clay Patrick's 2014 obituary, 1899 Magoffin Co. marriage of Dona Patrick & Georgi
+2 CONC a Jackson, and Blue Grass Cemetery linked memorials.
+1 FAMS @F37@
+1 SOUR @S120@
+1 SOUR @S121@
+1 SOUR @S122@
+1 SOUR @S130@
+1 SOUR @S147@
+1 SOUR @S157@
+1 SOUR @S158@
+1 SOUR @S159@
+1 SOUR @S160@
+1 SOUR @S118@
+0 @I30@ INDI
+1 NAME Joe Clark /Miller/
+1 SEX M
+1 NAME Joe C. Miller
+2 TYPE aka
+1 NAME Joseph Clark Miller
+2 TYPE aka
+1 BIRT
+2 DATE 1892
+2 PLAC Dry Ridge, Grant County, Kentucky
+1 DEAT
+2 DATE 1973
+2 PLAC Grant County, Kentucky
+1 BURI
+2 PLAC Hill Crest Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE Biography • Joe Clark Miller was born in Dry Ridge, Grant County, Kentucky, around 1892–1893, the only son of prominent Dry Ridge druggist George W. Miller an
+2 CONC d Adella N. Clark, carrying his mother's family surname as his middle name. In its May 1901 Souvenir Edition, The Williamstown Courier affectionately describe
+2 CONC d him as "a bright boy, a child of 7, Joe C. the light of the household." He married Anna Mary Mitchell and lived briefly in nearby Sherman, where their daughte
+2 CONC r Naomi Alene was born in 1916, before settling permanently in Dry Ridge with their two children, Harold Mitchell Miller and Naomi Alene Miller. In the 1950 cen
+2 CONC sus, Joe and Anna lived right beside Naomi and Eugene Marksberry's family; Joe passed away in 1973 and was buried in Hill Crest Cemetery near his parents.
+1 NOTE Conflicting accounts • Gravestone inscription gives 1892–1973, while the May 30, 1901 Williamstown Courier calls him 'a child of 7' (suggesting 1893–1894) and t
+2 CONC he April 1930 census lists age 36 (suggesting 1893–1894). Check 1900 census and WWI draft registration card for exact birth month/day.
+1 NOTE Open questions • Obtain WWI draft card (1917–1918), 1900/1910/1920 censuses, marriage record to Anna Mary Mitchell (c. 1912), and 1973 KY Death Index entry fo
+2 CONC r exact birth and death dates.
+1 NOTE Chart #30. Path to Hunter: Confirmed.
+1 NOTE Link to Naomi Alene Miller Marksberry • Confirmed. Directly proven by Naomi's 2012 Stanley Funeral Homes obituary naming 'Joe Clark Miller and Anna Mary Mitchel
+2 CONC l Miller', 1930 Dry Ridge census listing Naomi A. Miller (13) in Joe C. Miller's household, 1950 census showing Joe C. & Anna M. Miller immediately adjacent t
+2 CONC o O. Eugene & Naomi Marksberry, and KY Birth Index #51932 naming mother Naomi Miller.
+1 FAMS @F25@
+1 FAMC @F26@
+1 SOUR @S68@
+1 SOUR @S70@
+1 SOUR @S75@
+1 SOUR @S81@
+1 SOUR @S82@
+1 SOUR @S83@
+1 SOUR @S73@
+0 @I31@ INDI
+1 NAME Anna Mary /Mitchell/
+1 SEX F
+1 NAME Anna Mary Mitchell Miller
+2 TYPE aka
+1 NAME Anna M. Miller
+2 TYPE aka
+1 BIRT
+2 DATE OCT 1892
+2 PLAC Kentucky
+1 DEAT
+2 DATE 1988
+2 PLAC Grant County, Kentucky
+1 BURI
+2 PLAC Hill Crest Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE Biography • Anna Mary Mitchell was born in Kentucky in 1892 (around October 1892) and married Joe Clark Miller of Dry Ridge, Grant County, around 1912. Togethe
+2 CONC r they raised two children, Harold Mitchell Miller (1913–1990), who proudly carried his mother's maiden surname as his middle name, and Naomi Alene Miller (1916
+2 CONC –2012), born in Sherman, Kentucky. Living in Dry Ridge beside her daughter's family in 1950, Anna Mary outlived her husband by fifteen years and reached the rem
+2 CONC arkable age of 95 or 96 before her death in 1988. She is buried beside Joe Clark Miller in Hill Crest Cemetery in Dry Ridge.
+1 NOTE Conflicting accounts • Gravestone gives 1892–1988; 1930 census gives age 36 (suggesting 1893–1894).
+1 NOTE Open questions • Parents (#62 & #63 Mitchell) remain UNRESOLVED, obtain 1900/1910 Grant County US Census, marriage license to Joe Clark Miller (c. 1912), 1988 K
+2 CONC Y Death Certificate, and Grant County News 1988 obituary.
+1 NOTE Chart #31. Path to Hunter: Confirmed.
+1 NOTE Link to Naomi Alene Miller Marksberry • Confirmed. Directly proven by Naomi's 2012 obituary, 1930 and 1950 Grant County censuses, and corroborated by brother Ha
+2 CONC rold Mitchell Miller's middle name.
+1 FAMS @F25@
+1 SOUR @S68@
+1 SOUR @S70@
+1 SOUR @S75@
+1 SOUR @S81@
+1 SOUR @S84@
+0 @I32@ INDI
+1 NAME William Perry /Coulson/
+1 SEX M
+1 NAME William Perry Colson
+2 TYPE aka
+1 NAME William Colston
+2 TYPE aka
+1 NAME William Colstson
+2 TYPE aka
+1 NAME William Colson
+2 TYPE aka
+1 BIRT
+2 DATE ABT 11 DEC 1821
+2 PLAC Harrison or Grant County, Kentucky, USA
+1 DEAT
+2 DATE EST 1890
+2 PLAC Grant County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (probably Grant or Owen County, Kentucky)
+1 OCCU Farmer
+1 NOTE Biography • Born in northern Kentucky around December 11, 1821, just over a year after Kentucky created Perry County to honor War of 1812 hero Commodore Olive
+2 CONC r Hazard Perry, William Perry Colson introduced the middle name 'Perry' that would echo across five generations of his descendants. The eldest son of Jesse Coul
+2 CONC son and Elizabeth Robinson, he married Sarah Washington Stephenson in Owenton in November 1845. Over the next three decades the couple farmed along the Grant-Ow
+2 CONC en county border near Lusby's Mill and Keefer, raising eleven children whose surname gradually stabilized in public records from Coulson and Colston to Colson
+2 CONC . William died sometime between the 1880 and 1900 federal censuses, leaving a broad Grant County posterity that intermarried with the Roland, Marksberry, and Bl
+2 CONC ackburn families.
+1 NOTE Conflicting accounts • Exact death date and burial place unproven; alive in 1880 Census, deceased before 1900 Census when Sarah W. Colson is recorded widowed.
+1 NOTE Open questions • Search Grant County probate/deed records (1880-1900) and Jesse Coulson's 1853 will transcript to confirm exact death date and verify William Pe
+2 CONC rry's share in his father's estate.
+1 NOTE Chart #32. Path to Hunter: Highly probable.
+1 NOTE Link to Aaron Colson • Confirmed. Directly enumerated as child Aaron in William and Sarah W. Colston's household in 1860 and 1870 Owen County, KY Federal Census
+2 CONC es (FS: MZB4-LML, MXW1-9G7) and corroborated by Keefer Cemetery memorial #23698017.
+1 FAMS @F3@
+1 FAMC @F5@
+1 SOUR @S7@
+1 SOUR @S8@
+1 SOUR @S9@
+1 SOUR @S10@
+1 SOUR @S21@
+0 @I33@ INDI
+1 NAME Sarah Washington /Stephenson/
+1 SEX F
+1 NAME Sarah Stevenson
+2 TYPE aka
+1 NAME Sarah W. Colson
+2 TYPE aka
+1 NAME Sarah W. Coulson
+2 TYPE aka
+1 BIRT
+2 DATE JUL 1826
+2 PLAC Woodford or Scott County, Kentucky, USA
+1 DEAT
+2 DATE AFT 1900
+2 PLAC Keefer, Grant County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (probably Grant County, Kentucky)
+1 OCCU Homemaker
+1 NOTE Biography • Born in Kentucky in July 1826 as the daughter of Eagle Creek settler Aaron Stephenson and Mary Woollums, Sarah Washington Stephenson carried a patri
+2 CONC otic middle name fitting the granddaughter of a Revolutionary War soldier who had once stood before General George Washington. At nineteen she married William P
+2 CONC erry Colson in Owenton, and across the next half-century she bore eleven children on their Grant-Owen border farm, seven of whom were still living when the 190
+2 CONC 0 census found her widowed in the Corinth district alongside her son Cornelius. She passed on her father's name to her son Aaron Colson and lived past the tur
+2 CONC n of the twentieth century in the Keefer community.
+1 NOTE Conflicting accounts • Birthplace cited as Woodford Co. KY on WikiTree vs. Scott/Campbell Co. KY where her father Aaron Stephenson appeared in 1820-1830 censuse
+2 CONC s.
+1 NOTE Open questions • Determine exact death date (after June 1900, likely before 1911 statewide KY death registration) and burial site.
+1 NOTE Chart #33. Path to Hunter: Highly probable.
+1 NOTE Link to Aaron Colson • Confirmed. Directly enumerated in 1860/1870 Owen Co. censuses with William and Sarah W. Colston; named for Sarah's father Aaron Stephenso
+2 CONC n.
+1 FAMS @F3@
+1 FAMC @F6@
+1 SOUR @S7@
+1 SOUR @S8@
+1 SOUR @S9@
+1 SOUR @S15@
+0 @I34@ INDI
+1 NAME Rowan C. /Roland/
+1 SEX M
+1 NAME Rowan "Roan" C. Roland
+2 TYPE aka
+1 NAME Roan Roland
+2 TYPE aka
+1 NAME R. C. Roland
+2 TYPE aka
+1 NAME Rowan Roland
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1817
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE EST 1870
+2 PLAC Owen County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (probably Owen County, Kentucky)
+1 OCCU Farmer
+1 NOTE Biography • Born in Kentucky around 1817, Rowan 'Roan' C. Roland almost certainly received his given name from Rowan County, North Carolina, the ancestral homel
+2 CONC and of his parents John Roland Jr. and Rebecca Doane. In May 1840 he married Mary Ann Skirvin in Owen County with the consent of her father, Hard-shell Baptis
+2 CONC t preacher John Skirvin Jr. and appeared on the 1840 census on the very same page as both his father and his father-in-law. Farming at Lusby's Mill in eastern O
+2 CONC wen County for three decades, Rowan and Mary Ann raised at least nine children, including Martha Catherine Roland, before Rowan died sometime between 1870 and 1
+2 CONC 880.
+1 NOTE Conflicting accounts • Marriage date recorded as 12 May 1840 (FHL 272,770; bond 10 May 1840) vs. 12 Jan 1840 (secondary citation on FHL 000272772). 1860 censu
+2 CONC s misindexed on FamilySearch as Lawrence Co. (MZBC-F1D) vs. District 2, Owen Co. p. 289 (FHL 803391).
+1 NOTE Open questions • Locate exact death date (between 1870 and 1880) and probate/burial record in Owen County.
+1 NOTE Chart #34. Path to Hunter: Highly probable.
+1 NOTE Link to Martha Catherine Roland • Confirmed. Directly enumerated as Martha (age 11) in household of R. C. Roland and Mary Ann Roland in 1870 Lusby's Mill, Owe
+2 CONC n County, KY Census (M593_493, p. 187A) and corroborated by Find a Grave #23698051.
+1 FAMS @F4@
+1 FAMC @F7@
+1 SOUR @S16@
+1 SOUR @S17@
+1 SOUR @S7@
+0 @I35@ INDI
+1 NAME Mary Ann /Skirvin/
+1 SEX F
+1 NAME Mary Ann Skivan
+2 TYPE aka
+1 NAME Mary Ann Roland
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1820
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE AFT 1880
+2 PLAC Owen County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (probably Owen County, Kentucky)
+1 OCCU Homemaker
+1 NOTE Biography • Born in Kentucky around 1820 to cabinetmaker and Hard-shell Baptist preacher John Skirvin Jr. and his first wife Eva Sinnet, Mary Ann Skirvin lost h
+2 CONC er mother in 1833 while still a teenager. In May 1840 she married neighboring farmer Rowan C. Roland in Owen County with her father's written consent, and was r
+2 CONC emembered among her father's heirs in his 1859 Owen County will. After raising a large family at Lusby's Mill, Mary Ann survived her husband and appeared as a w
+2 CONC idow in the 1880 census living with her youngest daughter Louisa.
+1 NOTE Open questions • Determine exact death date after 1880 census and burial place.
+1 NOTE Chart #35. Path to Hunter: Highly probable.
+1 NOTE Link to Martha Catherine Roland • Confirmed. Directly enumerated in 1870 Owen Co. Census in Rowan & Mary Ann Roland's household and corroborated by Find a Grav
+2 CONC e #23698051.
+1 FAMS @F4@
+1 FAMC @F8@
+1 SOUR @S16@
+1 SOUR @S19@
+1 SOUR @S7@
+0 @I60@ INDI
+1 NAME George W. /Miller/
+1 SEX M
+1 NAME George Miller
+2 TYPE aka
+1 BIRT
+2 DATE 12 MAY 1864
+2 PLAC Clermont County, Ohio
+1 DEAT
+2 DATE 2 FEB 1931
+2 PLAC Dry Ridge, Grant County, Kentucky
+1 BURI
+2 PLAC Hill Crest Cemetery, Dry Ridge, Grant County, Kentucky
+1 OCCU Farmhand (youth, Clermont Co. OH)
+1 OCCU General store clerk (J. B. Sanders, Dry Ridge, 1883–1889)
+1 OCCU Druggist and sole proprietor (George W. Miller Drug Store, Atkins Block, Dry Ridge, 1894–1931)
+1 NOTE Biography • Born on a Clermont County, Ohio farm on May 12, 1864, to Henry Miller and Sarah Park, George W. Miller left the Buckeye State in February 1883 at ag
+2 CONC e eighteen and walked into Dry Ridge, Grant County, Kentucky, to make his own fortune. After six years clerking in J. B. Sanders's general store and mastering p
+2 CONC harmacy on his own, he partnered with J. A. Judy in 1894 to buy the J. A. Johnson Stand before buying Judy out to become sole proprietor of Dry Ridge's only dru
+2 CONC g store, an enterprise praised in 1901 as the finest country-town drug store in Northern Kentucky, occupying a 14-by-60-foot storefront in the Atkins Block wher
+2 CONC e his nephew Frank Sargeant of Felicity, Ohio worked as clerk. Following the early death of his first wife, Carrie A. Prather, in 1888, George married Adella N
+2 CONC . Clark of Dry Ridge about 1891, and their household centered on their son Joe Clark Miller. George W. Miller died in Dry Ridge on February 2, 1931, at age 66 (
+2 CONC KY Death Certificate #3828) and rests in Hill Crest Cemetery.
+1 NOTE Conflicting accounts • The 1901 Williamstown Courier gives his first marriage to Carrie A. Prather of Dry Ridge as March 1, 1882, while also stating he moved t
+2 CONC o Dry Ridge in February 1883, either he visited/courted across the Ohio River before moving permanently, or 1882 is a typographical slip for 1884/1885; also pri
+2 CONC nted second wife's name as 'Adullah N. Clark' instead of 'Adella N. Clark'.
+1 NOTE Open questions • Inspect 1870/1880 Clermont County, Ohio censuses (Franklin Township / Felicity area) to document his parents Henry Miller & Sarah Park and iden
+2 CONC tify the sister who married a Sargeant (mother of nephew Frank Sargeant).
+1 NOTE Chart #60. Path to Hunter: Confirmed.
+1 NOTE Link to Joe Clark Miller • Confirmed. Directly proven by the May 30, 1901 Williamstown Courier biography of George W. Miller ('married to Miss Adullah [Adella
+2 CONC ] N. Clark, of Dry Ridge. A bright boy, a child of 7, Joe C. is the light of the household'), exact middle name Clark matching mother Adella N. Clark, identica
+2 CONC l Dry Ridge residence, and shared burial in Hill Crest Cemetery.
+1 FAMS @F26@
+1 FAMC @F27@
+1 SOUR @S82@
+1 SOUR @S83@
+1 SOUR @S89@
+1 SOUR @S75@
+0 @I61@ INDI
+1 NAME Adella N. /Clark/
+1 SEX F
+1 NAME Adella N. Clark Miller
+2 TYPE aka
+1 NAME Adullah N. Clark (1901 Williamstown Courier transcription)
+2 TYPE aka
+1 NAME Addie Clark Miller
+2 TYPE aka
+1 BIRT
+2 DATE 4 JUL 1853
+2 PLAC Grant County, Kentucky
+1 DEAT
+2 DATE 18 MAR 1935
+2 PLAC Dry Ridge, Grant County, Kentucky
+1 BURI
+2 PLAC Hill Crest Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE Biography • Born on Independence Day, July 4, 1853, in Grant County, Kentucky, Adella N. Clark was the youngest of at least seven children of Maryland-born farm
+2 CONC er John T. Clark and Nancy Theobald, growing up near Dry Ridge alongside siblings including the noted thoroughbred horseman Francis Marion Clark. Around 1891, a
+2 CONC t age 38, she married Dry Ridge druggist George W. Miller, eleven years her junior, and became mother to their son Joe Clark Miller, who preserved her family'
+2 CONC s surname in his own name. Though a 1901 newspaper profile misprinted her given name as "Adullah," her gravestone and Kentucky Death Certificate #6498 firmly re
+2 CONC cord her as Adella N. Clark Miller, daughter of J. T. Clark and Nancy Theobald. She died in Dry Ridge on March 18, 1935, at age 81 and lies beside George in Hil
+2 CONC l Crest Cemetery.
+1 NOTE Conflicting accounts • Given name printed as 'Adullah N. Clark' in the 1901 Williamstown Courier / KYGenWeb transcription, whereas her gravestone and KY Death C
+2 CONC ertificate #6498 record 'Adella N. Clark'.
+1 NOTE Open questions • Verify 1860, 1870, 1880, 1900, 1910, 1920, and 1930 census entries.
+1 NOTE Chart #61. Path to Hunter: Confirmed.
+1 NOTE Link to Joe Clark Miller • Confirmed. Directly proven by the 1901 Williamstown Courier biography, Joe Clark Miller's middle name Clark, Dry Ridge residence, an
+2 CONC d Hill Crest Cemetery burials.
+1 FAMS @F26@
+1 FAMC @F28@
+1 SOUR @S82@
+1 SOUR @S83@
+1 SOUR @S89@
+1 SOUR @S90@
+1 SOUR @S91@
+1 SOUR @S75@
+0 @I64@ INDI
+1 NAME Jesse /Coulson/
+1 SEX M
+1 NAME Jesse "Jessie" Coulson
+2 TYPE aka
+1 NAME Jessie Coulson
+2 TYPE aka
+1 NAME Jesse Colson
+2 TYPE aka
+1 NAME Jesse Colston
+2 TYPE aka
+1 BIRT
+2 DATE ABT 2 MAR 1799
+2 PLAC Harrison County, Kentucky, USA
+1 DEAT
+2 DATE MAR 1853
+2 PLAC Grant County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Grant County, Kentucky)
+1 OCCU Farmer
+1 NOTE Biography • Born in Kentucky around March 1799 as the son of Pennsylvania-born settler John Coulson and Eunice Casey, Jesse Coulson came of age on the norther
+2 CONC n Bluegrass frontier. On June 3, 1819, he married Elizabeth Robinson in Harrison County, uniting his family with the colonial Virginia Robinson line; the follow
+2 CONC ing year, the creation of Grant County placed his farm squarely inside the new county's borders. Jesse and Elizabeth raised eight children before her early deat
+2 CONC h around 1839, and Jesse remained in Grant County through the 1850 census until his death and probate in March 1853. His given name became a lasting Colson fami
+2 CONC ly staple, carried down to his great-great-grandson Jesse Dean Colson Sr.
+1 NOTE Open questions • Obtain full verbatim transcription of Jesse Coulson's 1853 Grant County will/probate file to confirm every named heir directly.
+1 NOTE Chart #64. Path to Hunter: Highly probable.
+1 NOTE Link to William Perry Colson • Highly probable. Consistent with Jesse Coulson's 1819 Harrison Co. marriage, 1850 Grant Co. census proximity, 1853 Grant Co. prob
+2 CONC ate family group, and son's name Jesse Colson (b. 1848). Inspect verbatim 1853 will text to upgrade to CONFIRMED.
+1 FAMS @F5@
+1 FAMC @F9@
+1 SOUR @S10@
+1 SOUR @S11@
+1 SOUR @S12@
+1 SOUR @S13@
+1 SOUR @S8@
+1 SOUR @S9@
+0 @I65@ INDI
+1 NAME Elizabeth /Robinson/
+1 SEX F
+1 NAME Betsy Robinson
+2 TYPE aka
+1 NAME Elizabeth Coulson
+2 TYPE aka
+1 NAME Elizabeth Colson
+2 TYPE aka
+1 BIRT
+2 DATE ABT 26 MAR 1800
+2 PLAC Virginia or Kentucky, USA
+1 DEAT
+2 DATE BEF 1839
+2 PLAC Grant County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Grant County, Kentucky)
+1 OCCU Homemaker
+1 NOTE Biography • Born around March 1800 into the sprawling sixteen-child household of Revolutionary War veteran Francis Robinson and Mary Terrell, Elizabeth Robinso
+2 CONC n brought a direct lineage from colonial Virginia's First Families into the Kentucky frontier. She married Jesse Coulson in Harrison County on June 3, 1819, an
+2 CONC d bore eight children in neighboring Grant County, including her eldest son William Perry Colson and her youngest boys Thomas and Samuel. She appears to have pa
+2 CONC ssed away around 1839, shortly before her father wrote his December 1840 Harrison County will remembering his young Coulson grandsons Thomas and Samuel by name.
+1 NOTE Conflicting accounts • Francis Robinson's Dec 1840 will names both 'Betsy Robinson' and grandsons 'Thomas Colson and Samuel Colson'; researchers note Elizabet
+2 CONC h likely died ca. 1839 (before the 1850 census where Jesse is without her).
+1 NOTE Open questions • Inspect full original text of Francis Robinson's 1840 Harrison Co. will to clarify the bequest to 'Betsy Robinson' vs. Colson grandsons.
+1 NOTE Chart #65. Path to Hunter: Highly probable.
+1 NOTE Link to William Perry Colson • Highly probable. Jesse Coulson's wife from 3 Jun 1819 to ca. 1839, encompassing William Perry's Dec 1821 birth.
+1 FAMS @F5@
+1 FAMC @F10@
+1 SOUR @S10@
+1 SOUR @S11@
+1 SOUR @S13@
+0 @I66@ INDI
+1 NAME Aaron /Stephenson/
+1 SEX M
+1 NAME Aaron Stevenson
+2 TYPE aka
+1 BIRT
+2 DATE 8 SEP 1784
+2 PLAC Kentucky (Jessamine or Harrison County area), USA
+1 DEAT
+2 DATE 1859
+2 PLAC Owen County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Owen County, Kentucky)
+1 OCCU Farmer
+1 OCCU Miller ('Stephenson's Mills', Campbell Co. 1834)
+1 NOTE Biography • Born on September 8, 1784, shortly after his parents' arduous flatboat journey down the Ohio River into frontier Kentucky, Aaron Stephenson spent hi
+2 CONC s life farming and milling across northern Kentucky's creek valleys. Before 1810 he married Mary 'Polly' Woollums in Scott County, and over the next decades the
+2 CONC y raised eleven children across Scott, Campbell, and Owen counties, including running 'Stephenson's Mills' near Piner in 1834. By 1840 Aaron had settled along E
+2 CONC agle Creek in Owen County, where he farmed until his death in 1859, passing his given name down to his grandson Aaron Colson.
+1 NOTE Open questions • Verify Owen County probate/settlement record for Aaron Stephenson (1859) explicitly naming daughter Sarah Colson.
+1 NOTE Chart #66. Path to Hunter: Highly probable.
+1 NOTE Link to Sarah Washington Stephenson • Highly probable. Owen Co. geographic/chronological match (1845 marriage in Owenton where Aaron Stephenson lived 1840-1859)
+2 CONC , Stephenson family records, and direct naming of son #16 Aaron Colson after Aaron Stephenson.
+1 FAMS @F6@
+1 FAMC @F11@
+1 SOUR @S8@
+1 SOUR @S15@
+1 SOUR @S9@
+0 @I67@ INDI
+1 NAME Mary /Woollums/
+1 SEX F
+1 NAME Mary "Polly" Woollums
+2 TYPE aka
+1 NAME Polly Woollums
+2 TYPE aka
+1 NAME Mary Woolums
+2 TYPE aka
+1 NAME Mary Stevenson
+2 TYPE aka
+1 NAME Mary Stephenson
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1790
+2 PLAC Kentucky, USA
+1 DEAT
+2 DATE AFT 1865
+2 PLAC Owen County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Owen County, Kentucky)
+1 OCCU Homemaker
+1 NOTE Biography • Born in Kentucky around 1790, Mary 'Polly' Woollums married Aaron Stephenson before 1810 in Scott County and stood beside him through five decades o
+2 CONC f frontier farming across Scott, Campbell, and Owen counties. She raised eleven children in the Eagle Creek valley, including Sarah Washington Stephenson, and a
+2 CONC fter Aaron's death in 1859 lived with her son James G. Stephenson in the 1860 census before passing away in the mid-1860s.
+1 NOTE Open questions • Identify primary documentary evidence for Mary Woollums's parents in early Scott/Bourbon/Fayette County, KY records.
+1 NOTE Chart #67. Path to Hunter: Highly probable.
+1 NOTE Link to Sarah Washington Stephenson • Highly probable. Aaron Stephenson's documented wife in Scott/Campbell/Owen counties (1810-1850).
+1 FAMS @F6@
+1 SOUR @S15@
+0 @I68@ INDI
+1 NAME John /Roland/
+1 SEX M
+1 NAME John Roland (Rowland) Jr.
+2 TYPE aka
+1 NAME John Rowland Jr.
+2 TYPE aka
+1 NAME Master John Rowland
+2 TYPE aka
+1 NAME John Rolin
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1771
+2 PLAC Rowan County, North Carolina
+1 DEAT
+2 DATE 1 DEC 1868
+2 PLAC Owen County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Owen County, Kentucky)
+1 OCCU Farmer
+1 NOTE Biography • Born in Rowan County, North Carolina, around 1771, John Roland Jr. migrated across the mountains into northern Kentucky by the turn of the nineteent
+2 CONC h century. On January 5, 1801, he posted bond in Harrison County to marry fellow Rowan County native Rebecca Doane, with the written consent of her parents Heze
+2 CONC kiah and Sarah Doane. John farmed in Grant County during the 1820s and 1830s before settling in Owen County, where the 1840 census listed him on the same shee
+2 CONC t as his grown sons Rowan, Rudolph Neat, Lewis, and Benjamin. Famed locally for his longevity, he lived well into his nineties before dying in Owen County on De
+2 CONC cember 1, 1868.
+1 NOTE Conflicting accounts • Birth year 1771 (1850 census age 79, primary) vs. 1764 (Find a Grave #149033027 & newspaper longevity clipping).
+1 NOTE Open questions • Verify primary North Carolina/Kentucky link between John Roland Jr. and parents John Roland Sr. & Esther Neat.
+1 NOTE Chart #68. Path to Hunter: Highly probable.
+1 NOTE Link to Rowan "Roan" C. Roland • Highly probable. 1840 Owen Co. Census p. 190 enumerates John Roland alongside sons Rowan, Rudolph N. Lewis, and Benjamin; Rowa
+2 CONC n named his eldest son Rudolph Neat Roland (b. 1841) after his brother and grandmother's family; GSMD-approved lineage.
+1 FAMS @F7@
+1 SOUR @S17@
+1 SOUR @S16@
+0 @I69@ INDI
+1 NAME Rebecca /Doane/
+1 SEX F
+1 NAME Rebeckhah Doan
+2 TYPE aka
+1 NAME Rebecca Roland
+2 TYPE aka
+1 NAME Rebecca Rowland
+2 TYPE aka
+1 BIRT
+2 DATE MAY 1779
+2 PLAC Rowan County, North Carolina
+1 DEAT
+2 DATE BEF 1868
+2 PLAC Owen County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Owen County, Kentucky)
+1 OCCU Homemaker
+1 NOTE Biography • Born in Rowan County, North Carolina, in May 1779 during the Revolutionary War, Rebecca Doane carried deep Cape Cod and Plymouth Colony roots westwa
+2 CONC rd over the Wilderness Road into Kentucky with her parents, Hezekiah Doane III and Sarah Bland. On January 5, 1801, her parents signed their written consent i
+2 CONC n Harrison County for Rebecca to marry John Roland Jr. Together they raised a long-lived frontier family across Grant and Owen counties, where the 1850 census r
+2 CONC ecorded seventy-year-old North Carolina-born Rebecca still keeping house beside John. She died in Owen County by 1868, bridging colonial New England directly in
+2 CONC to northern Kentucky's Colson heritage.
+1 NOTE Open questions • Confirm exact death date between 1850 and 1868.
+1 NOTE Chart #69. Path to Hunter: Highly probable.
+1 NOTE Link to Rowan "Roan" C. Roland • Highly probable. John Roland Jr.'s only documented wife (m. 1801, alive 1850); both born in Rowan Co. NC (explaining son Rowan'
+2 CONC s given name).
+1 FAMS @F7@
+1 FAMC @F12@
+1 SOUR @S17@
+1 SOUR @S18@
+0 @I70@ INDI
+1 NAME John /Skirvin/
+1 SEX M
+1 NAME John Skirvin Jr.
+2 TYPE aka
+1 NAME John Skervin
+2 TYPE aka
+1 NAME John Shervin
+2 TYPE aka
+1 BIRT
+2 DATE 1784
+2 PLAC Culpeper County, Virginia
+1 DEAT
+2 DATE 15 JUL 1859
+2 PLAC Owen County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Owen County, Kentucky)
+1 OCCU Farmer
+1 OCCU Cabinetmaker
+1 OCCU Hard-shell Baptist Preacher
+1 NOTE Biography • Born in Culpeper County, Virginia, in 1784, John Skirvin Jr. moved west with his family to Kentucky's Bluegrass region, where he married Eva Sinne
+2 CONC t in Fayette County in February 1806. A man of varied frontier talents, he supported his large family as a farmer and skilled cabinetmaker while also preachin
+2 CONC g in local Hard-shell Baptist congregations across Grant and Owen counties. After Eva's death in 1833 he remarried Polly Ann Shafer Bingham in Grant County, gav
+2 CONC e written consent for his daughter Mary Ann's marriage to Roan Roland in 1840, and left a detailed Owen County will naming his children before his death in Jul
+2 CONC y 1859.
+1 NOTE Open questions • Inspect Owen County Will Book E, p. 126 image directly to verify exact wording of bequest to daughter Mary Ann Roland.
+1 NOTE Chart #70. Path to Hunter: Highly probable.
+1 NOTE Link to Mary Ann Skirvin • Confirmed. Directly proven by John Skirvin's written parental consent on the 10 May 1840 Owen County marriage bond and by his 1859 Ow
+2 CONC en County Will (Book E, p. 126) naming daughter Mary.
+1 FAMS @F8@
+1 FAMC @F13@
+1 SOUR @S16@
+1 SOUR @S19@
+0 @I71@ INDI
+1 NAME Eva /Sinnet/
+1 SEX F
+1 NAME Eva "Eve" Sinnet
+2 TYPE aka
+1 NAME Eve Sonnet
+2 TYPE aka
+1 NAME Eva Sennet
+2 TYPE aka
+1 NAME Eva Sinnett
+2 TYPE aka
+1 NAME Eve Skirvin
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1787
+2 PLAC Germany or Virginia/Kentucky (tradition: Germany)
+1 DEAT
+2 DATE BEF 1833
+2 PLAC Grant or Owen County, Kentucky, USA
+1 BURI
+2 PLAC Unknown
+1 OCCU Homemaker
+1 NOTE Migration • Secondary family accounts state birth in Germany ca. 1788; unproven by primary immigration records.
+1 NOTE Biography • Eva Sinnet, recorded in early Kentucky marriage files as Eve Sinnet or Sonnet, married John Skirvin Jr. in Fayette County, Kentucky, in late Februar
+2 CONC y 1806, with her aunt Mary Smith noted on the marriage record. Over twenty-seven years of frontier life in Fayette, Grant, and Owen counties, she raised a larg
+2 CONC e family including Mary Ann, Enoch, and William Skirvin. She died in 1833 before her husband's remarriage that September, leaving her German birth tradition a
+2 CONC s an open lead for future research.
+1 NOTE Conflicting accounts • German birthplace claimed on secondary trees without primary source.
+1 NOTE Open questions • Research Fayette County, KY Sinnet/Sennet/Smith records (1790-1810) to identify Eva's parents and confirm whether she was German-born.
+1 NOTE Chart #71. Path to Hunter: Highly probable.
+1 NOTE Link to Mary Ann Skirvin • Confirmed. John Skirvin Jr.'s first wife from Feb 1806 until her death in 1833, covering Mary Ann's ca. 1820 birth.
+1 FAMS @F8@
+1 SOUR @S19@
+0 @I120@ INDI
+1 NAME Henry /Miller/
+1 SEX M
+1 BIRT
+2 PLAC Ohio (probable)
+1 DEAT
+2 PLAC Clermont County, Ohio (probable)
+1 OCCU Farmer (Clermont County, Ohio)
+1 NOTE Biography • Henry Miller farmed in Clermont County, Ohio, almost certainly in or near Franklin Township and the Ohio River village of Felicity, where his grands
+2 CONC on Frank Sargeant later resided. Married to Sarah Park, Henry raised his son George W. Miller (born May 12, 1864) to work the family farm until George crossed t
+2 CONC he Ohio River into Kentucky in 1883 to become Dry Ridge's leading druggist. Henry Miller's name and marriage to Sarah Park are directly preserved in primary vit
+2 CONC al records on George W. Miller's 1931 Kentucky Death Certificate (#3828). Further research in Clermont County censuses (1850–1880) and probate records is neede
+2 CONC d to recover Henry's exact dates and parentage.
+1 NOTE Open questions • Inspect 1860, 1870, and 1880 US Censuses of Franklin Township / Felicity, Clermont County, Ohio and Clermont County marriage records (Henry Mil
+2 CONC ler & Sarah Park/Parks) to recover birth/death dates, full list of children (including the daughter who married a Sargeant), and parents.
+1 NOTE Chart #120. Path to Hunter: Confirmed.
+1 NOTE Link to George W. Miller • Confirmed. Directly proven by Kentucky Death Certificate #3828 (1931) explicitly naming 'Henry Miller & Sarah Park' as parents of Geo
+2 CONC rge W. Miller, corroborated by 1901 Williamstown Courier sketch noting he grew up on his father's farm in Clermont County, Ohio.
+1 FAMS @F27@
+1 SOUR @S82@
+1 SOUR @S83@
+0 @I121@ INDI
+1 NAME Sarah /Park/
+1 SEX F
+1 NAME Sarah Park Miller
+2 TYPE aka
+1 NAME Sarah Parks
+2 TYPE aka
+1 BIRT
+2 PLAC Ohio (probable)
+1 DEAT
+2 PLAC Clermont County, Ohio (probable)
+1 NOTE Biography • Sarah Park married Clermont County, Ohio farmer Henry Miller and was the mother of Dry Ridge druggist George W. Miller, born May 12, 1864, in Clermo
+2 CONC nt County. Her maiden name is preserved directly on her son's 1931 Kentucky Death Certificate (#3828). Together with Henry, she raised their family in southwest
+2 CONC ern Ohio near the Felicity/Franklin Township area where the Park/Parks and Sargeant families were also long established.
+1 NOTE Open questions • Search Clermont and neighboring Brown County, Ohio marriage books and 1850–1880 censuses for Henry Miller & Sarah Park(s) to recover her date
+2 CONC s and parents.
+1 NOTE Chart #121. Path to Hunter: Confirmed.
+1 NOTE Link to George W. Miller • Confirmed. Directly proven by Kentucky Death Certificate #3828 (1931) naming mother Sarah Park.
+1 FAMS @F27@
+1 SOUR @S82@
+1 SOUR @S83@
+0 @I122@ INDI
+1 NAME John T. /Clark/
+1 SEX M
+1 NAME J. T. Clark
+2 TYPE aka
+1 BIRT
+2 DATE 1808
+2 PLAC Maryland
+1 DEAT
+2 DATE 1890
+2 PLAC Grant County, Kentucky
+1 BURI
+2 PLAC Clement Theobald Family Cemetery, north of Dry Ridge, Grant County, Kentucky
+1 OCCU Farmer
+1 NOTE Biography • Born in Maryland in 1808, John T. Clark joined the early nineteenth-century migration from Maryland into northern Kentucky, settling on farmland nea
+2 CONC r Dry Ridge in Grant County. There he married Nancy Theobald (1811–1893), linking his household directly into one of Grant County's founding Maryland-origin fam
+2 CONC ilies; local histories even note that the county's first Methodist congregation was organized at Clement Theobald's house immediately beside the Clark residence
+2 CONC . John and Nancy raised at least seven children, Francis Marion, Elizabeth, twins Mary Agnes and Parker, Sandford T. Jennie J. and youngest daughter Adella N. C
+2 CONC lark. John died in 1890 at age 81 or 82 and was buried beside Nancy in the Clement Theobald Family Cemetery north of Dry Ridge.
+1 NOTE Conflicting accounts • An early History of Grant County sketch refers to 'the present residence of John W. Clark' near Clement Theobald's house, likely a middle
+2 CONC -initial slip for John T. Clark or a neighboring kinsman.
+1 NOTE Open questions • Parents of John T. Clark (b. 1808, Maryland) remain UNRESOLVED, check 1850–1880 Grant County US Censuses, Grant County marriage bond to Nancy T
+2 CONC heobald (c. 1835–1839), and Maryland-to-Grant County Clark deeds/wills.
+1 NOTE Chart #122. Path to Hunter: Confirmed.
+1 NOTE Link to Adella N. Clark Miller • Confirmed. Directly proven by Kentucky Death Certificate #6498 (1935) explicitly naming 'J T Clark & Nancy Theobold' as parent
+2 CONC s of Adella N. Clark Miller.
+1 FAMS @F28@
+1 SOUR @S89@
+1 SOUR @S90@
+1 SOUR @S91@
+1 SOUR @S94@
+1 SOUR @S95@
+0 @I123@ INDI
+1 NAME Nancy /Theobald/
+1 SEX F
+1 NAME Nancy Theobald Clark
+2 TYPE aka
+1 NAME Nancy Theobold
+2 TYPE aka
+1 BIRT
+2 DATE 1811
+2 PLAC Kentucky
+1 DEAT
+2 DATE 1893
+2 PLAC Grant County, Kentucky
+1 BURI
+2 PLAC Clement Theobald Family Cemetery, north of Dry Ridge, Grant County, Kentucky
+1 NOTE Biography • Nancy Theobald was born in Kentucky in 1811 into the prominent pioneer Theobald family that migrated from St. Mary's and Charles counties, Maryland
+2 CONC , through Bourbon County to the Dry Ridge area of Grant County. She married Maryland native John T. Clark, and together they raised at least seven children on t
+2 CONC heir farm near Dry Ridge, from Francis Marion (born 1840) to youngest daughter Adella N. Clark (born 1853). Her lifetime spanned nearly the entire nineteenth ce
+2 CONC ntury, from the eve of the War of 1812 through the Gilded Age. Nancy died in 1893 at age 81 or 82 and was laid to rest beside her husband in the Clement Theobal
+2 CONC d Family Cemetery north of Dry Ridge.
+1 NOTE Conflicting accounts • Direct transcript of Clement Theobald's September 1837 Grant County will should be examined to elevate her parent link from HIGHLY PROBAB
+2 CONC LE to CONFIRMED.
+1 NOTE Open questions • Inspect Grant County Will Book (Sept 1837 will of Clement Theobald) and Grant County marriage bond for John T. Clark & Nancy Theobald.
+1 NOTE Chart #123. Path to Hunter: Confirmed.
+1 NOTE Link to Adella N. Clark Miller • Confirmed. Directly proven by Kentucky Death Certificate #6498 (1935) explicitly naming mother 'Nancy Theobold'.
+1 FAMS @F28@
+1 FAMC @F29@
+1 SOUR @S89@
+1 SOUR @S90@
+1 SOUR @S91@
+1 SOUR @S95@
+1 SOUR @S96@
+0 @I128@ INDI
+1 NAME John /Coulson/
+1 SEX M
+1 NAME John Coulson (Coleson  or  Colson) Sr.
+2 TYPE aka
+1 NAME John Coleson
+2 TYPE aka
+1 NAME John Colson Sr.
+2 TYPE aka
+1 BIRT
+2 DATE ABT 7 FEB 1769
+2 PLAC Pennsylvania
+1 DEAT
+2 DATE 2 FEB 1834
+2 PLAC Harrison County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Harrison or Grant County, Kentucky)
+1 OCCU Farmer / Frontier Settler
+1 NOTE Biography • Born in colonial Pennsylvania around February 7, 1769, John Coulson Sr. is the earliest verified patriarch of the Grant County Colson line. Having m
+2 CONC igrated to Kentucky's Bluegrass frontier by early statehood, he posted bond in Bourbon County on April 20, 1790, to marry Eunice Casey, with Joseph Casey servin
+2 CONC g as bondsman. Settling along Crooked Creek in the territory that shifted from Bourbon into Harrison and Grant counties, John and Eunice raised at least five ch
+2 CONC ildren, Hulda, Elizabeth, Jesse, John Jr. and Eunice. In December 1826 the aging couple deeded their 63-1/4-acre Crooked Creek farm to son John Jr. for ten doll
+2 CONC ars on the condition that they could live out their days there, and John Sr. died in Harrison County on February 2, 1834.
+1 NOTE Conflicting accounts • Internet trees frequently attach Edward Colson of England as father; disproven by geographical impossibility (that Edward never emigrate
+2 CONC d to Pennsylvania).
+1 NOTE Open questions • Search 1770s-1780s Pennsylvania tax/land lists and early Bourbon/Harrison Co. KY deeds to determine John Coulson Sr.'s Pennsylvania county of b
+2 CONC irth and parents.
+1 NOTE Chart #128. Path to Hunter: Highly probable.
+1 NOTE Link to Jesse "Jessie" Coulson • Highly probable. Harrison/Grant County geographical cluster, 1819 Harrison Co. marriage, and direct naming of Jesse's son Josep
+2 CONC h Casey Colston (b. 1826) after mother Eunice Casey's family.
+1 FAMS @F9@
+1 SOUR @S12@
+1 SOUR @S21@
+1 SOUR @S10@
+0 @I129@ INDI
+1 NAME Eunice /Casey/
+1 SEX F
+1 NAME Eunice "Unice" Casey
+2 TYPE aka
+1 NAME Unice Casey
+2 TYPE aka
+1 NAME Eunice Coulson
+2 TYPE aka
+1 NAME Eunice Coleson
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1770
+2 PLAC Virginia or Pennsylvania (tradition: Irish immigrant parents)
+1 DEAT
+2 DATE AFT 1826
+2 PLAC Harrison or Grant County, Kentucky, USA
+1 BURI
+2 PLAC Unknown
+1 OCCU Homemaker
+1 NOTE Migration • Secondary family accounts state her parents were Irish immigrants; unverified by primary records.
+1 NOTE Biography • Born around 1770, possibly to Irish immigrant parents according to descendants' accounts, Eunice Casey married John Coulson in Bourbon County, Kentu
+2 CONC cky, in April 1790 with Joseph Casey standing as bondsman. She spent more than three decades raising her family in the Harrison and Grant County hills, where he
+2 CONC r maiden name was later honored in her grandson Joseph Casey Colston. Still living in December 1826 when she co-signed the Crooked Creek farm deed reserving a h
+2 CONC ome for herself and John, Eunice passed away in northern Kentucky around the 1830s.
+1 NOTE Open questions • Research Bourbon/Harrison Co. KY records for Joseph Casey (#258 probable father) to verify Eunice's exact parentage and origins.
+1 NOTE Chart #129. Path to Hunter: Highly probable.
+1 NOTE Link to Jesse "Jessie" Coulson • Highly probable. John Coulson Sr.'s wife from 20 Apr 1790 (Bourbon Co. bond) through at least Dec 1826 (Grant Co. Crooked Cree
+2 CONC k deed); directly reflected in grandson Joseph Casey Colston's name.
+1 FAMS @F9@
+1 SOUR @S12@
+0 @I130@ INDI
+1 NAME Francis /Robinson/
+1 SEX M
+1 NAME Francis "Frank" Robinson
+2 TYPE aka
+1 NAME Frank Robinson
+2 TYPE aka
+1 BIRT
+2 DATE 2 MAR 1765
+2 PLAC Spotsylvania County, Virginia
+1 DEAT
+2 DATE 31 DEC 1840
+2 PLAC Cynthiana, Harrison County, Kentucky, USA
+1 BURI
+2 PLAC Robinson Cemetery, Harrison County, Kentucky, USA
+1 OCCU Planter / Farmer
+1 NOTE Service • Revolutionary War, Private, Virginia Troops, enlisted March 1781 (NARA M1916 Military Headstone Application & 1937 marker)
+1 NOTE Biography • Born in Spotsylvania County, Virginia, on March 2, 1765, Francis 'Frank' Robinson was the son of county magistrate Major William Robinson and grands
+2 CONC on of Virginia's former Acting Royal Governor John Robinson. Just days after turning sixteen in March 1781, Francis enlisted as a private in the Virginia troop
+2 CONC s during the final decisive year of the Revolutionary War. In February 1788 he married Mary Terrill in Orange County, Virginia, and after raising sixteen childr
+2 CONC en moved west to Harrison County, Kentucky, by 1820. On December 28, 1840, three days before his death, Francis signed his Harrison County will naming his child
+2 CONC ren and explicitly remembering his young Coulson grandsons, Thomas and Samuel Colson; he rests beneath a federal Revolutionary War marker in the Robinson Cemete
+2 CONC ry near Cynthiana.
+1 NOTE Conflicting accounts • WikiTree bio line says born 'about 1771' vs. Find a Grave / 1937 military marker / Edmund West giving 2 Mar 1765 (consistent with March 1
+2 CONC 781 Rev War enlistment at age 16 and 1788 marriage at age 22).
+1 NOTE Open questions • Retrieve full Harrison Co. Will Book image (Jan 1841) and Virginia Rev War service roll for Francis Robinson.
+1 NOTE Chart #130. Path to Hunter: Highly probable.
+1 NOTE Link to Elizabeth Robinson • Confirmed. Directly proven by Francis Robinson's 28 Dec 1840 Harrison County will (probated Jan 1841) naming grandsons Thomas Colso
+2 CONC n and Samuel Colson alongside Elizabeth Robinson's 3 Jun 1819 Harrison Co. marriage to Jesse Coulson.
+1 FAMS @F10@
+1 FAMC @F14@
+1 SOUR @S13@
+1 SOUR @S14@
+1 SOUR @S11@
+0 @I131@ INDI
+1 NAME Mary /Terrill/
+1 SEX F
+1 NAME Mary "Polly" Terrell (Terrill)
+2 TYPE aka
+1 NAME Mary Emily Ann Terrell
+2 TYPE aka
+1 NAME Polly Terrill
+2 TYPE aka
+1 NAME Mary Robinson
+2 TYPE aka
+1 BIRT
+2 DATE ABT 6 FEB 1771
+2 PLAC Orange County, Virginia
+1 DEAT
+2 DATE ABT 1840
+2 PLAC Harrison County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (probably Robinson Cemetery, Harrison County, Kentucky)
+1 OCCU Homemaker
+1 NOTE Biography • Born in Orange County, Virginia, around February 1771 as the daughter of William Terrill, Mary 'Polly' Terrell married Revolutionary War veteran Fra
+2 CONC ncis Robinson in St. Thomas Parish on February 28, 1788. Over the next three decades she bore sixteen children and accompanied Francis west to Harrison County
+2 CONC , Kentucky, where her descendants married into the Coulson, Dunn, Thompson, and Collier families. She died in Harrison County around 1840, the same year as he
+2 CONC r husband.
+1 NOTE Conflicting accounts • Mother widely listed online as Mary Mallory (DISPROVEN, Mary Mallory married William Cave in 1761, ten years before Mary Terrell's birth)
+2 CONC .
+1 NOTE Open questions • Research Orange County, VA wills and deeds for William Terrill (fl. 1770s-1790s) to identify Mary Terrill's true biological mother.
+1 NOTE Chart #131. Path to Hunter: Highly probable.
+1 NOTE Link to Elizabeth Robinson • Confirmed. Francis Robinson's documented wife from 28 Feb 1788 (Orange Co. VA) to 1840.
+1 FAMS @F10@
+1 FAMC @F15@
+1 SOUR @S13@
+0 @I132@ INDI
+1 NAME James /Stephenson/
+1 SEX M
+1 NAME James Stevenson
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1755
+2 PLAC Maryland or Delaware
+1 DEAT
+2 DATE 7 SEP 1835
+2 PLAC Verona, Boone County, Kentucky, USA
+1 BURI
+2 PLAC Old Salem Predestinarian Baptist Church Cemetery (unmarked), Walton, Boone County, Kentucky, USA
+1 OCCU Farmer / Pioneer
+1 NOTE Service • Revolutionary War, Private, New Jersey Militia (Capts. George McGlaughlin, Cumberland Co. & Henry Young Townsend, Cape May Co.); battles of Brandywine
+2 CONC , Trenton, Haddonfield, Elizabethtown, Fort Mifflin; British prison ship escapee; DAR #A109226; $80/yr pension (Boone Co. KY, 1833)
+1 NOTE Biography • Born around 1755 in Maryland or Delaware, James Stephenson lived in Cumberland County, New Jersey, where he married Mary 'Polly' Colley in 1776 an
+2 CONC d volunteered early in the Revolutionary War. Serving roughly four years in the Cumberland and Cape May militia, he fought at Brandywine, Trenton, Haddonfield
+2 CONC , Elizabethtown, and Fort Mifflin before being captured and confined aboard a British prison ship. Under cover of darkness, James and six or seven fellow captiv
+2 CONC es escaped in a British longboat and reported directly to General George Washington, who handed them a written commendation in his own hand, a prized paper trag
+2 CONC ically lost when a trunk slid off their flatboat into the Ohio River during the family's move to Kentucky. Awarded an eighty-dollar annual pension in Boone Coun
+2 CONC ty in 1833 through his wife's sworn testimony, James died near Verona on September 7, 1835, and rests in an unmarked grave at Old Salem Baptist Cemetery.
+1 NOTE Conflicting accounts • Internet trees assign middle name 'Nathaniel' (DISPROVEN) and parents Robert Stephenson & Elizabeth Dean (UNRESOLVED/SPECULATIVE). Wife P
+2 CONC olly deposed prison ship captivity lasted 6 months vs. son William's 3+ months.
+1 NOTE Open questions • Obtain exact NARA Revolutionary War Pension file number (S/W/R series) and full scan of the 1833 Boone County depositions.
+1 NOTE Chart #132. Path to Hunter: Highly probable.
+1 NOTE Link to Aaron Stephenson • Highly probable. Consistent Boone/Harrison/Scott/Owen Co. records and documented Stephenson family histories; note Aaron is not linke
+2 CONC d on Find a Grave #57507177 but is placed by Stephenson family studies.
+1 FAMS @F11@
+1 SOUR @S15@
+0 @I133@ INDI
+1 NAME Mary /Colley/
+1 SEX F
+1 NAME Mary "Polly" Colley
+2 TYPE aka
+1 NAME Polly Colley
+2 TYPE aka
+1 NAME Mary Stephenson
+2 TYPE aka
+1 NAME Polly Stephenson
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1756
+2 PLAC New Jersey (likely Cumberland County)
+1 DEAT
+2 DATE 4 FEB 1838
+2 PLAC Verona, Boone County, Kentucky, USA
+1 BURI
+2 PLAC Old Salem Predestinarian Baptist Church Cemetery (unmarked), Walton, Boone County, Kentucky, USA
+1 OCCU Homemaker
+1 NOTE Biography • Born around 1756, Mary 'Polly' Colley married James Stephenson in Cumberland County, New Jersey, in the opening year of American independence, 1776
+2 CONC . After enduring his years of militia campaigns and months aboard a British prison ship, she braved the flatboat journey down the Ohio River to settle in Kentuc
+2 CONC ky. When age and infirmity robbed James of his memory in 1833, and with his discharge and General Washington's letter long sunk in the Ohio, seventy-seven-year-
+2 CONC old Polly stepped forward before a Boone County magistrate to swear the lucid, detailed affidavit that won his Revolutionary pension. She died in Verona on Febr
+2 CONC uary 4, 1838, and rests beside him at Old Salem Baptist Cemetery.
+1 NOTE Open questions • Search Cumberland County, NJ records for Mary Colley's parents.
+1 NOTE Chart #133. Path to Hunter: Highly probable.
+1 NOTE Link to Aaron Stephenson • Highly probable. James Stephenson's wife from 1776 (Cumberland Co. NJ) until his 1835 death.
+1 FAMS @F11@
+1 SOUR @S15@
+0 @I138@ INDI
+1 NAME Hezekiah /Doane/
+1 SEX M
+1 NAME Col. Hezekiah Doane III
+2 TYPE aka
+1 NAME Hezekiah Doan III
+2 TYPE aka
+1 NAME Hezekiah Doane Sr. (of Harrison Co.)
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1737
+2 PLAC Provincetown, Barnstable County, Massachusetts Bay
+1 DEAT
+2 DATE 31 DEC 1809
+2 PLAC Harrison County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Harrison County, Kentucky; unverified note claims Wellfleet, MA)
+1 OCCU Pioneer / Planter
+1 NOTE Service • Often titled 'Col.' in secondary family accounts; military commission unverified in primary muster rolls.
+1 NOTE Biography • Born on Cape Cod at Provincetown, Massachusetts, around 1737 as the great-great-grandson of Plymouth Colony founder Deacon John Doane, Hezekiah Doan
+2 CONC e III made one of early America's most remarkable geographic journeys. Following his father southward to North Carolina's Cape Fear region, he married Sarah Bla
+2 CONC nd around 1761 in New Hanover/Bladen County, later moving inland to Rowan County where their daughter Rebecca was born in 1779. After the Revolutionary War, Hez
+2 CONC ekiah and Sarah crossed the Appalachians into Harrison County, Kentucky, where he witnessed county court records in 1797 and signed consent for Rebecca's 1801 m
+2 CONC arriage to John Roland Jr. before dying there on December 31, 1809.
+1 NOTE Conflicting accounts • Find a Grave #137601872 carries an implausible gravesite note claiming burial in Wellfleet, MA in Jan 1810 despite dying in Harrison Co
+2 CONC . KY on 31 Dec 1809. Also needs direct NC deed/probate citation proving Hezekiah III as son of Hezekiah II (accepted in A. A. Doane 1902 & GSMD).
+1 NOTE Open questions • Verify New Hanover County, NC deed/court records connecting Hezekiah Doane III to Hezekiah Doane II and check Harrison County, KY estate record
+2 CONC s (1810).
+1 NOTE Chart #138. Path to Hunter: Highly probable.
+1 NOTE Link to Rebecca Doane • Confirmed. Directly proven by Hezekiah and Sarah Doane's signed parental consent dated 5 Jan 1801 in Harrison County, KY for daughter Re
+2 CONC becca's marriage to John Rowland Jr.
+1 FAMS @F12@
+1 FAMC @F19@
+1 SOUR @S17@
+1 SOUR @S18@
+0 @I139@ INDI
+1 NAME Sarah /Bland/
+1 SEX F
+1 NAME Sarah Doane
+2 TYPE aka
+1 NAME Sarah Doan
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1743
+2 PLAC New Hanover County, North Carolina
+1 DEAT
+2 DATE 25 AUG 1814
+2 PLAC Berry, Harrison County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Harrison County, Kentucky)
+1 OCCU Homemaker
+1 NOTE Biography • Born in New Hanover County, North Carolina, around 1737–1743 to Virginia-born settlers James Bland and Mary Buchanan, Sarah Bland married Cape Cod t
+2 CONC ransplant Hezekiah Doane III about 1761. Together they raised twelve children across North Carolina's coastal plain and piedmont before braving the Wilderness R
+2 CONC oad to Harrison County, Kentucky. On January 5, 1801, Sarah joined Hezekiah in signing formal consent for their daughter Rebecca's marriage to John Roland Jr. a
+2 CONC nd she outlived her husband by nearly five years before dying near Berry, Harrison County, on August 25, 1814.
+1 NOTE Conflicting accounts • Birth year varies between ca. 1737 (Find a Grave #137601973) and ca. 1743 (WikiTree/Bland compilations).
+1 NOTE Open questions • Verify primary New Hanover Co. NC probate/deed link to parents James Bland & Mary Buchanan.
+1 NOTE Chart #139. Path to Hunter: Highly probable.
+1 NOTE Link to Rebecca Doane • Confirmed. Directly proven by Sarah Doane's signed 5 Jan 1801 Harrison Co. KY marriage consent.
+1 FAMS @F12@
+1 SOUR @S17@
+1 SOUR @S18@
+0 @I140@ INDI
+1 NAME John /Skirvin/
+1 SEX M
+1 NAME John Skirvin (Skervin) Sr.
+2 TYPE aka
+1 NAME John Skerven
+2 TYPE aka
+1 NAME John Skervin
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1748
+2 PLAC Fairfax County, Virginia or Kent County, Maryland
+1 DEAT
+2 DATE MAY 1832
+2 PLAC Grant County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Grant County, Kentucky)
+1 OCCU Farmer / Pioneer
+1 NOTE Service • Revolutionary War service sometimes claimed in unsourced trees, not verified in primary records.
+1 NOTE Biography • Born around 1748–1752 in Virginia or Maryland, John Skirvin Sr. married Mary Ann 'Polly' Kitchen in northern Virginia and farmed in Culpeper County
+2 CONC , where his son John Skirvin Jr. was born in 1784, before migrating westward into Kentucky. Settling in the region that became Grant County, he appeared in 181
+2 CONC 6 Virginia estate proceedings as 'John Skerven and wife Mary' among the heirs of William Kitchen. John executed his will in Grant County in October 1828 and die
+2 CONC d there in May 1832 in his eighties, with his land divided among his children and heirs by a Grant County commissioner's deed a decade later.
+1 NOTE Conflicting accounts • Birthplace cited as Fairfax Co. VA (~1748) vs. Kent Co. MD (~1750-1752). Secondary trees split or confuse his wife into 'Mary Ann Thompso
+2 CONC n' vs. 'Mary Ann Kitchen' (resolved in favor of Kitchen via 1816 VA estate settlement).
+1 NOTE Open questions • Inspect 1842 Grant County Deed Book E pp. 174-176 verbatim to confirm exact listing of son John Skirvin Jr.
+1 NOTE Chart #140. Path to Hunter: Highly probable.
+1 NOTE Link to John Skirvin Jr. • Highly probable. Supported by Culpeper Co. VA -> Grant/Owen Co. KY migration, 1828/1832 Grant Co. Will Book A pp. 369-370, and 1842 C
+2 CONC ommissioner's Deed Book E pp. 174-176.
+1 FAMS @F13@
+1 SOUR @S19@
+0 @I141@ INDI
+1 NAME Mary Ann /Kitchen/
+1 SEX F
+1 NAME Mary Ann "Polly" Kitchen
+2 TYPE aka
+1 NAME Polly Kitchen
+2 TYPE aka
+1 NAME Mary Ann Skirvin
+2 TYPE aka
+1 NAME Mary Skerven
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1750
+2 PLAC Virginia
+1 DEAT
+2 DATE ABT 1832
+2 PLAC Grant County, Kentucky, USA
+1 BURI
+2 PLAC Unknown (Grant County, Kentucky)
+1 OCCU Homemaker
+1 NOTE Biography • Born in Virginia around 1750–1760 as a daughter of William Kitchen, Mary Ann 'Polly' Kitchen married John Skirvin Sr. before the family's westward m
+2 CONC ove from Culpeper County to northern Kentucky. Long after moving to Kentucky, she and her husband were formally recorded in 1816–1817 Virginia estate settlement
+2 CONC s of her father William Kitchen as 'John Skerven and wife Mary', a vital primary record clearing away a century of online confusion over her maiden name. Name
+2 CONC d in her husband's 1828 Grant County will, Mary Ann died in Grant County in 1832.
+1 NOTE Conflicting accounts • Secondary trees erroneously list a separate or alternate wife 'Mary Ann Thompson'; resolved via William Kitchen's 1816 Virginia estate se
+2 CONC ttlement.
+1 NOTE Chart #141. Path to Hunter: Highly probable.
+1 NOTE Link to John Skirvin Jr. • Highly probable. Proven wife of John Skirvin Sr. via 1816/1817 VA William Kitchen estate settlement (Book M:133) and 1828 Grant Co. w
+2 CONC ill; resolves secondary 'Thompson' surname confusion.
+1 FAMS @F13@
+1 SOUR @S19@
+0 @I246@ INDI
+1 NAME Clement /Theobald/
+1 SEX M
+1 NAME Clement Theobalds
+2 TYPE aka
+1 NAME Clement Tibbals
+2 TYPE aka
+1 BIRT
+2 DATE 31 OCT 1768
+2 PLAC St. Mary's or Charles County, Province of Maryland
+1 DEAT
+2 DATE 4 SEP 1837
+2 PLAC Grant County, Kentucky
+1 BURI
+2 PLAC Clement Theobald Family Cemetery, north of Dry Ridge, Grant County, Kentucky
+1 OCCU Pioneer landowner and farmer
+1 OCCU Early Methodist lay host
+1 NOTE Biography • Born on October 31, 1768, in colonial Maryland, just two years after his brother William Theobald of St. Mary's County, Clement Theobald accompanie
+2 CONC d his father Samuel Theobald I west into Bourbon County, Kentucky, where deeds from the early 1790s record Samuel transferring land on the South Fork of the Lic
+2 CONC king River to his son Clement. Moving north to the Dry Ridge country that became Grant County, Clement became a cornerstone of early frontier Methodism: count
+2 CONC y histories record that Grant County's very first Methodist congregation was organized inside his home, situated right beside the Clark residence. After the dea
+2 CONC th of his wife Agnes on September 14, 1816, Clement married widow Elizabeth (Nunn) Durbin in Bourbon County on October 15, 1817, becoming stepfather to the cele
+2 CONC brated Methodist preacher and Dickinson College president Rev. John Price Durbin. Clement died on September 4, 1837, leaving a will probated that same month i
+2 CONC n Grant County, and was buried in the Clement Theobald Family Cemetery north of Dry Ridge alongside his wives and daughter Nancy Theobald Clark.
+1 NOTE Conflicting accounts • Secondary online trees occasionally cite an earlier wife 'Sarah Phillips' (associated with Moses Theobald b. c. 1790), whereas the graves
+2 CONC tone beside Clement in Clement Theobald Family Cemetery names 'Agnes Theobald' (1771 – 14 Sep 1816, aged 45y 1m 3d). Clarify whether Clement had three wives (Sa
+2 CONC rah, Agnes, Elizabeth) or whether Sarah/Agnes were the same woman.
+1 NOTE Open questions • Obtain verbatim copy of Clement Theobald's September 1837 Grant County will and Bourbon County Deed Book A–B transfer from Samuel Theobalds t
+2 CONC o son Clement.
+1 NOTE Chart #246. Path to Hunter: Highly probable.
+1 NOTE Link to Nancy Theobald Clark • Highly probable. Nancy Theobald Clark (1811–1893) and her husband John T. Clark (1808–1890) are buried in the Clement Theobald Fa
+2 CONC mily Cemetery north of Dry Ridge right beside Clement Theobald (1768–1837); History of Grant County locates Clement Theobald's house immediately adjacent to Joh
+2 CONC n Clark's residence; regional Grant County genealogies identify Nancy Clark as Clement's daughter. Inspect Clement's Sept 1837 Grant County will to elevate to C
+2 CONC ONFIRMED.
+1 FAMS @F29@
+1 FAMC @F30@
+1 SOUR @S95@
+1 SOUR @S96@
+1 SOUR @S100@
+1 SOUR @S101@
+1 SOUR @S102@
+1 SOUR @S103@
+1 SOUR @S90@
+1 SOUR @S91@
+0 @I260@ INDI
+1 NAME William /Robinson/
+1 SEX M
+1 NAME Major William Robinson
+2 TYPE aka
+1 NAME Col. William Robinson
+2 TYPE aka
+1 BIRT
+2 DATE 25 MAR 1709
+2 PLAC Hewick Plantation, Christ Church Parish, Middlesex County, Virginia
+1 DEAT
+2 DATE MAY 1792
+2 PLAC Spotsylvania County, Virginia
+1 BURI
+2 PLAC Unknown (Spotsylvania County, Virginia)
+1 OCCU Planter
+1 OCCU Justice of the Peace
+1 OCCU Vestryman (St. George's Parish)
+1 NOTE Service • Commissioned Major of Spotsylvania County Militia, Sep 1743; DAR Patriotic Service Ancestor #A097787 (active Rev War Colonel/Adjutant claim disputed d
+2 CONC ue to age 66 in 1775).
+1 NOTE Biography • Born at Hewick Plantation in Middlesex County, Virginia, on March 25, 1709, William Robinson was the third son of Hon. John Robinson, later Acting R
+2 CONC oyal Governor of Virginia, and Catherine Beverley. Moving inland to Spotsylvania County as a young planter, he served for decades as a Justice of the Peace, a v
+2 CONC estryman of St. George's Parish, and from September 1743 as a commissioned Major of the county militia. After his first wife Agatha Beverley died, he married Ag
+2 CONC nes Smith in Orange County on January 27, 1757, and fathered Francis Robinson in 1765. Recognized by the DAR for Patriotic Service during the Revolution, Majo
+2 CONC r William Robinson died in Spotsylvania County in May 1792, leaving his estate recorded in Will Book E.
+1 NOTE Conflicting accounts • Died 5 May 1792 vs. GEDCOM note citing will dated 8 May 1792; active Rev War Colonel/Adjutant claim disputed by WikiTree historians (DA
+2 CONC R recognizes Patriotic Service only).
+1 NOTE Chart #260. Path to Hunter: Highly probable.
+1 NOTE Link to Francis "Frank" Robinson • Confirmed. Directly documented via Spotsylvania County Will Book E (1792), DAR #A097787, and Robinson family records.
+1 FAMS @F14@
+1 FAMC @F16@
+1 SOUR @S14@
+1 SOUR @S13@
+0 @I261@ INDI
+1 NAME Agnes /Smith/
+1 SEX F
+1 NAME Agness Smith
+2 TYPE aka
+1 NAME Agnes Robinson
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1738
+2 PLAC Virginia
+1 DEAT
+2 DATE ABT 1792
+2 PLAC Spotsylvania County, Virginia
+1 BURI
+2 PLAC Unknown
+1 NOTE Biography • Agnes Smith married widowed Spotsylvania magistrate Major William Robinson in Orange County, Virginia, on January 27, 1757. Together they raised a s
+2 CONC econd generation of Robinsons in Spotsylvania County, including son Francis Robinson in 1765 and daughter Agnes in 1781. Her name echoed down to Kentucky throug
+2 CONC h Francis Robinson's daughter Agnes Smith Robinson.
+1 NOTE Conflicting accounts • Birth year variously estimated as 1725 vs. 1738 (1738 fits a 1781 childbirth far better than 1725).
+1 NOTE Open questions • Verify Agnes Smith's parents in Orange/Spotsylvania County, VA probate records.
+1 NOTE Chart #261. Path to Hunter: Highly probable.
+1 NOTE Link to Francis "Frank" Robinson • Confirmed. Second wife of Major William Robinson from 27 Jan 1757 (Orange Co. marriage, FHL 33,031); honored in granddaughte
+2 CONC r Agnes Smith Robinson.
+1 FAMS @F14@
+1 SOUR @S14@
+1 SOUR @S13@
+0 @I262@ INDI
+1 NAME William /Terrill/
+1 SEX M
+1 NAME William Terrill (Terrell)
+2 TYPE aka
+1 NAME William Terrell
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1735
+2 PLAC Virginia
+1 DEAT
+2 DATE AFT 1788
+2 PLAC Orange County, Virginia
+1 BURI
+2 PLAC Unknown
+1 NOTE Biography • William Terrill of Orange County, Virginia, is directly documented in the county's marriage register on February 28, 1788, as the father of Mary 'Po
+2 CONC lly' Terrill upon her marriage to Francis Robinson. Because multiple contemporary men named William Terrell lived in eighteenth-century Virginia and North Carol
+2 CONC ina, and secondary trees have conflated his wife with Mary Mallory, who had already married William Cave in 1761, strict documentary research separates his prov
+2 CONC en 1788 Orange County identity from unverified compiled pedigrees.
+1 NOTE Conflicting accounts • WikiTree profile Terrell-815 improperly merges NC and VA men and links Mary Mallory (m. William Cave 1761) as wife.
+1 NOTE Open questions • Examine Orange County, VA land and probate books (1760-1800) to isolate this exact William Terrill and identify his wife.
+1 NOTE Chart #262. Path to Hunter: Highly probable.
+1 NOTE Link to Mary "Polly" Terrell (Terrill) • Confirmed. Directly named as father of Mary Terrill in the 28 Feb 1788 Orange County, Virginia marriage record (FHL 33,
+2 CONC 031).
+1 FAMS @F15@
+1 SOUR @S13@
+0 @I276@ INDI
+1 NAME Hezekiah /Doane/
+1 SEX M
+1 NAME Maj. Hezekiah Doane II
+2 TYPE aka
+1 NAME Hezekiah Doane Jr.
+2 TYPE aka
+1 BIRT
+2 DATE 30 MAR 1712
+2 PLAC Truro, Barnstable County, Massachusetts Bay
+1 DEAT
+2 DATE ABT 1771
+2 PLAC New Hanover County, North Carolina
+1 BURI
+2 PLAC Unknown (New Hanover County, North Carolina)
+1 OCCU Mariner / Coastal Planter
+1 NOTE Biography • Born in Truro on outer Cape Cod on March 30, 1712, Hezekiah Doane II married Truro native Thankful Bickford on October 7, 1731, while residing at Pr
+2 CONC ovincetown. Like several enterprising Cape Cod mariners and traders of the mid-eighteenth century, he eventually shifted his family down the Atlantic seaboard t
+2 CONC o New Hanover County in North Carolina's Cape Fear region. There he remained until his death around 1771, planting the New England Doane line in the American So
+2 CONC uth.
+1 NOTE Conflicting accounts • Conflicting unsourced GEDCOM note on WikiTree claims 1717-1757, superseded by Truro records (b. 30 Mar 1712, m. 7 Oct 1731).
+1 NOTE Open questions • Locate primary New Hanover Co. NC probate/deed records (ca. 1750-1775) confirming death date and son Hezekiah III.
+1 NOTE Chart #276. Path to Hunter: Highly probable.
+1 NOTE Link to Col. Hezekiah Doane III • Highly probable. Consistent across Provincetown/New Hanover NC migration, A. A. Doane (1902), and GSMD-approved 2021 lineage
+2 CONC ; direct NC deed/probate verification recommended.
+1 FAMS @F19@
+1 FAMC @F20@
+1 SOUR @S18@
+0 @I277@ INDI
+1 NAME Thankful /Bickford/
+1 SEX F
+1 NAME Thankful Doane
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1714
+2 PLAC Truro, Barnstable County, Massachusetts Bay
+1 DEAT
+2 DATE ABT 1771
+2 PLAC New Hanover County, North Carolina
+1 BURI
+2 PLAC Unknown
+1 NOTE Biography • Born in Truro on Cape Cod around 1714, Thankful Bickford married Hezekiah Doane Jr. of neighboring Provincetown on October 7, 1731. She later accomp
+2 CONC anied him on the long coastal migration from Massachusetts Bay to New Hanover County, North Carolina, where she died around 1771.
+1 NOTE Open questions • Verify Thankful Bickford's Truro baptism/parents in Barnstable County vital records.
+1 NOTE Chart #277. Path to Hunter: Highly probable.
+1 NOTE Link to Col. Hezekiah Doane III • Highly probable. Wife of Hezekiah Doane II from 7 Oct 1731 (Truro VR).
+1 FAMS @F19@
+1 SOUR @S18@
+0 @I492@ INDI
+1 NAME Samuel /Theobald/
+1 SEX M
+1 NAME Samuel Theobald I
+2 TYPE aka
+1 NAME Samuel Theobalds
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1732
+2 PLAC St. Mary's County, Province of Maryland
+1 DEAT
+2 DATE ABT 1820
+2 PLAC St. Mary's County, Maryland
+1 BURI
+2 PLAC St. Mary's County, Maryland
+1 OCCU Planter and landowner (St. Mary's County, MD; Bourbon County, KY)
+1 NOTE Biography • Samuel Theobald I was born in St. Mary's County, Maryland, around 1732, the only son of John Theobald II and Elizabeth (Mason) Jenifer, making him t
+2 CONC he younger half-brother of Daniel of St. Thomas Jenifer, future Signer of the United States Constitution. Married to Elizabeth Smith of Maryland, Samuel partici
+2 CONC pated in 1771 Maryland Provincial Court land proceedings to dock the entail on the family tract "Scotland" alongside attorney Thomas Stone, a future Signer of t
+2 CONC he Declaration of Independence. After the Revolution, Samuel led his family west to Bourbon County, Kentucky, where deeds from the early 1790s record him convey
+2 CONC ing land along the South Fork of the Licking River to his son Clement Theobald while his son William also established a Kentucky estate. Following Elizabeth's d
+2 CONC eath in Kentucky, Samuel made the extraordinary journey back east to his childhood home in St. Mary's County, Maryland, remarried, and lived to nearly ninety ye
+2 CONC ars of age.
+1 NOTE Conflicting accounts • Ancestral Records and Portraits (1910) traces his son William Theobald's line and does not list all children; Bourbon County, KY deeds (1
+2 CONC 789–1790s) bridge the link from Samuel Theobalds to son Clement Theobald (rated HIGHLY PROBABLE pending direct original deed image inspection).
+1 NOTE Open questions • Inspect original Bourbon County Deed Books A–B (1789–1795) for exact wording of Samuel Theobalds's deed to son Clement Theobald.
+1 NOTE Chart #492. Path to Hunter: Highly probable.
+1 NOTE Link to Clement Theobald • Highly probable. Bourbon County, Kentucky deeds (1789–1790s) document Samuel Theobalds conveying land on South Fork of Licking Rive
+2 CONC r / Houston's Creek to his son Clement Theobald, matching Samuel Theobald I's documented migration from St. Mary's Co. MD to Bourbon Co. KY (with son William b
+2 CONC . 16 Jun 1766, two years before Clement b. 31 Oct 1768). Inspect original Bourbon Co. Deed Book A–B image to elevate to CONFIRMED.
+1 FAMS @F30@
+1 FAMC @F31@
+1 SOUR @S102@
+1 SOUR @S108@
+1 SOUR @S109@
+0 @I493@ INDI
+1 NAME Elizabeth /Smith/
+1 SEX F
+1 NAME Elizabeth Smith Theobald
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1735
+2 PLAC Province of Maryland
+1 DEAT
+2 DATE ABT 1795
+2 PLAC Bourbon County, Kentucky
+1 BURI
+2 PLAC Bourbon County, Kentucky
+1 NOTE Biography • Elizabeth Smith of Maryland married Samuel Theobald I in St. Mary's County and appeared alongside him in Maryland Provincial Court land records of 1
+2 CONC 771. Mother of William Theobald (born 1766 in St. Mary's County) and, by strong Bourbon County deed evidence, Clement Theobald (born 1768), she endured the rugg
+2 CONC ed post-Revolutionary migration over the mountains to Bourbon County, Kentucky. Elizabeth died in Kentucky, prompting her husband Samuel to return east to Maryl
+2 CONC and in his later years.
+1 NOTE Conflicting accounts • Some secondary summaries refer to her as daughter of Dr. Nathan Smith, while Maryland Provincial Court land records (1771) abstract her n
+2 CONC ame variously as Mary/Elizabeth; Ancestral Records and Portraits (1910, p. 612) explicitly names her Elizabeth Smith.
+1 NOTE Open questions • Verify her parentage in St. Mary's / Charles County, Maryland probate records.
+1 NOTE Chart #493. Path to Hunter: Highly probable.
+1 NOTE Link to Clement Theobald • Highly probable. Elizabeth Smith was Samuel Theobald I's wife in St. Mary's County, Maryland (1766–1771+) through their migration t
+2 CONC o Bourbon County, Kentucky, encompassing Clement's 31 Oct 1768 birth.
+1 FAMS @F30@
+1 SOUR @S108@
+1 SOUR @S109@
+1 SOUR @S102@
+0 @I520@ INDI
+1 NAME John /Robinson/
+1 SEX M
+1 NAME Hon. John Robinson
+2 TYPE aka
+1 NAME John Robinson Sr. (of Hewick)
+2 TYPE aka
+1 NAME President John Robinson
+2 TYPE aka
+1 BIRT
+2 DATE 1683
+2 PLAC Hewick Plantation, Middlesex County, Virginia
+1 DEAT
+2 DATE 24 AUG 1749
+2 PLAC Virginia
+1 BURI
+2 PLAC Virginia
+1 OCCU Planter
+1 OCCU Burgess
+1 OCCU President of Virginia Governor's Council
+1 OCCU Acting Royal Governor of Virginia (Aug 1749)
+1 NOTE Biography • Born at Hewick Plantation in Middlesex County, Virginia, in 1683, Hon. John Robinson rose to the summit of colonial Virginia's political aristocracy
+2 CONC . Around 1701–1703 he married his step-sister Catherine Beverley, uniting two of Virginia's most powerful planter dynasties, and fathered eight children includi
+2 CONC ng Speaker of the House of Burgesses John Robinson Jr. and our ancestor Major William Robinson. Appointed to the Virginia Governor's Council in 1721, John event
+2 CONC ually became President of the Council and briefly served as Acting Royal Governor of Virginia in August 1749 following Sir William Gooch's departure before hi
+2 CONC s own death days later.
+1 NOTE Chart #520. Path to Hunter: Highly probable.
+1 NOTE Link to Major William Robinson • Confirmed. Directly recorded in Christ Church Parish Register, Middlesex Co. VA, p. 73 (FHL 873,777), birth/baptism 25 Mar 1709
+2 CONC .
+1 FAMS @F16@
+1 FAMC @F17@
+1 SOUR @S14@
+0 @I521@ INDI
+1 NAME Catherine /Beverley/
+1 SEX F
+1 NAME Katherine Beverley
+2 TYPE aka
+1 NAME Catherine Robinson
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1684
+2 PLAC Middlesex County, Virginia
+1 DEAT
+2 DATE 1726
+2 PLAC Middlesex County, Virginia
+1 BURI
+2 PLAC Christ Church Parish, Middlesex County, Virginia
+1 NOTE Biography • Born in Middlesex County, Virginia, around 1684 to House of Burgesses clerk Major Robert Beverley and Katherine Hone, Catherine Beverley grew up ins
+2 CONC ide the Robinson household after her widowed mother married Colonel Christopher Robinson. Around 1701–1703 Catherine married her step-brother John Robinson of H
+2 CONC ewick Plantation, cementing an alliance of First Families of Virginia. She bore eight children, including Major William Robinson in 1709, before her death in 17
+2 CONC 26.
+1 NOTE Chart #521. Path to Hunter: Highly probable.
+1 NOTE Link to Major William Robinson • Confirmed. Directly recorded in Christ Church Parish Register, Middlesex Co. VA, p. 73.
+1 FAMS @F16@
+1 FAMC @F18@
+1 SOUR @S14@
+0 @I552@ INDI
+1 NAME Hezekiah /Doane/
+1 SEX M
+1 NAME Hezekiah Doane I
+2 TYPE aka
+1 NAME Hezekiah Doane Sr.
+2 TYPE aka
+1 BIRT
+2 DATE 16 AUG 1672
+2 PLAC Eastham, Barnstable County, Plymouth Colony
+1 DEAT
+2 DATE MAY 1752
+2 PLAC Wellfleet, Barnstable County, Massachusetts Bay
+1 BURI
+2 PLAC Wellfleet / Eastham, Barnstable County, Massachusetts
+1 OCCU Mariner / Landowner
+1 NOTE Biography • Born in Eastham, Plymouth Colony, on August 16, 1672, to Ephraim Doane and Mercy Knowles, Hezekiah Doane I lived through the transition from Plymout
+2 CONC h Colony into the Province of Massachusetts Bay. Around 1691 he married his first wife Hannah, long accepted by the Mayflower Society as Hannah Snow, granddaugh
+2 CONC ter of Mayflower passenger Stephen Hopkins, though no primary marriage record survives to prove her maiden name beyond doubt. After living in Eastham, Truro, an
+2 CONC d Provincetown, Hezekiah died in Wellfleet around May 1752, with his estate administered in Barnstable County Probate Court.
+1 NOTE Conflicting accounts • First wife Hannah's maiden name Snow is GSMD-approved but unproven by primary records.
+1 NOTE Chart #552. Path to Hunter: Highly probable.
+1 NOTE Link to Maj. Hezekiah Doane II • Confirmed. Documented in Truro/Eastham vital records, Barnstable Probate Vol. 7, and A. A. Doane (1902).
+1 FAMS @F20@
+1 FAMC @F21@
+1 SOUR @S18@
+0 @I984@ INDI
+1 NAME John /Theobald/
+1 SEX M
+1 NAME John Theobald II
+2 TYPE aka
+1 NAME John Theobald Jr.
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1698
+2 PLAC Charles County, Province of Maryland
+1 DEAT
+2 PLAC Charles or St. Mary's County, Province of Maryland
+1 OCCU Planter
+1 NOTE Biography • Born in Charles County, Maryland, around the turn of the eighteenth century, John Theobald II was the third son of planter John Theobald I and Mar
+2 CONC y Fendall. In 1729 he became the third husband of Elizabeth Mason, widow of Daniel Jenifer and daughter of St. Mary's County Provincial Court Justice Robert Mas
+2 CONC on, a marriage that made John stepfather to young Daniel of St. Thomas Jenifer, future Signer of the United States Constitution. John and Elizabeth had three ch
+2 CONC ildren, Elizabeth, Samuel Theobald I, and Jane, anchoring the Theobald line in St. Mary's County before Samuel's generation carried the family west to Kentucky.
+1 NOTE Open questions • Locate exact death/probate date in Charles or St. Mary's County, Maryland.
+1 NOTE Chart #984. Path to Hunter: Highly probable.
+1 NOTE Link to Samuel Theobald I • Confirmed. Directly documented in Ancestral Records and Portraits Vol. II, p. 612 (Family Bible verified and extended from Marylan
+2 CONC d archives by Dr. Christopher Johnston, Johns Hopkins University): John Theobald II & Elizabeth (Mason) Jenifer (m. 1729) had only son Samuel Theobald I.
+1 FAMS @F31@
+1 FAMC @F32@
+1 SOUR @S108@
+1 SOUR @S110@
+0 @I985@ INDI
+1 NAME Elizabeth /Mason/
+1 SEX F
+1 NAME Elizabeth Mason Jenifer Theobald
+2 TYPE aka
+1 NAME Elizabeth Jenifer
+2 TYPE aka
+1 NAME Elizabeth Theobald
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1695
+2 PLAC St. Mary's County, Province of Maryland
+1 DEAT
+2 PLAC St. Mary's County, Province of Maryland
+1 NOTE Biography • Elizabeth Mason was born into one of the leading governing families of colonial St. Mary's County, Maryland, the daughter of Provincial Court Justic
+2 CONC e and High Sheriff Robert Mason and his wife Susanna. By her marriage to Daniel Jenifer, Elizabeth became the mother of Daniel of St. Thomas Jenifer, one of Mar
+2 CONC yland's foremost Founding Fathers, President of the Council of Safety in 1776, and Signer of the United States Constitution in 1787. Widowed, she married John T
+2 CONC heobald II in 1729 and bore three more children, Elizabeth, Samuel Theobald I, and Jane, giving Hunter Colson's Kentucky Theobald ancestors a direct half-siblin
+2 CONC g kinship to a Framer of the U.S. Constitution.
+1 NOTE Open questions • Verify exact birth and death dates in St. Mary's County probate records.
+1 NOTE Chart #985. Path to Hunter: Highly probable.
+1 NOTE Link to Samuel Theobald I • Confirmed. Directly documented by Dr. Christopher Johnston in Ancestral Records and Portraits Vol. II, p. 612.
+1 FAMS @F31@
+1 FAMC @F33@
+1 SOUR @S108@
+0 @I1040@ INDI
+1 NAME Christopher /Robinson/
+1 SEX M
+1 NAME Col. Christopher Robinson
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1645
+2 PLAC Cleasby, Yorkshire, England
+1 DEAT
+2 DATE 1693
+2 PLAC Hewick Plantation, Middlesex County, Virginia
+1 BURI
+2 PLAC Christ Church Parish, Middlesex County, Virginia
+1 OCCU Merchant
+1 OCCU Planter
+1 OCCU Clerk of Middlesex County
+1 OCCU Member of House of Burgesses
+1 OCCU Governor's Council
+1 OCCU Secretary of State of Virginia
+1 OCCU Founding Trustee of College of William & Mary
+1 NOTE Service • Colonel of Virginia Militia
+1 NOTE Migration • Emigrated from Cleasby, Yorkshire, England to Virginia ca. 1666.
+1 NOTE Biography • Born in Cleasby, Yorkshire, England, around 1645, younger brother of the future Bishop of London, Christopher Robinson emigrated to Virginia aroun
+2 CONC d 1666 and founded one of the colony's premier political dynasties. Through his marriage to Agatha Obert around 1673 he acquired the Middlesex County estate h
+2 CONC e named Hewick, serving as county clerk, burgess, Governor's Councillor, Secretary of State of Virginia, and founding trustee of the College of William & Mary
+2 CONC . Following Agatha's death in 1686 he married Katherine (Hone) Beverley, intertwining the Robinson and Beverley families before his death at Hewick in 1693.
+1 NOTE Chart #1040. Path to Hunter: Highly probable.
+1 NOTE Link to Hon. John Robinson • Confirmed. Thoroughly documented colonial Virginia gentry lineage (Christ Church Parish, Middlesex Co. Encyclopedia Virginia).
+1 FAMS @F17@
+1 SOUR @S14@
+0 @I1041@ INDI
+1 NAME Agatha /Obert/
+1 SEX F
+1 NAME Agatha Robinson
+2 TYPE aka
+1 BIRT
+2 DATE EST 1650
+2 PLAC Virginia
+1 DEAT
+2 DATE JAN 1686
+2 PLAC Hewick Plantation, Middlesex County, Virginia
+1 BURI
+2 PLAC Christ Church Parish, Middlesex County, Virginia
+1 NOTE Biography • Agatha Obert, daughter of early Middlesex County landowner Bertram Obert, married English newcomer Christopher Robinson around 1673. Through her inh
+2 CONC eritance came the Rappahannock-side land that became Hewick Plantation, the ancestral seat of the Virginia Robinsons. Mother of future Acting Royal Governor Joh
+2 CONC n Robinson in 1683, Agatha died in January 1686 in Middlesex County.
+1 NOTE Chart #1041. Path to Hunter: Highly probable.
+1 NOTE Link to Hon. John Robinson • Confirmed. First wife of Col. Christopher Robinson (m. ca. 1673, d. Jan 1686).
+1 FAMS @F17@
+1 SOUR @S14@
+0 @I1042@ INDI
+1 NAME Robert /Beverley/
+1 SEX M
+1 NAME Major Robert Beverley
+2 TYPE aka
+1 NAME Robert Beverley the Immigrant
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1641
+2 PLAC Yorkshire, England
+1 DEAT
+2 DATE 1687
+2 PLAC Middlesex County, Virginia
+1 BURI
+2 PLAC Middlesex County, Virginia
+1 OCCU Attorney
+1 OCCU Planter
+1 OCCU Clerk of the Virginia House of Burgesses
+1 NOTE Service • Major / Major-General of Virginia Militia (commanded loyalist forces during Bacon's Rebellion, 1676)
+1 NOTE Migration • Emigrated from Yorkshire, England to Virginia ca. 1663.
+1 NOTE Biography • Emigrating from Yorkshire to Virginia around 1663, Major Robert Beverley became one of the seventeenth-century colony's most forceful political figu
+2 CONC res. As Clerk of the Virginia House of Burgesses and a militia commander during Bacon's Rebellion, he was famed for fiercely defending the Assembly's rights aga
+2 CONC inst royal overreach. Around 1679 he took Katherine Hone as his second wife, fathering Catherine Beverley shortly before his death in Middlesex County in 1687.
+1 NOTE Chart #1042. Path to Hunter: Highly probable.
+1 NOTE Link to Catherine Beverley • Confirmed. Well-documented colonial Virginia lineage (Middlesex Co. records & Encyclopedia Virginia).
+1 FAMS @F18@
+1 SOUR @S14@
+0 @I1043@ INDI
+1 NAME Katherine /Hone/
+1 SEX F
+1 NAME Katherine Beverley
+2 TYPE aka
+1 NAME Katherine Robinson
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1643
+2 PLAC James City County, Virginia
+1 DEAT
+2 DATE 1692
+2 PLAC Middlesex County, Virginia
+1 BURI
+2 PLAC Middlesex County, Virginia
+1 NOTE Biography • Katherine Hone, daughter of Major Theophilus Hone of James City County, married Middlesex County political leader Major Robert Beverley around 167
+2 CONC 9 and gave birth to Catherine Beverley in 1684. Widowed in 1687, she married Colonel Christopher Robinson of Hewick Plantation, bringing her young daughter int
+2 CONC o the Robinson household where Catherine would later wed Christopher's son John. Katherine died in Middlesex County in 1692.
+1 NOTE Chart #1043. Path to Hunter: Highly probable.
+1 NOTE Link to Catherine Beverley • Confirmed. Second wife of Major Robert Beverley (m. ca. 1679); subsequently married Col. Christopher Robinson.
+1 FAMS @F18@
+1 SOUR @S14@
+0 @I1104@ INDI
+1 NAME Ephraim /Doane/
+1 SEX M
+1 BIRT
+2 DATE ABT 1642
+2 PLAC Plymouth, Plymouth Colony
+1 DEAT
+2 DATE FEB 1700
+2 PLAC Eastham, Barnstable County, Massachusetts Bay
+1 BURI
+2 PLAC Cove Burying Ground, Eastham, Barnstable County, Massachusetts
+1 OCCU Planter / Town Officer
+1 NOTE Biography • Born in Plymouth Colony around 1642 as a son of Eastham co-founder Deacon John Doane, Ephraim Doane grew up on the outer sands of Cape Cod. On Febru
+2 CONC ary 5, 1667/8, he married Mercy Knowles in Eastham, a union recorded in the Plymouth Colony Records, and raised his family there, including son Hezekiah in 1672
+2 CONC . Ephraim executed his will in December 1699 and died in Eastham in early 1700, his estate proved in Barnstable County Probate Court that April.
+1 NOTE Chart #1104. Path to Hunter: Highly probable.
+1 NOTE Link to Hezekiah Doane I • Confirmed. Directly documented in Eastham/Orleans vital records (b. 16 Aug 1672) and Ephraim Doane's 1699/1700 Barnstable Probate wil
+2 CONC l (Vol. 2 pp. 108-110).
+1 FAMS @F21@
+1 FAMC @F22@
+1 SOUR @S18@
+0 @I1105@ INDI
+1 NAME Mercy /Knowles/
+1 SEX F
+1 NAME Mary Knowles
+2 TYPE aka
+1 NAME Mercy Doane
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1645
+2 PLAC Plymouth Colony
+1 DEAT
+2 DATE BEF 1692
+2 PLAC Eastham, Barnstable County, Massachusetts Bay
+1 BURI
+2 PLAC Eastham, Barnstable County, Massachusetts
+1 NOTE Biography • Mercy Knowles married Ephraim Doane in Eastham, Plymouth Colony, on February 5, 1667/8, as recorded in both the Plymouth Colony and Eastham town reg
+2 CONC isters. She bore their children on Cape Cod, including son Hezekiah Doane I in August 1672, before her death prior to Ephraim's 1692 remarriage.
+1 NOTE Chart #1105. Path to Hunter: Highly probable.
+1 NOTE Link to Hezekiah Doane I • Confirmed. First wife of Ephraim Doane (m. 5 Feb 1667/8, PCR 8:57).
+1 FAMS @F21@
+1 SOUR @S18@
+0 @I1968@ INDI
+1 NAME John /Theobald/
+1 SEX M
+1 NAME John Theobald I
+2 TYPE aka
+1 NAME John Theobald Sr.
+2 TYPE aka
+1 BIRT
+2 DATE 1666
+2 PLAC Charles County, Province of Maryland
+1 DEAT
+2 DATE 24 JUL 1713
+2 PLAC Charles County, Province of Maryland
+1 BURI
+2 PLAC Charles County, Maryland
+1 OCCU Planter (owner of 'Betty's Delight' and 'Planter's Delight', Charles Co. MD)
+1 NOTE Biography • Born in Charles County, Maryland, in 1666, John Theobald I was the youngest son of English immigrant Clement Theobald and his second wife Mary. Esta
+2 CONC blishing himself as a planter on Charles County tracts known as "Betty's Delight" and "Planter's Delight," John married Mary Fendall, daughter of Maryland's fou
+2 CONC rth proprietary governor, Captain Josias Fendall. Together they had five children, including John Theobald II and daughter Charity, whose marriage to a Scroggi
+2 CONC n foreshadowed the regional intertwining of Maryland-to-Kentucky families centuries later in Grant County. John Theobald I died in Charles County on July 24, 17
+2 CONC 13, at age 47.
+1 NOTE Open questions • Inspect Charles County, Maryland Will Book / Administration Accounts (1713) for verbatim inventory.
+1 NOTE Chart #1968. Path to Hunter: Highly probable.
+1 NOTE Link to John Theobald II • Confirmed. Directly documented in Ancestral Records and Portraits Vol. II, p. 612 and Charles County, Maryland probate records (thir
+2 CONC d son of John Theobald I).
+1 FAMS @F32@
+1 FAMC @F34@
+1 SOUR @S108@
+1 SOUR @S110@
+1 SOUR @S111@
+0 @I1969@ INDI
+1 NAME Mary /Fendall/
+1 SEX F
+1 NAME Mary Fendall Theobald Barnes
+2 TYPE aka
+1 NAME Mary Theobald
+2 TYPE aka
+1 NAME Mary Barnes
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1673
+2 PLAC Charles County, Province of Maryland
+1 DEAT
+2 DATE ABT 1751
+2 PLAC Charles County, Province of Maryland
+1 BURI
+2 PLAC Charles County, Maryland
+1 NOTE Biography • Mary Fendall was born in Charles County, Maryland, around 1670–1673, a daughter of Captain Josias Fendall, the turbulent fourth proprietary governo
+2 CONC r of Maryland who led Fendall's Rebellion in 1660. She married Charles County planter John Theobald I and bore five children, including William, John II, Mary (
+2 CONC Swann), and Charity (Scroggin), before being widowed in 1713. She subsequently married Matthew Barnes and lived into her late seventies, leaving a 1750/51 Charl
+2 CONC es County will that explicitly named her surviving Theobald children and grandchildren.
+1 NOTE Conflicting accounts • Ancestral Records and Portraits (1910, p. 612) left her maiden surname blank ('married Mary ___'); subsequent Maryland Archives scholarsh
+2 CONC ip (Biographical Dictionary of the Maryland Legislature 1635–1789) identified her as Mary Fendall, daughter of Governor Josias Fendall.
+1 NOTE Open questions • Inspect original 1750/51 Charles County will of Mary Barnes for full list of Theobald heirs.
+1 NOTE Chart #1969. Path to Hunter: Highly probable.
+1 NOTE Link to John Theobald II • Highly probable. Mary (Fendall) Theobald Barnes's 1750/51 Charles County will and Maryland legislative biography confirm Mary Fendal
+2 CONC l as wife of John Theobald I and mother of his Theobald children.
+1 FAMS @F32@
+1 FAMC @F35@
+1 SOUR @S108@
+1 SOUR @S110@
+1 SOUR @S111@
+0 @I1970@ INDI
+1 NAME Robert /Mason/
+1 SEX M
+1 NAME Justice Robert Mason
+2 TYPE aka
+1 BIRT
+2 PLAC Virginia or England
+1 DEAT
+2 DATE 1701
+2 PLAC St. Mary's County, Province of Maryland
+1 BURI
+2 PLAC St. Mary's County, Maryland
+1 OCCU Alderman of St. Mary's City (1689)
+1 OCCU Justice of the Provincial Court of Maryland (commissioned 16 Apr 1691)
+1 OCCU Burgess of St. Mary's City (1692) & St. Mary's County (1694–1696)
+1 OCCU High Sheriff of St. Mary's County (1692–1693)
+1 NOTE Migration • Moved to St. Mary's County, Maryland from Virginia
+1 NOTE Biography • Robert Mason came to St. Mary's County, Maryland, apparently from Virginia, and rose rapidly into the highest judicial and legislative ranks of colo
+2 CONC nial Maryland during the Protestant Revolution era. He served as Alderman of St. Mary's City in 1689, was commissioned Justice of the Provincial Court of Maryla
+2 CONC nd on April 16, 1691, served as Burgess for St. Mary's City (1692) and for St. Mary's County (1694–1696), and held the office of High Sheriff of St. Mary's Coun
+2 CONC ty in 1692–1693. He died in 1701, leaving his wife Susanna (died 1716) and daughter Elizabeth Mason, whose descendants included both a Signer of the U.S. Consti
+2 CONC tution and the Kentucky Theobald branch.
+1 NOTE Open questions • Check Archives of Maryland for his Virginia origins and 1701 will.
+1 NOTE Chart #1970. Path to Hunter: Highly probable.
+1 NOTE Link to Elizabeth Mason Jenifer Theobald • Confirmed. Directly documented by Dr. Christopher Johnston from Maryland provincial records in Ancestral Records an
+2 CONC d Portraits Vol. II, p. 612.
+1 FAMS @F33@
+1 SOUR @S108@
+0 @I1971@ INDI
+1 NAME Susanna
+1 SEX F
+1 NAME Susanna [Unknown] Mason
+2 TYPE aka
+1 BIRT
+2 PLAC Maryland or Virginia
+1 DEAT
+2 DATE 1716
+2 PLAC St. Mary's County, Province of Maryland
+1 BURI
+2 PLAC St. Mary's County, Maryland
+1 NOTE Biography • Susanna married St. Mary's County Provincial Court Justice and High Sheriff Robert Mason and was mother of Elizabeth Mason, grandmother of both Dani
+2 CONC el of St. Thomas Jenifer and Samuel Theobald I. She survived her husband by fifteen years, dying in St. Mary's County, Maryland, in 1716.
+1 NOTE Open questions • Check St. Mary's County probate records (1716) for Susanna Mason's maiden name and will.
+1 NOTE Chart #1971. Path to Hunter: Highly probable.
+1 NOTE Link to Elizabeth Mason Jenifer Theobald • Confirmed. Directly documented in Ancestral Records and Portraits Vol. II, p. 612.
+1 FAMS @F33@
+1 SOUR @S108@
+0 @I2208@ INDI
+1 NAME John /Doane/
+1 SEX M
+1 NAME Deacon John Doane Sr.
+2 TYPE aka
+1 NAME John Done
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1590
+2 PLAC England (exact parish unproven)
+1 DEAT
+2 DATE 21 FEB 1686
+2 PLAC Eastham, Barnstable County, Plymouth Colony
+1 BURI
+2 PLAC Cove Burying Ground, Eastham, Barnstable County, Massachusetts
+1 OCCU Assistant Governor of Plymouth Colony
+1 OCCU Deacon of Plymouth Church
+1 OCCU Co-founder & Selectman of Eastham
+1 OCCU Deputy to General Court
+1 NOTE Migration • Great Migration settler to Plymouth Colony by 1630 (R. C. Anderson, Great Migration Begins, Vol. 1, p. 558).
+1 NOTE Biography • Arriving in Plymouth Colony from England by 1630 during the opening wave of the Great Migration, Deacon John Doane quickly became one of the Pilgri
+2 CONC m settlement's most trusted civic and religious leaders. He served as an Assistant Governor of Plymouth Colony in 1633, was ordained Deacon of Plymouth Church
+2 CONC , and in 1644 led a small band of seven founding families out to Nauset on Cape Cod to establish the town of Eastham. He served Eastham for decades as selectma
+2 CONC n and deputy to the General Court, signed his will in May 1678, and died in Eastham on February 21, 1685/6, at about ninety-five years of age, leaving a legac
+2 CONC y that runs eleven generations straight to Hunter Perry Colson.
+1 NOTE Conflicting accounts • English parish and parents unproven (claimed parentage detached by Great Migration scholars).
+1 NOTE Chart #2208. Path to Hunter: Highly probable.
+1 NOTE Link to Ephraim Doane • Confirmed. Directly proven by Deacon John Doane's 18 May 1678 will (Barnstable Probate Vol. 1 pp. 10-11) and R. C. Anderson's Great Migr
+2 CONC ation Begins (Vol. 1 p. 558).
+1 FAMS @F22@
+1 SOUR @S18@
+0 @I3936@ INDI
+1 NAME Clement /Theobald/
+1 SEX M
+1 NAME Clement Theobald (the Immigrant)
+2 TYPE aka
+1 NAME Clement Tibbals
+2 TYPE aka
+1 NAME Clement Theobalds
+2 TYPE aka
+1 BIRT
+2 DATE ABT 29 MAY 1615
+2 PLAC Durham (St. Mary-le-Bow) or Kent, England
+1 DEAT
+2 DATE BEF 4 JUL 1676
+2 PLAC Charles County, Province of Maryland
+1 BURI
+2 PLAC Charles County, Maryland
+1 OCCU Overseer (for Job Chandler)
+1 OCCU Planter and colonial juror, Charles County, Maryland
+1 NOTE Migration • Arrived in Lower Norfolk County, Virginia by 1641 (reported aboard the ship William, only 34 years after Jamestown); moved to Charles County, Maryla
+2 CONC nd in 1654
+1 NOTE Biography • Clement Theobald, whose surname was traditionally pronounced "Tibbals" in seventeenth-century English usage, crossed the Atlantic to Lower Norfolk C
+2 CONC ounty, Virginia, by 1641, just thirty-four years after the founding of Jamestown, reportedly aboard the ship William. In 1654 he moved north across the Potoma
+2 CONC c into the Province of Maryland, settling near Port Tobacco and St. Thomas Creek in Charles County, where provincial court records document him as an overseer f
+2 CONC or councillor Job Chandler, a frequent juror, and a substantial planter. Twice married, first to Catharine (mother of Charles County court attorney William Theo
+2 CONC bald) and second to Mary, he fathered six children with Mary, including his youngest son John Theobald I in 1666. Clement died in Charles County in late 1675 o
+2 CONC r early 1676, founding an American lineage that spans eleven documented generations down to twenty-first-century Kentucky.
+1 NOTE Conflicting accounts • Ancestral Records and Portraits (1910) infers Kent, England origins from the family coat of arms (Gules, six crosses crosslet or), wherea
+2 CONC s later FamilySearch/WikiTree compilations cite a May 29, 1615 christening at St. Mary-le-Bow, Durham, England, English parish origin remains to be decisively p
+2 CONC roven.
+1 NOTE Open questions • Verify English origin (Durham vs. Kent) and inspect 1675/76 Charles County estate administration records.
+1 NOTE Chart #3936. Path to Hunter: Highly probable.
+1 NOTE Link to John Theobald I • Confirmed. Directly documented in Charles County, Maryland records and Ancestral Records and Portraits Vol. II, pp. 611–612 (younges
+2 CONC t son of colonist Clement Theobald and second wife Mary).
+1 FAMS @F34@
+1 SOUR @S108@
+1 SOUR @S110@
+0 @I3937@ INDI
+1 NAME Mary
+1 SEX F
+1 NAME Mary [Unknown] Theobald
+2 TYPE aka
+1 NAME Mary Ann Theobald
+2 TYPE aka
+1 BIRT
+2 PLAC England or Virginia
+1 DEAT
+2 DATE AFT 1676
+2 PLAC Charles County, Province of Maryland
+1 BURI
+2 PLAC Charles County, Maryland
+1 NOTE Biography • Mary married Virginia and Maryland colonist Clement Theobald as his second wife around 1651, moving with him to Charles County, Maryland, in 1654. T
+2 CONC here she bore three sons and three daughters, including her youngest son, John Theobald I, in 1666, and helped build the family's plantation along Port Tobacc
+2 CONC o and St. Thomas Creek.
+1 NOTE Open questions • Maiden surname unknown in surviving 17th-century Charles County records.
+1 NOTE Chart #3937. Path to Hunter: Highly probable.
+1 NOTE Link to John Theobald I • Confirmed. Directly documented in Ancestral Records and Portraits Vol. II, p. 612.
+1 FAMS @F34@
+1 SOUR @S108@
+1 SOUR @S110@
+0 @I3938@ INDI
+1 NAME Josias /Fendall/
+1 SEX M
+1 NAME Captain Josias Fendall
+2 TYPE aka
+1 NAME Governor Josias Fendall
+2 TYPE aka
+1 BIRT
+2 DATE ABT 1628
+2 PLAC England
+1 DEAT
+2 DATE ABT 1687
+2 PLAC North Carolina or Charles County, Maryland
+1 OCCU 4th Proprietary Governor of Maryland (1656–1660)
+1 OCCU Charles County planter and militia captain
+1 NOTE Service • Captain in Maryland colonial forces; leader of Fendall's Rebellion (1660)
+1 NOTE Migration • Migrated from England to Maryland by the 1650s
+1 NOTE Biography • Captain Josias Fendall (c. 1628–1687) was one of the most dramatic and controversial political figures of seventeenth-century colonial America. Appo
+2 CONC inted by Lord Baltimore in 1656 as the fourth Proprietary Governor of Maryland, Fendall stunned the proprietor in March 1660 by leading "Fendall's Rebellion," a
+2 CONC ttempting to strip Lord Baltimore of his veto and establish the Lower House of the Maryland Assembly as an independent commonwealth. Though removed from offic
+2 CONC e when the English monarchy was restored later that year, Fendall remained a powerful Charles County planter and political agitator until his banishment to Nort
+2 CONC h Carolina in 1681. Through his daughter Mary Fendall, who married Charles County neighbor John Theobald I, Fendall's colonial Maryland lineage extends directl
+2 CONC y into Grant County, Kentucky.
+1 NOTE Conflicting accounts • Exact identity of Mary Fendall's mother (Josias Fendall married twice, including a wife Mary and an earlier Hatch connection) requires ve
+2 CONC rification in Maryland Archives.
+1 NOTE Open questions • Verify identity of Mary Fendall's mother (#3939) in Charles County probate records.
+1 NOTE Chart #3938. Path to Hunter: Highly probable.
+1 NOTE Link to Mary Fendall Theobald Barnes • Highly probable. Documented in A Biographical Dictionary of the Maryland Legislature 1635–1789 (Maryland State Archives
+2 CONC ) and Charles County colonial probate reconstructions.
+1 FAMS @F35@
+1 SOUR @S110@
+1 SOUR @S111@
+0 @F1@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 CHIL @I4@
+1 MARR Y
+2 DATE ABT 1915
+2 PLAC Kentucky (probably Grant or Owen County)
+2 NOTE Eldest daughter Wilma born 22 Feb 1916; shared gravestone at Keefer Cemetery; enumerated married in 1950 Census. A later index suggests 1915-10-18 in Ripley Cou
+3 CONC nty, Indiana, USA. The original entry still needs verification.
+2 SOUR @S2@
+2 SOUR @S3@
+2 SOUR @S4@
+2 SOUR @S7@
+2 SOUR @S170@
+1 SOUR @S1@
+1 SOUR @S2@
+1 SOUR @S3@
+1 SOUR @S7@
+1 SOUR @S1@
+1 SOUR @S2@
+1 SOUR @S3@
+1 SOUR @S4@
+1 SOUR @S7@
+0 @F2@ FAM
+1 HUSB @I16@
+1 WIFE @I17@
+1 CHIL @I8@
+1 MARR Y
+2 DATE 10 SEP 1878
+2 PLAC Owen County, Kentucky
+2 NOTE Find a Grave #23698017/#23698051 cite 10 Sep 1878, Owen Co. KY; secondary compilations cite 9 Dec 1878.
+2 SOUR @S7@
+1 SOUR @S4@
+1 SOUR @S5@
+1 SOUR @S6@
+1 SOUR @S7@
+1 SOUR @S170@
+1 SOUR @S183@
+1 SOUR @S4@
+1 SOUR @S6@
+1 SOUR @S7@
+1 SOUR @S170@
+1 SOUR @S183@
+0 @F3@ FAM
+1 HUSB @I32@
+1 WIFE @I33@
+1 CHIL @I16@
+1 MARR Y
+2 DATE 10 NOV 1845
+2 PLAC Owenton, Owen County, Kentucky
+2 NOTE License/record 10 Nov 1845 (Owen Co. p. 121, FS F4QT-C8Q); return 13 Nov 1845.
+2 SOUR @S8@
+1 SOUR @S7@
+1 SOUR @S9@
+1 SOUR @S7@
+1 SOUR @S8@
+1 SOUR @S9@
+0 @F4@ FAM
+1 HUSB @I34@
+1 WIFE @I35@
+1 CHIL @I17@
+1 MARR Y
+2 DATE 12 MAY 1840
+2 PLAC Owen County, Kentucky
+2 NOTE Bond 10 May 1840 with father John Skirvin's consent; marriage 12 May 1840 (FHL 272,770; variant date 12 Jan 1840 on FHL 000272772).
+2 SOUR @S16@
+1 SOUR @S7@
+1 SOUR @S16@
+1 SOUR @S7@
+1 SOUR @S16@
+0 @F5@ FAM
+1 HUSB @I64@
+1 WIFE @I65@
+1 CHIL @I32@
+1 MARR Y
+2 DATE 3 JUN 1819
+2 PLAC Harrison County, Kentucky
+2 NOTE FHL 000216892, Image 234, Record 418.
+2 SOUR @S11@
+1 SOUR @S8@
+1 SOUR @S9@
+1 SOUR @S10@
+1 SOUR @S11@
+1 SOUR @S10@
+1 SOUR @S11@
+1 SOUR @S13@
+0 @F6@ FAM
+1 HUSB @I66@
+1 WIFE @I67@
+1 CHIL @I33@
+1 MARR Y
+2 DATE BEF 1810
+2 PLAC Scott County, Kentucky
+2 NOTE Enumerated together in 1810-1850 Scott/Campbell/Owen Co. censuses.
+2 SOUR @S15@
+1 SOUR @S8@
+1 SOUR @S9@
+1 SOUR @S15@
+1 SOUR @S15@
+0 @F7@ FAM
+1 HUSB @I68@
+1 WIFE @I69@
+1 CHIL @I34@
+1 MARR Y
+2 DATE 5 JAN 1801
+2 PLAC Harrison County, Kentucky
+2 NOTE Bond & parental consent of Hezekiah and Sarah Doane dated 5 Jan 1801 (FHL 216,878); return 8 Jan 1801.
+2 SOUR @S17@
+1 SOUR @S16@
+1 SOUR @S17@
+1 SOUR @S17@
+0 @F8@ FAM
+1 HUSB @I70@
+1 WIFE @I71@
+1 CHIL @I35@
+1 MARR Y
+2 DATE 27 FEB 1806
+2 PLAC Fayette County, Kentucky
+2 NOTE 26/27 Feb 1806, bondsman James Rimmington, minister A. Bainbridge, aunt Mary Smith noted.
+2 SOUR @S19@
+1 SOUR @S16@
+1 SOUR @S19@
+1 SOUR @S19@
+0 @F9@ FAM
+1 HUSB @I128@
+1 WIFE @I129@
+1 CHIL @I64@
+1 MARR Y
+2 DATE 20 APR 1790
+2 PLAC Bourbon County, Kentucky
+2 NOTE Bourbon Co. Marriage Bond, bondsman Joseph Casey (FHL 000851644).
+2 SOUR @S12@
+1 SOUR @S10@
+1 SOUR @S12@
+1 SOUR @S12@
+0 @F10@ FAM
+1 HUSB @I130@
+1 WIFE @I131@
+1 CHIL @I65@
+1 MARR Y
+2 DATE 28 FEB 1788
+2 PLAC Orange County, Virginia
+2 NOTE St. Thomas Parish, Orange Co. VA, FHL 33,031 (XR4X-N5F).
+2 SOUR @S13@
+1 SOUR @S11@
+1 SOUR @S13@
+1 SOUR @S13@
+0 @F11@ FAM
+1 HUSB @I132@
+1 WIFE @I133@
+1 CHIL @I66@
+1 MARR Y
+2 DATE 1776
+2 PLAC Cumberland County, New Jersey
+2 NOTE Sworn to in Polly Stephenson's 22 Mar 1833 Boone County pension deposition.
+2 SOUR @S15@
+1 SOUR @S15@
+1 SOUR @S15@
+0 @F12@ FAM
+1 HUSB @I138@
+1 WIFE @I139@
+1 CHIL @I69@
+1 MARR Y
+2 DATE ABT 1761
+2 PLAC New Hanover / Bladen County, North Carolina
+2 NOTE Both signed 5 Jan 1801 consent in Harrison Co. KY.
+2 SOUR @S18@
+1 SOUR @S17@
+1 SOUR @S18@
+1 SOUR @S17@
+1 SOUR @S18@
+0 @F13@ FAM
+1 HUSB @I140@
+1 WIFE @I141@
+1 CHIL @I70@
+1 MARR Y
+2 DATE ABT 1774
+2 PLAC Virginia
+2 NOTE Confirmed as 'John Skerven and wife Mary' in William Kitchen's 1816 VA estate settlement (Book M:133).
+2 SOUR @S19@
+1 SOUR @S19@
+1 SOUR @S19@
+0 @F14@ FAM
+1 HUSB @I260@
+1 WIFE @I261@
+1 CHIL @I130@
+1 MARR Y
+2 DATE 27 JAN 1757
+2 PLAC Orange County, Virginia
+2 NOTE Orange Co. Marriage Register, FHL 33,031, image 120 (William's 2nd marriage).
+2 SOUR @S14@
+1 SOUR @S13@
+1 SOUR @S14@
+1 SOUR @S13@
+1 SOUR @S14@
+0 @F15@ FAM
+1 HUSB @I262@
+1 CHIL @I131@
+1 SOUR @S13@
+0 @F16@ FAM
+1 HUSB @I520@
+1 WIFE @I521@
+1 CHIL @I260@
+1 MARR Y
+2 DATE ABT 1702
+2 PLAC Middlesex County, Virginia
+2 NOTE Step-siblings after Catherine's widowed mother Katherine Hone Beverley married John's father Col. Christopher Robinson.
+2 SOUR @S14@
+1 SOUR @S14@
+1 SOUR @S14@
+0 @F17@ FAM
+1 HUSB @I1040@
+1 WIFE @I1041@
+1 CHIL @I520@
+1 MARR Y
+2 DATE ABT 1673
+2 PLAC Middlesex County, Virginia
+2 NOTE Christopher's 1st marriage; brought Hewick Plantation land into the Robinson family.
+2 SOUR @S14@
+1 SOUR @S14@
+1 SOUR @S14@
+0 @F18@ FAM
+1 HUSB @I1042@
+1 WIFE @I1043@
+1 CHIL @I521@
+1 MARR Y
+2 DATE ABT 1679
+2 PLAC Virginia
+2 NOTE Robert Beverley's 2nd marriage.
+2 SOUR @S14@
+1 SOUR @S14@
+1 SOUR @S14@
+0 @F19@ FAM
+1 HUSB @I276@
+1 WIFE @I277@
+1 CHIL @I138@
+1 MARR Y
+2 DATE 7 OCT 1731
+2 PLAC Truro, Barnstable County, Massachusetts
+2 NOTE Truro / Provincetown Vital Records.
+2 SOUR @S18@
+1 SOUR @S18@
+1 SOUR @S18@
+0 @F20@ FAM
+1 HUSB @I552@
+1 CHIL @I276@
+1 SOUR @S18@
+0 @F21@ FAM
+1 HUSB @I1104@
+1 WIFE @I1105@
+1 CHIL @I552@
+1 MARR Y
+2 DATE 5 FEB 1668
+2 PLAC Eastham, Plymouth Colony
+2 NOTE 5 Feb 1667/8, Plymouth Colony Records Vol. 8, p. 57.
+2 SOUR @S18@
+1 SOUR @S18@
+1 SOUR @S18@
+0 @F22@ FAM
+1 HUSB @I2208@
+1 CHIL @I1104@
+1 SOUR @S18@
+0 @F23@ FAM
+1 HUSB @I10@
+1 WIFE @I11@
+1 CHIL @I5@
+1 MARR Y
+2 DATE ABT 1910
+2 PLAC Grant County, Kentucky
+2 NOTE First marriage for Jesse (later m.2 Mary Elizabeth Haley after Estelle's Jan 1933 death). Second cousins through James Scroggin & Catherine Turner. 14 children.
+2 SOUR @S22@
+2 SOUR @S23@
+2 SOUR @S25@
+2 SOUR @S26@
+1 SOUR @S22@
+1 SOUR @S23@
+1 SOUR @S24@
+1 SOUR @S22@
+1 SOUR @S26@
+1 SOUR @S28@
+0 @F24@ FAM
+1 HUSB @I14@
+1 WIFE @I15@
+1 CHIL @I7@
+1 MARR Y
+2 DATE ABT 1939
+2 PLAC Grant County, Kentucky (probable)
+2 NOTE First known child Harold Gene Marksberry born 2 Oct 1940 in Grant County; enumerated as married couple in 1950 Census (ED 41-1).
+2 SOUR @S68@
+2 SOUR @S70@
+2 SOUR @S73@
+1 SOUR @S67@
+1 SOUR @S68@
+1 SOUR @S69@
+1 SOUR @S70@
+1 SOUR @S67@
+1 SOUR @S68@
+1 SOUR @S70@
+0 @F25@ FAM
+1 HUSB @I30@
+1 WIFE @I31@
+1 CHIL @I15@
+1 MARR Y
+2 DATE ABT 1912
+2 PLAC Grant County, Kentucky (probable)
+2 NOTE Eldest son Harold Mitchell Miller born 1913; enumerated together in 1930 and 1950 Grant County censuses.
+2 SOUR @S68@
+2 SOUR @S70@
+2 SOUR @S75@
+2 SOUR @S81@
+1 SOUR @S68@
+1 SOUR @S70@
+1 SOUR @S73@
+1 SOUR @S75@
+1 SOUR @S68@
+1 SOUR @S70@
+1 SOUR @S75@
+1 SOUR @S81@
+1 SOUR @S84@
+0 @F26@ FAM
+1 HUSB @I60@
+1 WIFE @I61@
+1 CHIL @I30@
+1 MARR Y
+2 DATE ABT 1891
+2 PLAC Dry Ridge, Grant County, Kentucky
+2 NOTE George's second marriage ('three years' after first wife Carrie A. Prather died 4 Dec 1888).
+2 SOUR @S82@
+2 SOUR @S83@
+2 SOUR @S89@
+1 SOUR @S75@
+1 SOUR @S82@
+1 SOUR @S83@
+1 SOUR @S89@
+1 SOUR @S75@
+1 SOUR @S82@
+1 SOUR @S89@
+0 @F27@ FAM
+1 HUSB @I120@
+1 WIFE @I121@
+1 CHIL @I60@
+1 MARR Y
+2 DATE BEF 1864
+2 PLAC Clermont County, Ohio (probable)
+2 NOTE Named together as parents on son George W. Miller's 1931 KY Death Certificate #3828.
+2 SOUR @S83@
+1 SOUR @S82@
+1 SOUR @S83@
+1 SOUR @S83@
+0 @F28@ FAM
+1 HUSB @I122@
+1 WIFE @I123@
+1 CHIL @I61@
+1 MARR Y
+2 DATE BEF 1840
+2 PLAC Grant County, Kentucky
+2 NOTE Eldest known child Francis Marion Clark born 16 Mar 1840 near Dry Ridge.
+2 SOUR @S89@
+2 SOUR @S90@
+2 SOUR @S91@
+1 SOUR @S89@
+1 SOUR @S90@
+1 SOUR @S94@
+1 SOUR @S89@
+1 SOUR @S91@
+0 @F29@ FAM
+1 HUSB @I246@
+1 CHIL @I123@
+1 SOUR @S90@
+1 SOUR @S91@
+1 SOUR @S95@
+1 SOUR @S96@
+1 SOUR @S103@
+0 @F30@ FAM
+1 HUSB @I492@
+1 WIFE @I493@
+1 CHIL @I246@
+1 MARR Y
+2 DATE BEF 1766
+2 PLAC St. Mary's County, Maryland
+2 NOTE Son William born 16 Jun 1766 in St. Mary's County, MD.
+2 SOUR @S108@
+2 SOUR @S109@
+1 SOUR @S102@
+1 SOUR @S108@
+1 SOUR @S102@
+1 SOUR @S108@
+1 SOUR @S109@
+0 @F31@ FAM
+1 HUSB @I984@
+1 WIFE @I985@
+1 CHIL @I492@
+1 MARR Y
+2 DATE 1729
+2 PLAC St. Mary's or Charles County, Maryland
+2 NOTE Elizabeth's third marriage (previously widow of Daniel Jenifer).
+2 SOUR @S108@
+1 SOUR @S108@
+1 SOUR @S108@
+0 @F32@ FAM
+1 HUSB @I1968@
+1 WIFE @I1969@
+1 CHIL @I984@
+1 MARR Y
+2 DATE ABT 1690
+2 PLAC Charles County, Maryland
+2 NOTE After John's death in 1713, Mary married Matthew Barnes.
+2 SOUR @S108@
+2 SOUR @S110@
+2 SOUR @S111@
+1 SOUR @S108@
+1 SOUR @S110@
+1 SOUR @S108@
+1 SOUR @S110@
+1 SOUR @S111@
+0 @F33@ FAM
+1 HUSB @I1970@
+1 WIFE @I1971@
+1 CHIL @I985@
+1 MARR Y
+2 DATE BEF 1695
+2 PLAC St. Mary's County, Maryland
+2 NOTE Documented in Ancestral Records and Portraits Vol. II, p. 612.
+2 SOUR @S108@
+1 SOUR @S108@
+1 SOUR @S108@
+0 @F34@ FAM
+1 HUSB @I3936@
+1 WIFE @I3937@
+1 CHIL @I1968@
+1 MARR Y
+2 DATE ABT 1651
+2 PLAC Lower Norfolk County, Virginia
+2 NOTE Clement's second marriage; issue three sons and three daughters.
+2 SOUR @S108@
+2 SOUR @S110@
+1 SOUR @S108@
+1 SOUR @S110@
+1 SOUR @S108@
+1 SOUR @S110@
+0 @F35@ FAM
+1 HUSB @I3938@
+1 CHIL @I1969@
+1 SOUR @S110@
+1 SOUR @S111@
+0 @F36@ FAM
+1 HUSB @I12@
+1 WIFE @I13@
+1 CHIL @I6@
+1 MARR Y
+2 DATE 23 APR 1926
+2 PLAC Indiana
+2 NOTE Reported date and place from a shared tree. Check the original marriage record.
+2 SOUR @S114@
+2 SOUR @S116@
+2 SOUR @S117@
+2 SOUR @S118@
+2 SOUR @S142@
+1 SOUR @S114@
+1 SOUR @S115@
+1 SOUR @S116@
+1 SOUR @S117@
+1 SOUR @S114@
+1 SOUR @S115@
+1 SOUR @S117@
+1 SOUR @S118@
+0 @F37@ FAM
+1 HUSB @I26@
+1 WIFE @I27@
+1 CHIL @I13@
+1 SOUR @S118@
+1 SOUR @S121@
+1 SOUR @S130@
+1 SOUR @S118@
+1 SOUR @S120@
+1 SOUR @S121@
+1 SOUR @S122@
+0 @F38@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 CHIL @I1@
+1 SOUR @S166@
+1 SOUR @S22@
+1 SOUR @S169@
+1 SOUR @S166@
+1 SOUR @S114@
+1 SOUR @S169@
+0 @F39@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I2@
+1 MARR Y
+2 NOTE Wilma’s obituary names John as her husband.
+2 SOUR @S22@
+2 SOUR @S1@
+2 SOUR @S186@
+1 SOUR @S166@
+1 SOUR @S1@
+1 SOUR @S22@
+1 SOUR @S166@
+1 SOUR @S22@
+1 SOUR @S1@
+0 @F40@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 CHIL @I3@
+1 MARR Y
+2 DATE 2 NOV 1963
+2 NOTE Gwen’s obituary gives the wedding date and says that the couple celebrated their fiftieth anniversary.
+2 SOUR @S114@
+2 SOUR @S169@
+1 SOUR @S166@
+1 SOUR @S114@
+1 SOUR @S169@
+1 SOUR @S166@
+1 SOUR @S169@
+1 SOUR @S114@
+0 @S1@ SOUR
+1 TITL Obituary of John "Johnny" Colson (1927-2007)
+1 AUTH McDaniel Funeral Home / Stanley Funeral Homes & Legacy.com
+1 PUBL Kentucky Online Obituaries
+1 NOTE S_COLSON_001 · John Colson, d. 25 Aug 2007, Corinth, KY
+1 NOTE https://www.stanleyfuneralhomes.com
+0 @S2@ SOUR
+1 TITL Obituary of Jesse Dean Colson, Sr. (1919-2014)
+1 AUTH Elliston-Stanley Funeral Home / Stanley Funeral Homes & Legacy.com
+1 PUBL Grant County, KY Obituaries
+1 NOTE S_COLSON_002 · Jesse D. Colson Sr. d. 3 Nov 2014, Keefer, KY
+1 NOTE https://www.stanleyfuneralhomes.com
+0 @S3@ SOUR
+1 TITL Obituaries of Mary Elizabeth "Libby" Bowman (2019), Patricia "Patsy" Simpson (2026), Loyal Epperson (2005), Joe Colson (2008), Evelyn Cole (2008), and Donnie Ar
+2 CONC thur (2012)
+1 AUTH Stanley Funeral Homes / McDaniel Funeral Home / Legacy.com
+1 PUBL Grant County, KY Obituaries
+1 NOTE S_COLSON_003 · Colson sibling obituaries, 2005-2026
+1 NOTE https://www.stanleyfuneralhomes.com
+0 @S4@ SOUR
+1 TITL 1950 U.S. Federal Census, Grant County, Kentucky, ED 41-12, Sheet 24, William P. Colson & Jesse D. Colson Households
+1 AUTH National Archives and Records Administration (NARA)
+1 PUBL Seventeenth Census of the United States, 1950
+1 NOTE S_COLSON_004 · ED 41-12, Sheet 24, Image 43290879-Kentucky-154408-0028.jpg · Sheet 24, lines 8-12 & 21-25
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Kentucky%2F43290879-Kentucky-154408%2F43290879-Kentucky-154408-0028.jpg/full/full/0/default.jpg
+0 @S5@ SOUR
+1 TITL 1950 U.S. Federal Census, Grant County, Kentucky, ED 41-12, Image 30, Jack L. Colson & John W. Epperson Households
+1 AUTH National Archives and Records Administration (NARA)
+1 PUBL Seventeenth Census of the United States, 1950
+1 NOTE S_COLSON_005 · ED 41-12, Image 43290879-Kentucky-154408-0030.jpg · Image 30
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Kentucky%2F43290879-Kentucky-154408%2F43290879-Kentucky-154408-0030.jpg/full/full/0/default.jpg
+0 @S6@ SOUR
+1 TITL 1950 U.S. Federal Census, Grant County, Kentucky, ED 41-5, Images 16-17, Robert E. Arthur & Luther M. Penick Households
+1 AUTH National Archives and Records Administration (NARA)
+1 PUBL Seventeenth Census of the United States, 1950
+1 NOTE S_COLSON_006 · ED 41-5, Images 43290879-Kentucky-154401-0016.jpg & 0017.jpg · Images 16-17
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Kentucky%2F43290879-Kentucky-154401%2F43290879-Kentucky-154401-0016.jpg/full/full/0/default.jpg
+0 @S7@ SOUR
+1 TITL Find a Grave Memorials & Photographed Gravestones, Keefer Cemetery (Antioch Church of Christ Cemetery), Grant Co. KY
+1 AUTH Find a Grave (Ancestry.com Operations)
+1 PUBL Keefer Cemetery (Cemetery ID 2156753), 3510 Keefer Rd, Corinth, Grant Co. KY
+1 NOTE S_COLSON_007 · Memorials 23698153, 34850224, 23698017, 23698051, 145658894, 34850122, 145756067 · Photographed stones for William & Annabell Colson (23698153/34
+2 CONC 850224) and Aaron & Martha Colson (23698017/23698051)
+1 NOTE https://www.findagrave.com/cemetery/2156753/keefer-cemetery
+0 @S8@ SOUR
+1 TITL Owen County, Kentucky Marriage Record, William Coulson & Sarah Stevenson (10/13 Nov 1845)
+1 AUTH Owen County Clerk / FamilySearch
+1 PUBL Kentucky Marriages, 1785-1979 & Kentucky, County Marriages, 1797-1954
+1 NOTE S_COLSON_008 · FamilySearch F4QT-C8Q & QKJ9-9H9S, Owen Co. p. 121 · p. 121
+1 NOTE https://www.wikitree.com/wiki/Colson-726
+0 @S9@ SOUR
+1 TITL 1850-1900 U.S. Federal Censuses (Grant & Owen Counties, KY), William Perry Colson & Sarah Washington Stephenson Household
+1 AUTH NARA / FamilySearch
+1 PUBL U.S. Federal Population Schedules, 1850, 1860, 1870, 1880, 1900
+1 NOTE S_COLSON_009 · FS: 1850 M653-6Z5 (Grant); 1860 MZB4-LML (Owen); 1870 MXW1-9G7 (Owen); 1880 MCCV-TJG; 1900 M944-4PJ (Grant) · 1850-1900 schedules
+1 NOTE https://www.wikitree.com/wiki/Colson-726
+0 @S10@ SOUR
+1 TITL 1850 U.S. Census (Grant Co. KY) & 1853 Grant County Probate, Jesse Coulson
+1 AUTH NARA / Grant County Probate Court / FamilySearch
+1 PUBL 1850 U.S. Federal Census & Kentucky Probate Records, 1727-1990
+1 NOTE S_COLSON_010 · 1850 Census Roll M432_201, Page 312A, Image 222; Grant Co. KY Probate 1853 · p. 312A
+1 NOTE https://www.wikitree.com/wiki/Colson-727
+0 @S11@ SOUR
+1 TITL Harrison County, Kentucky Marriage Record, Jesse Coulson & Elizabeth Robinson (3 Jun 1819)
+1 AUTH Harrison County Clerk / FamilySearch
+1 PUBL Kentucky, County Marriages, 1786-1965
+1 NOTE S_COLSON_011 · FHL 000216892, DGS 004542911, Image 234, Record 418 (FS: V5Z8-NXX) · Image 234, Record 418
+1 NOTE https://www.wikitree.com/wiki/Robinson-25458
+0 @S12@ SOUR
+1 TITL Bourbon County Marriage Bond (1790) & Grant County Deed (1826), John Coulson Sr. & Eunice Casey
+1 AUTH Bourbon County & Grant County Clerks / Osborne Origins & WaltherTree
+1 PUBL Bourbon Co. KY Marriage Bonds (1786-1835) & Grant Co. KY Deeds
+1 NOTE S_COLSON_012 · Bourbon Co. Marriage Bond 20 Apr 1790 (FHL 000851644); Grant Co. Deed 12 Dec 1826 · 1790 bond & 1826 deed
+1 NOTE https://www.wikitree.com/wiki/Coulson-713
+0 @S13@ SOUR
+1 TITL Harrison County, KY Will (1840), Orange Co. VA Marriage (1788), & Military Headstone Application, Francis Robinson
+1 AUTH Harrison County Probate Court, Orange County Clerk, & NARA
+1 PUBL Ardery's Kentucky Records, Virginia Marriages (FHL 33031), & NARA M1916 Headstone Applications
+1 NOTE S_COLSON_013 · Orange Co. VA Marr FHL 33031 (XR4X-N5F); Harrison Co. Will 28 Dec 1840 (prob. Jan 1841); NARA M1916 Film 101 Img 805 (VHZX-QQH); Find a Grave 240
+2 CONC 295610 · 1788 marriage, 1840 will, 1937 stone
+1 NOTE https://www.wikitree.com/wiki/Robinson-25459
+0 @S14@ SOUR
+1 TITL Colonial Virginia Parish, Marriage, Militia, and Probate Records, Major William Robinson (1709-1792), Hon. John Robinson (1683-1749), Col. Christopher Robinso
+2 CONC n (1645-1693), & Major Robert Beverley (1641-1687)
+1 AUTH Library of Virginia / Spotsylvania, Orange, & Middlesex County Courts / Encyclopedia Virginia
+1 PUBL Christ Church Middlesex Parish Register, Orange Co. Marriages, Spotsylvania Order Books & Will Book E
+1 NOTE S_COLSON_014 · Christ Church Parish Reg. p. 73 (FHL 873,777); Orange Co. Marr. FHL 33,031 Img 120; Spotsylvania Will Book E p. 48; DAR #A097787 · Parish p. 73
+2 CONC ; Will Book E p. 48
+1 NOTE https://www.wikitree.com/wiki/Robinson-5248
+0 @S15@ SOUR
+1 TITL 1833 Boone County, KY Revolutionary War Pension Depositions & 1850 Owen County Census, James Stephenson (1755-1835) & Aaron Stephenson (1784-1859)
+1 AUTH National Archives (NARA) / Boone County Court / DAR Ancestor Database
+1 PUBL Revolutionary War Pension Files (DAR #A109226) & 1810-1850 KY Censuses
+1 NOTE S_COLSON_015 · DAR #A109226; Polly Stephenson deposition 22 Mar 1833 (Boone Co. KY); 1850 Census Owen Co. KY family 398 (FS: M65V-T8Y); Find a Grave 5750717
+2 CONC 7 · Depositions 22 Mar 1833; Final Payment 23 Oct 1835
+1 NOTE https://www.wikitree.com/wiki/Stephenson-108
+0 @S16@ SOUR
+1 TITL Owen County Marriage Bond (1840) & 1850-1880 Censuses, Rowan ('Roan') C. Roland & Mary Ann Skirvin
+1 AUTH Owen County Clerk / NARA / FamilySearch
+1 PUBL Kentucky, County Marriages, 1797-1954 & U.S. Federal Censuses 1850-1880
+1 NOTE S_COLSON_016 · FHL 272,770 (FS: QKJ9-9X14, 12 May 1840); 1850 M65J-VFH (p. 210A); 1860 p. 289 (FHL 803391); 1870 MXWB-CQN (p. 187A); 1880 Roll 437 p. 144B · 184
+2 CONC 0 bond; 1850-1880 censuses
+1 NOTE https://www.wikitree.com/wiki/Roland-854
+0 @S17@ SOUR
+1 TITL Harrison County Marriage Bond & Consent (5 Jan 1801) & 1820-1850 Censuses, John Roland Jr. & Rebecca Doane
+1 AUTH Harrison County Clerk / NARA / Osborne Origins / FamilySearch
+1 PUBL Kentucky, County Marriages, 1797-1954 & U.S. Censuses 1820-1850
+1 NOTE S_COLSON_017 · FHL 216,878 (FS: V5Z4-1V8, 5 Jan 1801); 1820 Grant p. 143; 1830 Grant p. 267; 1840 Owen p. 190; 1850 Owen p. 186B (M65V-4WK) · 1801 bond/consent
+2 CONC ; 1820-1850 censuses
+1 NOTE https://www.wikitree.com/wiki/Roland-28
+0 @S18@ SOUR
+1 TITL Plymouth Colony, Barnstable Probate, Truro Vital, & North Carolina/Kentucky Records, Doane Lineage (Deacon John Doane to Hezekiah Doane III)
+1 AUTH Plymouth Colony Archives, Barnstable County Probate Court, & GSMD
+1 PUBL Plymouth Colony Records (PCR), Barnstable Probate Vols. 1, 2, 7, 9, & R. C. Anderson's Great Migration Begins
+1 NOTE S_COLSON_018 · PCR 1, 2, 5, 8:57; Barnstable Probate Vol. 1:10-11 (John Doane will 1678), Vol. 2:108-110 (Ephraim will 1699/1700), Vol. 7:243-244 (Hezekiah I es
+2 CONC t. 1752); Truro Marr. 7 Oct 1731; Harrison Co. KY Court May 1797 · Barnstable Probate Vols. 1, 2, 7
+1 NOTE https://www.wikitree.com/wiki/Doane-11
+0 @S19@ SOUR
+1 TITL Fayette Co. Marriage (1806), Grant Co. Will (1828/1832) & Deed (1842), Owen Co. Will (1859), & Virginia Kitchen Estate (1816), Skirvin Lineage
+1 AUTH Fayette, Grant, & Owen County Clerks (KY); Stafford/Fairfax County Courts (VA)
+1 PUBL KY Probate & Deed Books; VA Estate Books
+1 NOTE S_COLSON_019 · Fayette Co. Marr 26/27 Feb 1806; Grant Co. Will Book A pp. 369-370 (DGS 4818782); Grant Co. Deed Book E pp. 174-176 (DGS 8337987); Owen Co. Wil
+2 CONC l Book E p. 126 (Img 323); VA Kitchen Estate Book M:133 · Will Book A:369-370; Deed Book E:174-176; Will Book E:126
+1 NOTE https://www.wikitree.com/wiki/Skirvin-21
+0 @S20@ SOUR
+1 TITL Northern Kentucky Views, Local History of Keefer (Priceburg) & 1876 Owen-to-Grant County Boundary Transfer
+1 AUTH Northern Kentucky Views (nkyviews.com) / Grant County High School Local History Essays
+1 PUBL Grant County Community Histories (Dwight Colson essay & county history notes)
+1 NOTE S_COLSON_020 · nkyviews.com, Keefer / Priceburg history
+1 NOTE https://www.nkyviews.com
+0 @S21@ SOUR
+1 TITL Negative Searches for Parents of #9 Annabell Catherine Dean (1896-1962) & Origin of 'Perry' Surname
+1 AUTH NARA 1950 Census API, Find a Grave, WikiTree, Internet Archive, Grant Co. Public Library
+1 PUBL Multi-repository negative search log (24 Dec 2026)
+1 NOTE S_COLSON_021 · Negative search compilation (see log.tsv)
+0 @S22@ SOUR
+1 TITL Wilma Louise Colson Obituary (15 Mar 1930 – 11 Dec 2015)
+1 AUTH Stanley Funeral Homes / McDaniel Funeral Home, Corinth, KY
+1 PUBL Online Obituary Archive
+1 NOTE S_KNIGHT_001 · Obituary ID 5221107 · Web obituary
+1 NOTE https://www.stanleyfuneralhomes.com/obituaries/5221107
+0 @S23@ SOUR
+1 TITL Find a Grave Memorial #20930292: Jesse J. Knight (1886–1967), Grassy Run Baptist Church Cemetery
+1 AUTH Find a Grave
+1 PUBL Grant County, Kentucky Cemeteries
+1 NOTE S_KNIGHT_002 · Memorial #20930292 · Gravestone photo & 1967 obituary clipping
+1 NOTE https://www.findagrave.com/memorial/20930292/jesse-knight
+0 @S24@ SOUR
+1 TITL FamilySearch Ancestors Profile LRPJ-CR1: Ivan Jessie Knight (1918–2001) & Attached Sources
+1 AUTH FamilySearch
+1 PUBL Public Ancestors Overview (lead + indexed source citations)
+1 NOTE S_KNIGHT_003 · LRPJ-CR1 · Public profile
+1 NOTE https://ancestors.familysearch.org/en/LRPJ-CR1/ivan-jesse-knight-1918-2001
+0 @S25@ SOUR
+1 TITL FamilySearch Ancestors Profile GM9G-8KS: Jesse James Knight (1886–1967) & Indexed Record Citations
+1 AUTH FamilySearch
+1 PUBL Public Ancestors Overview citing 1940 Census, KY County Marriages, WWI Draft Card
+1 NOTE S_KNIGHT_004 · GM9G-8KS · Public profile (17 sources attached)
+1 NOTE https://ancestors.familysearch.org/en/GM9G-8KS/jesse-james-knight-1886-1967
+0 @S26@ SOUR
+1 TITL Find a Grave Memorial #20930288: Estella Scroggin Knight (1895–1933)
+1 AUTH Find a Grave
+1 PUBL Grant County, Kentucky Cemeteries
+1 NOTE S_KNIGHT_005 · Memorial #20930288 · Shared gravestone photo
+1 NOTE https://www.findagrave.com/memorial/20930288/estella-knight
+0 @S27@ SOUR
+1 TITL William G. Scroggins, The Scroggins Papers Supplement (RootsWeb p53983)
+1 AUTH RootsWeb Freepages (archived index)
+1 PUBL Scroggins Data Supplement
+1 NOTE S_KNIGHT_006 · p53983.htm · Supplement page p53983
+1 NOTE https://freepages.rootsweb.com/~scrogginsdata/genealogy/supplement/p53983.htm
+0 @S28@ SOUR
+1 TITL FamilySearch Ancestors Profile K23X-PL7: Estelle Scroggin (1895–1933) & Indexed Vital/Census Citations
+1 AUTH FamilySearch
+1 PUBL Public Ancestors Overview citing 1900 U.S. Census & KY Death Records 1911–1965
+1 NOTE S_KNIGHT_007 · K23X-PL7 · Public profile (22 sources attached)
+1 NOTE https://ancestors.familysearch.org/en/K23X-PL7/estelle-scroggin-1895-1933
+0 @S67@ SOUR
+1 TITL Obituary of Gwendolyn 'Gwen' Marksberry Dills (1942–2023)
+1 AUTH Stanley Funeral Homes / Find a Grave
+1 PUBL Dry Ridge & Williamstown Funeral Home Obituaries
+1 NOTE S_MARKSBERRY_001 · Find a Grave #257898215
+1 NOTE https://www.findagrave.com/memorial/257898215/gwendolyn-dills
+0 @S68@ SOUR
+1 TITL Obituary of Naomi Alene Miller Marksberry (1916–2012)
+1 AUTH Stanley Funeral Homes / Legacy.com / Find a Grave
+1 PUBL Grant County, Kentucky Obituaries
+1 NOTE S_MARKSBERRY_002 · Find a Grave #85100166
+1 NOTE https://www.findagrave.com/memorial/85100166/naomi-alene-marksberry
+0 @S69@ SOUR
+1 TITL Obituary of Charles Allen 'Chuck' Marksberry (1946–2023)
+1 AUTH Linnemann Funeral Homes / Find a Grave
+1 PUBL Northern Kentucky Obituaries
+1 NOTE S_MARKSBERRY_003 · Find a Grave #252693217
+1 NOTE https://www.findagrave.com/memorial/252693217/charles-allen-marksberry
+0 @S70@ SOUR
+1 TITL 1950 U.S. Federal Census, Grant County, Kentucky, ED 41-1 (Dry Ridge)
+1 AUTH National Archives and Records Administration (NARA)
+1 PUBL Seventeenth Census of the United States, 1950
+1 NOTE S_MARKSBERRY_004 · NARA 1950 Census KY Grant ED 41-1, scheduleId 1914783, image 43290879-Kentucky-154397-0006.jpg · Image 0006 (with cover Image 0001)
+1 NOTE https://1950census.archives.gov/iiif/2/1950census%2F43290879-Kentucky%2F43290879-Kentucky-154397%2F43290879-Kentucky-154397-0006.jpg/full/full/0/default.jpg
+0 @S71@ SOUR
+1 TITL Obituary of Charles Edward 'Charlie' Dills (1934–2014)
+1 AUTH Stanley Funeral Homes
+1 PUBL Grant County, Kentucky Obituaries
+1 NOTE S_MARKSBERRY_005 · Find a Grave #123667508
+1 NOTE https://www.findagrave.com/memorial/123667508
+0 @S72@ SOUR
+1 TITL Find a Grave Memorial, Othello Eugene Marksberry (1913–1962)
+1 AUTH Find a Grave
+1 PUBL Hill Crest Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE S_MARKSBERRY_006 · Find a Grave #35312695
+1 NOTE https://www.findagrave.com/memorial/35312695/othello-eugene-marksberry
+0 @S73@ SOUR
+1 TITL Kentucky Birth Index #51932 & Hill Crest Burial, Harold Gene Marksberry (1940)
+1 AUTH Kentucky Office of Vital Statistics / Find a Grave
+1 PUBL Kentucky Birth Index (1911–1999) / Hill Crest Cemetery
+1 NOTE S_MARKSBERRY_007 · KYBI #51932; Find a Grave #182159930
+1 NOTE https://www.findagrave.com/memorial/182159930/harold-gene-marksberry
+0 @S74@ SOUR
+1 TITL Legacy.com / Newspaper Obituary Notice of Naomi Alene Marksberry (2012)
+1 AUTH Legacy.com
+1 PUBL Northern Kentucky Newspapers
+1 NOTE S_MARKSBERRY_008 · Legacy.com Feb 2012
+1 NOTE https://www.legacy.com
+0 @S75@ SOUR
+1 TITL 1930 U.S. Federal Census Abstract & Hill Crest Memorial, Joe Clark Miller (1892–1973)
+1 AUTH NARA / Find a Grave
+1 PUBL 1930 U.S. Federal Census (Dry Ridge, Grant Co. KY) & Hill Crest Cemetery
+1 NOTE S_MARKSBERRY_009 · Find a Grave #182324783
+1 NOTE https://www.findagrave.com/memorial/182324783/joe-clark-miller
+0 @S81@ SOUR
+1 TITL Find a Grave Memorial, Anna Mary Miller (1892–1988)
+1 AUTH Find a Grave
+1 PUBL Hill Crest Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE S_MARKSBERRY_015 · Find a Grave #182324820
+1 NOTE https://www.findagrave.com/memorial/182324820/anna-mary-miller
+0 @S82@ SOUR
+1 TITL Biographical Sketch of George W. Miller, Souvenir Edition, The Williamstown Courier (30 May 1901)
+1 AUTH Grant County Historical Society / KYGenWeb KYBiog Project
+1 PUBL Souvenir Edition, The Williamstown Courier (Williamstown, KY, 30 May 1901; reprinted 19 Sep 1981)
+1 NOTE S_MARKSBERRY_016 · kybiog/grant/miller.gw.txt (kb-599c6c43f4ea5220b0)
+1 NOTE https://www.kygenweb.net/kybiog/grant/miller.gw.txt
+0 @S83@ SOUR
+1 TITL Kentucky Death Certificate #3828 & Hill Crest Memorial, George W. Miller (1864–1931)
+1 AUTH Kentucky Office of Vital Statistics / Find a Grave
+1 PUBL Kentucky Death Records, 1911–1965 / Hill Crest Cemetery
+1 NOTE S_MARKSBERRY_017 · KYDC #3828 (1931); Find a Grave #127544410
+1 NOTE https://www.findagrave.com/memorial/127544410/george-w-miller
+0 @S84@ SOUR
+1 TITL Find a Grave Memorial, Harold Mitchell Miller (1913–1990)
+1 AUTH Find a Grave
+1 PUBL Hill Crest Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE S_MARKSBERRY_018 · Find a Grave #142060299
+1 NOTE https://www.findagrave.com/memorial/142060299/harold-mitchell-miller
+0 @S89@ SOUR
+1 TITL Kentucky Death Certificate #6498 & Hill Crest Memorial, Adella N. Clark Miller (1853–1935)
+1 AUTH Kentucky Office of Vital Statistics / Find a Grave
+1 PUBL Kentucky Death Records, 1911–1965 / Hill Crest Cemetery
+1 NOTE S_MARKSBERRY_023 · KYDC #6498 (1935); Find a Grave #127544205
+1 NOTE https://www.findagrave.com/memorial/127544205/adella-n-miller
+0 @S90@ SOUR
+1 TITL Find a Grave Memorial, John T. Clark (1808–1890)
+1 AUTH Find a Grave
+1 PUBL Clement Theobald Family Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE S_MARKSBERRY_024 · Find a Grave #101883709
+1 NOTE https://www.findagrave.com/memorial/101883709/john-t-clark
+0 @S91@ SOUR
+1 TITL Find a Grave Memorial, Nancy Theobald Clark (1811–1893)
+1 AUTH Find a Grave
+1 PUBL Clement Theobald Family Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE S_MARKSBERRY_025 · Find a Grave #101883750
+1 NOTE https://www.findagrave.com/memorial/101883750/nancy-clark
+0 @S94@ SOUR
+1 TITL Biographical Sketch of Francis Marion Clark (1840–1905), Kentucky: A History of the State (1887)
+1 AUTH KYGenWeb KYBiog Project / Battle, Perrin & Kniffin
+1 PUBL Kentucky: A History of the State, 7th ed. (1887), Grant County
+1 NOTE S_MARKSBERRY_028 · kybiog/grant/clark.fm.txt (kb-53c1186ba1d55e6fa4)
+1 NOTE https://www.kygenweb.net/kybiog/grant/clark.fm.txt
+0 @S95@ SOUR
+1 TITL History of Grant County, Kentucky, Organization of First Methodist Congregation at Clement Theobald's House
+1 AUTH Kenton County Public Library / Northern Kentucky Views
+1 PUBL Grant County Local History Compilations
+1 NOTE S_MARKSBERRY_029 · History of Grant County (Methodist Church)
+1 NOTE https://www.nkyviews.com
+0 @S96@ SOUR
+1 TITL Find a Grave Memorial, Clement Theobald (1768–1837)
+1 AUTH Find a Grave
+1 PUBL Clement Theobald Family Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE S_MARKSBERRY_030 · Find a Grave #101884059
+1 NOTE https://www.findagrave.com/memorial/101884059/clement-theobald
+0 @S100@ SOUR
+1 TITL Find a Grave Memorial, Agnes Theobald (1771–1816)
+1 AUTH Find a Grave
+1 PUBL Clement Theobald Family Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE S_MARKSBERRY_034 · Find a Grave #101884096
+1 NOTE https://www.findagrave.com/memorial/101884096/agnes-theobald
+0 @S101@ SOUR
+1 TITL Find a Grave Memorial, Elizabeth Nunn Durbin Theobald (1781–1852)
+1 AUTH Find a Grave
+1 PUBL Clement Theobald Family Cemetery, Dry Ridge, Grant County, Kentucky
+1 NOTE S_MARKSBERRY_035 · Find a Grave #101884126
+1 NOTE https://www.findagrave.com/memorial/101884126/elizabeth-theobald
+0 @S102@ SOUR
+1 TITL Bourbon County, Kentucky Deed Books A–B (1789–1790s), Samuel Theobalds to Son Clement Theobald
+1 AUTH Bourbon County Clerk / KYGenWeb Bourbon County
+1 PUBL Bourbon County, Kentucky Land Deeds and Powers of Attorney (1789–1795)
+1 NOTE S_MARKSBERRY_036 · Bourbon County Deed Books A–B (1789–1790s) · Deed Books A & B
+1 NOTE https://www.kygenweb.net
+0 @S103@ SOUR
+1 TITL Grant County, Kentucky Will of Clement Theobald (Probated Sept 1837) & Bourbon County Marriage (15 Oct 1817)
+1 AUTH Grant County Clerk / FamilySearch / KYGenWeb
+1 PUBL Grant County Probate Records (1837) & Bourbon County Marriages (1817)
+1 NOTE S_MARKSBERRY_037 · Grant County Will Book (Sep 1837); Bourbon County Marriage 15 Oct 1817
+1 NOTE https://www.familysearch.org
+0 @S108@ SOUR
+1 TITL Ancestral Records and Portraits, Vol. II (1910), Chapter XXXIV: 'Theobald' (pp. 611–614)
+1 AUTH Internet Archive / Colonial Dames of America, Chapter I
+1 PUBL Ancestral Records and Portraits (New York: The Grafton Press, 1910), Vol. II, verified by Dr. Christopher Johnston, Johns Hopkins University
+1 NOTE S_MARKSBERRY_042 · IA identifier: ancestralrecords02colo, pp. 611–614 · Vol. II, pp. 611–614
+1 NOTE https://archive.org/details/ancestralrecords02colo/page/611
+0 @S109@ SOUR
+1 TITL Maryland Provincial Court Land Records (1771), Samuel Theobalds & Wife (Tract 'Scotland', St. Mary's County)
+1 AUTH Maryland State Archives
+1 PUBL Provincial Court Land Records, 1771
+1 NOTE S_MARKSBERRY_043 · Maryland Provincial Court Land Records (1771)
+1 NOTE https://msa.maryland.gov
+0 @S110@ SOUR
+1 TITL Charles County, Maryland Colonial Probate & Family Reconstructions, Clement Theobald, John Theobald I, & Mary (Fendall) Barnes
+1 AUTH An American Family History / Maryland Probate Abstracts
+1 PUBL Charles County, Maryland Court, Land, and Will Records (1654–1751)
+1 NOTE S_MARKSBERRY_044 · Mary Barnes Will (1750/51, Charles Co. MD)
+1 NOTE https://www.anamericanfamilyhistory.com
+0 @S111@ SOUR
+1 TITL A Biographical Dictionary of the Maryland Legislature, 1635–1789, Josias Fendall (c. 1628–1687)
+1 AUTH Maryland State Archives (Archives of Maryland Online)
+1 PUBL Edward C. Papenfuse et al. A Biographical Dictionary of the Maryland Legislature, 1635–1789 (Johns Hopkins University Press)
+1 NOTE S_MARKSBERRY_045 · Archives of Maryland Biographical Series: Josias Fendall
+1 NOTE https://msa.maryland.gov
+0 @S114@ SOUR
+1 TITL Obituary of Charles Edward 'Charlie' Dills (1934-2014)
+1 AUTH Stanley Funeral Homes / Legacy.com
+1 PUBL Elliston-Stanley & Eckler-McDaniel Funeral Home Obituaries
+1 NOTE S_DILLS_001 · Stanley Funeral Homes / Legacy.com Jan 2014 · Find a Grave Memorial #123667508 & Stanley Funeral Homes
+1 NOTE https://www.findagrave.com/memorial/123667508/charles_edward-dills
+0 @S115@ SOUR
+1 TITL Obituaries of D.W. 'Bill' Dills (1927-2011) and Walter Carl Dills, Jr. (1929-2010)
+1 AUTH Stanley Funeral Homes / Legacy.com / Find a Grave
+1 PUBL Grant County Kentucky Obituaries & Cemetery Memorials
+1 NOTE S_DILLS_002 · FG #69988980 (Dona William Dills) & FG #53375337 (Walter Carl Dills Jr.) · Find a Grave Memorials #69988980, #53375337, #119532591
+1 NOTE https://www.findagrave.com/memorial/69988980/dona_william-dills
+0 @S116@ SOUR
+1 TITL Obituary and Gravestone Record of Walter Carl Dills, Sr. (1905-1998)
+1 AUTH Kentucky Post (Covington, KY) / GenLookups / Find a Grave
+1 PUBL Kentucky Post Obituary Archive & Williamstown Cemetery
+1 NOTE S_DILLS_003 · Kentucky Post, 3 Jan 1998; FG #119532650 · Find a Grave Memorial #119532650 (Williamstown Cemetery, Grant Co. KY)
+1 NOTE https://www.findagrave.com/memorial/119532650/walter_carl-dills
+0 @S117@ SOUR
+1 TITL 1950 census. The Dills household in Williamstown
+1 AUTH National Archives and Records Administration (NARA)
+1 PUBL Seventeenth Census of the United States, 1950 (NARA Record Group 29)
+1 NOTE S_DILLS_004 · Grant County, Kentucky, ED 41-2, sheet 8, lines 25–28, image 9 · Grant County, Kentucky, ED 41-2, sheet 8, lines 25–28, image 9
+1 NOTE https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154398/43290879-Kentucky-154398-0009.jpg
+0 @S118@ SOUR
+1 TITL Obituary and Gravestone Record of Martha Mae Patrick Dills (1906-2003)
+1 AUTH Kentucky Post (Covington, KY) / Find a Grave
+1 PUBL Kentucky Post Obituary Archive & Williamstown Cemetery
+1 NOTE S_DILLS_005 · Kentucky Post, 26 Mar 2003; FG #119532620 · Find a Grave Memorial #119532620 (Williamstown Cemetery, Grant Co. KY)
+1 NOTE https://www.findagrave.com/memorial/119532620/martha_mae-dills
+0 @S119@ SOUR
+1 TITL Williamstown Cemetery Memorials & Obituaries for William Walter Dills (1871-1956), Nancy Bird Risen Dills (1866-1944), and Sons
+1 AUTH Find a Grave / Kentucky Office of Vital Statistics / Kentucky Post
+1 PUBL Williamstown Cemetery (Cemetery #228867) & KY Death Certificates
+1 NOTE S_DILLS_006 · FG #191484285, #129022505 (KYDC #717), #128556866, #128369835, #191484325 · Williamstown Cemetery memorials & KY Post 7 Jan 1991
+1 NOTE https://www.findagrave.com/memorial/129022505/nancy-dills
+0 @S120@ SOUR
+1 TITL 1950 census. Georgia Patrick in Magoffin County
+1 AUTH National Archives and Records Administration (NARA)
+1 PUBL Seventeenth Census of the United States, 1950 (NARA Record Group 29)
+1 NOTE S_DILLS_007 · Magoffin County, Kentucky, ED 77-3, sheet 33, line 22, image 35 · Magoffin County, Kentucky, ED 77-3, sheet 33, line 22, image 35
+1 NOTE https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-162351/43290879-Kentucky-162351-0035.jpg
+0 @S121@ SOUR
+1 TITL Obituary of Henry Clay Patrick (1921-2014) and Blue Grass Cemetery Memorials for Dona C. & Georgia Jackson Patrick
+1 AUTH Magoffin County Funeral Home / Find a Grave
+1 PUBL Salyersville Obituaries & Blue Grass Cemetery (Cemetery #199964)
+1 NOTE S_DILLS_008 · Magoffin County Funeral Home Jul 2014; FG #178506690, #178506744, #132380074 · Find a Grave Memorials #178506690 & #178506744
+1 NOTE https://www.findagrave.com/memorial/178506690/dona_c-patrick
+0 @S122@ SOUR
+1 TITL Magoffin County, Kentucky Marriage Register. Dona Patrick & Georgia Jackson (13 Sep 1899)
+1 AUTH Magoffin County Clerk / KYGenWeb Magoffin County Marriages
+1 PUBL Kentucky County Marriages (Magoffin County)
+1 NOTE S_DILLS_009 · Magoffin Co. KY Marriage 13 Sep 1899 · 1899 Marriage Index Entry
+0 @S129@ SOUR
+1 TITL Obituary of John Wesley Patrick (1836-1919) in Big Sandy News & Lakeview Memorial Cemetery Records
+1 AUTH Big Sandy News (Louisa, KY) / Lawrence County KY Gen. & Hist. Society / Find a Grave
+1 PUBL Big Sandy News Obituary Abstracts (10 Jan 1919) & Lakeview Memorial Cemetery
+1 NOTE S_DILLS_016 · Big Sandy News, 10 Jan 1919; FG #212105935 & #212105541 · Big Sandy News 10 Jan 1919 (lckghs.com); FG #212105935, #212105541
+1 NOTE https://www.findagrave.com/memorial/212105935/john_wesley-patrick
+0 @S130@ SOUR
+1 TITL The Name and Family of Patrick (Salyersville Reunion Monograph) & Kentucky Confederate Pension Application #2541
+1 AUTH Internet Archive / Kentucky Department for Libraries and Archives (KDLA) / KYGenWeb
+1 PUBL Magoffin County Patrick Family Papers; KY Confederate Pension Index (1912-1946)
+1 NOTE S_DILLS_017 · KY Confederate Pension App #2541 (2 Dec 1913, Magoffin Co.); Archive.org Patrick Reunion · KDLA Confederate Pension Index #2541; Archive.org text
+0 @S141@ SOUR
+1 TITL Charles Edward Dills in the shared family tree
+1 AUTH FamilySearch
+1 PUBL Family Tree
+1 NOTE S_DILLS_028 · PXT2-NZZ
+1 NOTE https://ancestors.familysearch.org/en/PXT2-NZZ
+0 @S142@ SOUR
+1 TITL Walter Carl Dills, Sr. in the shared family tree
+1 AUTH FamilySearch
+1 PUBL Family Tree
+1 NOTE S_DILLS_029 · GQ2G-KJ8
+1 NOTE https://ancestors.familysearch.org/en/GQ2G-KJ8
+0 @S143@ SOUR
+1 TITL Martha Mae Patrick in the shared family tree
+1 AUTH FamilySearch
+1 PUBL Family Tree
+1 NOTE S_DILLS_030 · GQQJ-7LY
+1 NOTE https://ancestors.familysearch.org/en/GQQJ-7LY
+0 @S146@ SOUR
+1 TITL Dona Calahan Patrick in the shared family tree
+1 AUTH FamilySearch
+1 PUBL Family Tree
+1 NOTE S_DILLS_033 · LCQJ-DL9
+1 NOTE https://ancestors.familysearch.org/en/LCQJ-DL9
+0 @S147@ SOUR
+1 TITL Georgia Jackson in the shared family tree
+1 AUTH FamilySearch
+1 PUBL Family Tree
+1 NOTE S_DILLS_034 · GQQJ-7LL
+1 NOTE https://ancestors.familysearch.org/en/GQQJ-7LL
+0 @S157@ SOUR
+1 TITL Nelson Jackson at Sublett
+1 AUTH Find a Grave
+1 PUBL Cemetery memorial
+1 NOTE S_DILLS_044 · 89200910
+1 NOTE https://www.findagrave.com/memorial/89200910
+0 @S158@ SOUR
+1 TITL Cynthia Tempy Gullett Jackson
+1 AUTH Find a Grave
+1 PUBL Cemetery memorial
+1 NOTE S_DILLS_045 · 89201148
+1 NOTE https://www.findagrave.com/memorial/89201148
+0 @S159@ SOUR
+1 TITL Nelson Jackson
+1 AUTH FamilySearch
+1 PUBL Family Tree
+1 NOTE S_DILLS_046 · LZC1-643
+1 NOTE https://ancestors.familysearch.org/en/LZC1-643
+0 @S160@ SOUR
+1 TITL Temperance Elvira Gullett
+1 AUTH FamilySearch
+1 PUBL Family Tree
+1 NOTE S_DILLS_047 · K2FG-H6Q
+1 NOTE https://ancestors.familysearch.org/en/K2FG-H6Q
+0 @S166@ SOUR
+1 TITL Hunter Perry Colson’s account of his immediate family
+1 AUTH Colson family
+1 PUBL Family account
+1 NOTE S_ROOT_001
+0 @S169@ SOUR
+1 TITL Gwendolyn Marksberry Dills · obituary
+1 AUTH Stanley Funeral Homes
+1 PUBL Obituary
+1 NOTE S_ROOT_004
+1 NOTE https://www.stanleyfuneralhomes.com/obituaries/gwendolyn-dills
+0 @S170@ SOUR
+1 TITL FamilySearch Public Ancestors Profiles: William Perry Colson (KV29-844) & Annabelle Catherine Dean (LT6X-M1J)
+1 AUTH FamilySearch (ancestors.familysearch.org)
+1 PUBL FamilySearch Public Ancestors Directory (indexing Indiana Marriages 1811–2019, Indiana Births 1773–1933, WWI Draft Cards, 1920 Census, KY Death Records 1911–196
+2 CONC 5)
+1 NOTE S_BRICK_001 · PIDs KV29-844 & LT6X-M1J (20 attached documentary sources each) · Public directory summary
+1 NOTE https://ancestors.familysearch.org/en/LT6X-M1J/annabelle-catherine-dean-1896-1962
+0 @S183@ SOUR
+1 TITL Find a Grave Memorials #23698153 (William Perry Colson) & #23698017 (Aaron Colson), Keefer Cemetery, Grant County, KY
+1 AUTH Find a Grave
+1 PUBL Keefer Cemetery (Antioch Church of Christ Cemetery, ID 2156753)
+1 NOTE S_BRICK_014 · FG #23698153 & #23698017 · Memorial bios & stones
+1 NOTE https://www.findagrave.com/memorial/23698153/william-perry-colson
+0 @S186@ SOUR
+1 TITL John, Wilma and Judith Ann Colston · 1950 census
+1 AUTH National Archives and Records Administration (NARA)
+1 PUBL 1950 U.S. Federal Census, Population Schedules, Kentucky, Grant County
+1 NOTE S_BRICK_017 · ED 41-9, Sheet 4, Dwelling 36, Lines 15–17 (NARA Image 43290879-Kentucky-154405-0005.jpg) · Sheet 4, Lines 15–17
+1 NOTE https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Kentucky/43290879-Kentucky-154405/43290879-Kentucky-154405-0005.jpg
+0 TRLR
